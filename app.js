@@ -1464,3 +1464,10 @@ async function khoiChay() {
 }
 
 khoiChay();
+
+// Đăng ký bộ đệm nền PWA để cài được lên màn hình chính iPhone / iPad / Máy tính
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}

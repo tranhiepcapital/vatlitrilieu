@@ -129,19 +129,22 @@ button, input, select {
 }
 
 .koh-brand-mark {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   border-radius: 12px;
-  background: var(--panel);
+  background: #1f2629;
   box-shadow: var(--raised);
   display: grid;
   place-items: center;
-  color: var(--teal);
+  overflow: hidden;
   flex-shrink: 0;
 }
 
-.koh-brand-mark .material-symbols-outlined {
-  font-size: 23px;
+.koh-brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .koh-brand-title {

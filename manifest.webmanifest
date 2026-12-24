@@ -1,0 +1,33 @@
+{
+  "name": "Vật Lý Trị Liệu 3D — Giải phẫu chức năng",
+  "short_name": "Vật Lý Trị Liệu",
+  "description": "Giải phẫu chức năng 3D, điểm mốc xương, chuyển động hoạt hoạ và trắc nghiệm Phục hồi chức năng.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#252b2e",
+  "theme_color": "#007a65",
+  "categories": ["education", "medical", "health"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
