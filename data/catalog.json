@@ -1,0 +1,1233 @@
+{
+  "muscles": [
+    {
+      "id": "tibialis-anterior",
+      "type": "muscle",
+      "region": "Chi dưới",
+      "name": "Cơ chày trước",
+      "latinName": "Musculus tibialis anterior",
+      "modelUrl": "assets/models/muscular-system/knee/tibialis-anterior.glb",
+      "sizeBytes": 249960,
+      "origin": "Lồi cầu ngoài và 2/3 trên mặt ngoài xương chày.",
+      "insertion": "Xương chêm trong và nền xương đốt bàn chân I.",
+      "function": "Gập lưng bàn chân, nghiêng trong bàn chân.",
+      "innervation": "Thần kinh mác sâu."
+    },
+    {
+      "id": "gluteus-maximus",
+      "type": "muscle",
+      "region": "Chi dưới",
+      "name": "Cơ mông to",
+      "latinName": "Musculus gluteus maximus",
+      "modelUrl": "assets/models/muscular-system/hip/gluteus-maximus.glb",
+      "sizeBytes": 2150748,
+      "origin": "Xương cùng, mặt sau xương chậu và dây chằng cùng - ụ ngồi.",
+      "insertion": "Gờ mông xương đùi và dải chậu chày.",
+      "function": "Duỗi và xoay ngoài đùi.",
+      "innervation": "Thần kinh mông dưới."
+    },
+    {
+      "id": "gluteus-medius",
+      "type": "muscle",
+      "region": "Chi dưới",
+      "name": "Cơ mông vừa",
+      "latinName": "Musculus gluteus medius",
+      "modelUrl": "assets/models/muscular-system/hip/gluteus-medius.glb",
+      "sizeBytes": 2158848,
+      "origin": "Mặt ngoài xương cánh chậu.",
+      "insertion": "Mấu chuyển lớn xương đùi.",
+      "function": "Dang đùi, xoay trong đùi (bó trước), xoay ngoài đùi (bó sau).",
+      "innervation": "Thần kinh mông trên."
+    },
+    {
+      "id": "triceps-surae",
+      "type": "muscle",
+      "region": "Chi dưới",
+      "name": "Cơ tam đầu cẳng chân",
+      "latinName": "Musculus triceps surae",
+      "modelUrl": "assets/models/muscular-system/knee/triceps-surae.glb",
+      "sizeBytes": 320156,
+      "origin": "Hai lồi cầu xương đùi (cơ bắp chân) và mặt sau xương chày, xương mác (cơ dép).",
+      "insertion": "Xương gót (thông qua gân gót/gân Achilles).",
+      "function": "Gập lòng bàn chân, cơ bắp chân hỗ trợ gấp gối.",
+      "innervation": "Thần kinh chày."
+    },
+    {
+      "id": "deltoid-brachii",
+      "type": "muscle",
+      "region": "Chi trên",
+      "name": "Cơ Delta",
+      "latinName": "Musculus deltoideus",
+      "modelUrl": "assets/models/muscular-system/shoulder/deltoid-brachii.glb",
+      "sizeBytes": 1739580,
+      "origin": "Xương đòn, mỏm cùng vai, gai vai.",
+      "insertion": "Lồi củ đenta xương cánh tay.",
+      "function": "Dang cánh tay (toàn bộ); gấp và xoay trong (bó trước); duỗi và xoay ngoài (bó sau).",
+      "innervation": "Thần kinh nách."
+    },
+    {
+      "id": "brachialis",
+      "type": "muscle",
+      "region": "Chi trên",
+      "name": "Cơ cánh tay",
+      "latinName": "Musculus brachialis",
+      "modelUrl": "assets/models/muscular-system/elbow/brachialis.glb",
+      "sizeBytes": 207540,
+      "origin": "Nửa dưới mặt trước xương cánh tay và vách gian cơ.",
+      "insertion": "Mỏm vẹt và lồi củ xương trụ.",
+      "function": "Gấp cẳng tay.",
+      "innervation": "Thần kinh cơ - da."
+    },
+    {
+      "id": "brachioradialis",
+      "type": "muscle",
+      "region": "Chi trên",
+      "name": "Cơ cánh tay - quay",
+      "latinName": "Musculus brachioradialis",
+      "modelUrl": "assets/models/muscular-system/elbow/brachioradialis.glb",
+      "sizeBytes": 219156,
+      "origin": "Mỏm trên lồi cầu ngoài xương cánh tay và vách gian cơ ngoài.",
+      "insertion": "Mỏm trâm xương quay.",
+      "function": "Gấp cẳng tay, hỗ trợ ngửa khi sấp và sấp khi ngửa.",
+      "innervation": "Thần kinh quay."
+    },
+    {
+      "id": "biceps-brachii",
+      "type": "muscle",
+      "region": "Chi trên",
+      "name": "Cơ nhị đầu cánh tay",
+      "latinName": "Musculus biceps brachii",
+      "modelUrl": "assets/models/muscular-system/elbow/biceps-brachii.glb",
+      "sizeBytes": 447468,
+      "origin": "Củ trên ổ chảo (đầu dài), mỏm quạ xương vai (đầu ngắn).",
+      "insertion": "Lồi củ xương quay.",
+      "function": "Gấp khuỷu, ngửa cẳng tay, gấp cánh tay.",
+      "innervation": "Thần kinh cơ - da."
+    },
+    {
+      "id": "triceps-brachii",
+      "type": "muscle",
+      "region": "Chi trên",
+      "name": "Cơ tam đầu cánh tay",
+      "latinName": "Musculus triceps brachii",
+      "modelUrl": "assets/models/muscular-system/elbow/triceps-brachii.glb",
+      "sizeBytes": 140048,
+      "origin": "Củ dưới ổ chảo (đầu dài), mặt sau xương cánh tay (đầu trong và ngoài).",
+      "insertion": "Mỏm khuỷu xương trụ.",
+      "function": "Duỗi khuỷu, duỗi và khép khớp vai (đầu dài).",
+      "innervation": "Thần kinh quay."
+    },
+    {
+      "id": "supraspinatus",
+      "type": "muscle",
+      "region": "Chi trên",
+      "name": "Cơ trên gai",
+      "latinName": "Musculus supraspinatus",
+      "modelUrl": "assets/models/muscular-system/shoulder/supraspinatus.glb",
+      "sizeBytes": 1708420,
+      "origin": "Hố trên gai xương vai.",
+      "insertion": "Mấu động to xương cánh tay.",
+      "function": "Dang cánh tay.",
+      "innervation": "Thần kinh trên vai."
+    },
+    {
+      "id": "external-oblique",
+      "type": "muscle",
+      "region": "Thân mình",
+      "name": "Cơ chéo bụng ngoài",
+      "latinName": "Musculus obliquus externus abdominis",
+      "modelUrl": "assets/models/muscular-system/trunk/external-oblique.glb",
+      "sizeBytes": 2181612,
+      "origin": "Mặt ngoài tám xương sườn dưới.",
+      "insertion": "Mào chậu, đường trắng bụng và dây chằng bẹn.",
+      "function": "Gấp cột sống, xoay thân mình sang bên đối diện, thót bụng.",
+      "innervation": "Các dây thần kinh liên sườn cuối (N7-N12)."
+    },
+    {
+      "id": "diaphragm",
+      "type": "muscle",
+      "region": "Thân mình",
+      "name": "Cơ hoành",
+      "latinName": "Diaphragma",
+      "modelUrl": "assets/models/muscular-system/trunk/diaphragm.glb",
+      "sizeBytes": 2068328,
+      "origin": "Mỏm kiếm xương ức, 6 xương sườn dưới và các đốt sống thắt lưng (L1-L3).",
+      "insertion": "Trung tâm gân cơ hoành.",
+      "function": "Cơ hô hấp chính (hít vào), ngăn cách lồng ngực và ổ bụng.",
+      "innervation": "Thần kinh hoành."
+    },
+    {
+      "id": "erector-spinae",
+      "type": "muscle",
+      "region": "Thân mình",
+      "name": "Cơ ưỡn cột sống (Cơ dựng sống)",
+      "latinName": "Musculus erector spinae",
+      "modelUrl": "assets/models/muscular-system/trunk/erector-spinae.glb",
+      "sizeBytes": 1965876,
+      "origin": "Xương cùng, mào chậu, mỏm gai đốt sống thắt lưng và ngực thấp.",
+      "insertion": "Dọc theo các mỏm gai và mỏm ngang các đốt sống đến tận xương sọ.",
+      "function": "Duỗi cột sống, nghiêng cột sống sang bên và quay thân ra sau.",
+      "innervation": "Ngành sau của các dây thần kinh tủy sống."
+    }
+  ],
+  "bones": [
+    {
+      "id": "knee-joint",
+      "type": "bone",
+      "region": "Chi dưới",
+      "name": "Khớp gối",
+      "latinName": "Articulatio genus",
+      "modelUrl": "assets/models/skeletal-system/lower-limb/knee-joint.glb",
+      "sizeBytes": 291636,
+      "landmarks": [
+        {
+          "id": "adductor-tubercle",
+          "name": "Củ cơ khép",
+          "latinName": "Tuberculum adductorium",
+          "description": "Củ ở trên mỏm trên lồi cầu trong, nơi cơ khép lớn bám.",
+          "position": [
+            0.036,
+            0.4755,
+            -0.0323
+          ]
+        },
+        {
+          "id": "anterior-surface-of-patella",
+          "name": "Mặt trước (xương bánh chè)",
+          "latinName": "Facies anterior patellae",
+          "description": "Lồi, xù xì, nơi bám của cơ tứ đầu đùi.",
+          "position": [
+            0.0844,
+            0.4443,
+            0.0167
+          ]
+        },
+        {
+          "id": "apex-of-head-of-fibula",
+          "name": "Đỉnh chỏm mác",
+          "latinName": "Apex capitis fibulae",
+          "description": "Ở sau diện khớp chỏm mác, sờ được ngay dưới da.",
+          "position": [
+            0.1123,
+            0.4173,
+            -0.0458
+          ]
+        },
+        {
+          "id": "apex-of-patella",
+          "name": "Đỉnh xương bánh chè",
+          "latinName": "Apex patellae",
+          "description": "Đầu nhọn ở dưới của xương bánh chè.",
+          "position": [
+            0.0871,
+            0.4238,
+            0.0056
+          ]
+        },
+        {
+          "id": "base-of-patella",
+          "name": "Nền xương bánh chè",
+          "latinName": "Basis patellae",
+          "description": "Bờ trên của xương bánh chè, nơi bám của các thành phần cơ tứ đầu đùi.",
+          "position": [
+            0.0885,
+            0.4647,
+            0.0081
+          ]
+        },
+        {
+          "id": "head-of-fibula",
+          "name": "Chỏm mác",
+          "latinName": "Caput fibulae",
+          "description": "Đầu trên xương mác.",
+          "position": [
+            0.1247,
+            0.3988,
+            -0.0402
+          ]
+        },
+        {
+          "id": "intercondylar-eminence",
+          "name": "Gò gian lồi cầu",
+          "latinName": "Eminentia intercondylaris",
+          "description": "Ngăn cách hai diện khớp trên; có hai củ gian lồi cầu trong và ngoài nhô lên.",
+          "position": [
+            0.0703,
+            0.4301,
+            -0.0382
+          ]
+        },
+        {
+          "id": "intercondylar-fossa",
+          "name": "Hố gian lồi cầu",
+          "latinName": "Fossa intercondylaris",
+          "description": "Hố ở phía sau, giữa hai lồi cầu.",
+          "position": [
+            0.0753,
+            0.4564,
+            -0.036
+          ]
+        },
+        {
+          "id": "lateral-condyle-of-femur",
+          "name": "Lồi cầu ngoài (xương đùi)",
+          "latinName": "Condylus lateralis femoris",
+          "description": "Lồi cầu ở đầu dưới xương đùi, tiếp khớp với xương chày.",
+          "position": [
+            0.1002,
+            0.4393,
+            -0.0473
+          ]
+        },
+        {
+          "id": "lateral-condyle-of-tibia",
+          "name": "Lồi cầu ngoài (xương chày)",
+          "latinName": "Condylus lateralis tibiae",
+          "description": "Lồi hơn lồi cầu trong, sờ được dưới da; phía sau ngoài có diện khớp mác.",
+          "position": [
+            0.1133,
+            0.4219,
+            -0.0287
+          ]
+        },
+        {
+          "id": "lateral-epicondyle",
+          "name": "Mỏm trên lồi cầu ngoài",
+          "latinName": "Epicondylus lateralis",
+          "description": "Mỏm ở mặt ngoài lồi cầu ngoài.",
+          "position": [
+            0.1156,
+            0.4593,
+            -0.0295
+          ]
+        },
+        {
+          "id": "lateral-intercondylar-tubercle",
+          "name": "Củ gian lồi cầu ngoài",
+          "latinName": "Tuberculum intercondylare laterale",
+          "description": "Củ nhô lên ở gò gian lồi cầu, phía ngoài.",
+          "position": [
+            0.0788,
+            0.4315,
+            -0.0396
+          ]
+        },
+        {
+          "id": "medial-condyle-of-femur",
+          "name": "Lồi cầu trong (xương đùi)",
+          "latinName": "Condylus medialis femoris",
+          "description": "Lồi cầu ở đầu dưới xương đùi, tiếp khớp với xương chày.",
+          "position": [
+            0.0515,
+            0.4346,
+            -0.0472
+          ]
+        },
+        {
+          "id": "medial-condyle-of-tibia",
+          "name": "Lồi cầu trong (xương chày)",
+          "latinName": "Condylus medialis tibiae",
+          "description": "Một trong hai lồi cầu của đầu trên xương chày, sờ được dưới da.",
+          "position": [
+            0.0401,
+            0.4103,
+            -0.0429
+          ]
+        },
+        {
+          "id": "medial-epicondyle",
+          "name": "Mỏm trên lồi cầu trong",
+          "latinName": "Epicondylus medialis",
+          "description": "Mỏm ở mặt trong lồi cầu trong.",
+          "position": [
+            0.0336,
+            0.4518,
+            -0.0349
+          ]
+        },
+        {
+          "id": "medial-intercondylar-tubercle",
+          "name": "Củ gian lồi cầu trong",
+          "latinName": "Tuberculum intercondylare mediale",
+          "description": "Củ nhô lên ở gò gian lồi cầu, phía trong.",
+          "position": [
+            0.0665,
+            0.4315,
+            -0.0412
+          ]
+        },
+        {
+          "id": "popliteal-surface",
+          "name": "Diện kheo",
+          "latinName": "Facies poplitea",
+          "description": "Khoảng tam giác ở đầu dưới mặt sau thân xương, giới hạn bởi hai mép của đường ráp.",
+          "position": [
+            0.0819,
+            0.5051,
+            -0.027
+          ]
+        },
+        {
+          "id": "posterior-intercondylar-area",
+          "name": "Vùng gian lồi cầu sau",
+          "latinName": "Area intercondylaris posterior",
+          "description": "Vùng ở sau gò gian lồi cầu, giữa hai diện khớp trên.",
+          "position": [
+            0.0716,
+            0.4237,
+            -0.048
+          ]
+        },
+        {
+          "id": "superior-articular-surface-of-tibia",
+          "name": "Diện khớp trên",
+          "latinName": "Facies articularis superior tibiae",
+          "description": "Nằm ở mặt trên hai lồi cầu, tiếp khớp với lồi cầu xương đùi; diện khớp trong lõm và dài hơn diện khớp ngoài.",
+          "position": [
+            0.0536,
+            0.4212,
+            -0.0384
+          ]
+        },
+        {
+          "id": "tibial-tuberosity",
+          "name": "Lồi củ chày",
+          "latinName": "Tuberositas tibiae",
+          "description": "Khoảng tam giác gồ ghề ngay dưới da ở mặt trước hai lồi cầu, nơi dây chằng bánh chè bám.",
+          "position": [
+            0.0882,
+            0.398,
+            0.0044
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hip-joint",
+      "type": "bone",
+      "region": "Chi dưới",
+      "name": "Khớp hông",
+      "latinName": "Articulatio coxae",
+      "modelUrl": "assets/models/skeletal-system/lower-limb/hip-joint.glb",
+      "sizeBytes": 285000,
+      "landmarks": [
+        {
+          "id": "acetabular-notch",
+          "name": "Khuyết ổ cối",
+          "latinName": "Incisura acetabuli",
+          "description": "Chỗ khuyết ở phía dưới ổ cối.",
+          "position": [
+            0.0546,
+            0.8496,
+            -0.0058
+          ]
+        },
+        {
+          "id": "greater-trochanter",
+          "name": "Mấu chuyển lớn",
+          "latinName": "Trochanter major",
+          "description": "Nơi bám của khối cơ xoay đùi. Mặt ngoài sờ được ngay dưới da.",
+          "position": [
+            0.1456,
+            0.8432,
+            -0.0145
+          ]
+        },
+        {
+          "id": "head-of-femur",
+          "name": "Chỏm đùi",
+          "latinName": "Caput femoris",
+          "description": "Hình 2/3 khối cầu, nhìn lên trên, vào trong và ra trước; tiếp khớp với diện nguyệt của xương chậu.",
+          "position": [
+            0.0788,
+            0.8636,
+            0.018
+          ]
+        },
+        {
+          "id": "lesser-trochanter",
+          "name": "Mấu chuyển bé",
+          "latinName": "Trochanter minor",
+          "description": "Ở dưới cổ đùi, mặt sau và trong xương đùi.",
+          "position": [
+            0.0898,
+            0.7873,
+            -0.0257
+          ]
+        },
+        {
+          "id": "neck-of-femur",
+          "name": "Cổ đùi",
+          "latinName": "Collum femoris",
+          "description": "Nối chỏm với hai mấu chuyển; nghiêng lên trên và vào trong, hợp với trục thân xương một góc khoảng 130° (góc cổ thân).",
+          "position": [
+            0.083,
+            0.8338,
+            -0.0025
+          ]
+        },
+        {
+          "id": "trochanteric-fossa",
+          "name": "Hố mấu chuyển",
+          "latinName": "Fossa trochanterica",
+          "description": "Hố ở mặt trong mấu chuyển lớn, nơi bám của cơ bịt ngoài.",
+          "position": [
+            0.1244,
+            0.8488,
+            -0.014
+          ]
+        }
+      ]
+    },
+    {
+      "id": "femur",
+      "type": "bone",
+      "region": "Chi dưới",
+      "name": "Xương đùi",
+      "latinName": "Femur",
+      "modelUrl": "assets/models/skeletal-system/lower-limb/femur.glb",
+      "sizeBytes": 256836,
+      "landmarks": [
+        {
+          "id": "adductor-tubercle",
+          "name": "Củ cơ khép",
+          "latinName": "Tuberculum adductorium",
+          "description": "Củ ở trên mỏm trên lồi cầu trong, nơi cơ khép lớn bám.",
+          "position": [
+            0.036,
+            0.4755,
+            -0.0323
+          ]
+        },
+        {
+          "id": "fovea-of-head-of-femur",
+          "name": "Hõm chỏm đùi",
+          "latinName": "Fovea capitis femoris",
+          "description": "Chỗ lõm trên chỏm đùi, không có sụn che phủ, nơi dây chằng chỏm đùi bám.",
+          "position": [
+            0.0647,
+            0.8633,
+            -0.0097
+          ]
+        },
+        {
+          "id": "greater-trochanter",
+          "name": "Mấu chuyển lớn",
+          "latinName": "Trochanter major",
+          "description": "Nơi bám của khối cơ xoay đùi. Mặt ngoài sờ được ngay dưới da.",
+          "position": [
+            0.1456,
+            0.8432,
+            -0.0145
+          ]
+        },
+        {
+          "id": "head-of-femur",
+          "name": "Chỏm đùi",
+          "latinName": "Caput femoris",
+          "description": "Hình 2/3 khối cầu, nhìn lên trên, vào trong và ra trước; tiếp khớp với diện nguyệt của xương chậu.",
+          "position": [
+            0.0788,
+            0.8636,
+            0.018
+          ]
+        },
+        {
+          "id": "intercondylar-fossa",
+          "name": "Hố gian lồi cầu",
+          "latinName": "Fossa intercondylaris",
+          "description": "Hố ở phía sau, giữa hai lồi cầu.",
+          "position": [
+            0.0753,
+            0.4564,
+            -0.036
+          ]
+        },
+        {
+          "id": "lateral-condyle-of-femur",
+          "name": "Lồi cầu ngoài (xương đùi)",
+          "latinName": "Condylus lateralis femoris",
+          "description": "Lồi cầu ở đầu dưới xương đùi, tiếp khớp với xương chày.",
+          "position": [
+            0.1002,
+            0.4393,
+            -0.0473
+          ]
+        },
+        {
+          "id": "lateral-epicondyle",
+          "name": "Mỏm trên lồi cầu ngoài",
+          "latinName": "Epicondylus lateralis",
+          "description": "Mỏm ở mặt ngoài lồi cầu ngoài.",
+          "position": [
+            0.1156,
+            0.4593,
+            -0.0295
+          ]
+        },
+        {
+          "id": "lesser-trochanter",
+          "name": "Mấu chuyển bé",
+          "latinName": "Trochanter minor",
+          "description": "Ở dưới cổ đùi, mặt sau và trong xương đùi.",
+          "position": [
+            0.0898,
+            0.7873,
+            -0.0257
+          ]
+        },
+        {
+          "id": "medial-condyle-of-femur",
+          "name": "Lồi cầu trong (xương đùi)",
+          "latinName": "Condylus medialis femoris",
+          "description": "Lồi cầu ở đầu dưới xương đùi, tiếp khớp với xương chày.",
+          "position": [
+            0.0515,
+            0.4346,
+            -0.0472
+          ]
+        },
+        {
+          "id": "medial-epicondyle",
+          "name": "Mỏm trên lồi cầu trong",
+          "latinName": "Epicondylus medialis",
+          "description": "Mỏm ở mặt trong lồi cầu trong.",
+          "position": [
+            0.0336,
+            0.4518,
+            -0.0349
+          ]
+        },
+        {
+          "id": "neck-of-femur",
+          "name": "Cổ đùi",
+          "latinName": "Collum femoris",
+          "description": "Nối chỏm với hai mấu chuyển; nghiêng lên trên và vào trong, hợp với trục thân xương một góc khoảng 130° (góc cổ thân).",
+          "position": [
+            0.083,
+            0.8338,
+            -0.0025
+          ]
+        },
+        {
+          "id": "patellar-surface",
+          "name": "Diện bánh chè",
+          "latinName": "Facies patellaris",
+          "description": "Nối hai lồi cầu ở phía trước, tiếp khớp với xương bánh chè; có rãnh giữa chia hai phần, phần ngoài rộng hơn.",
+          "position": [
+            0.081,
+            0.4499,
+            -0.0041
+          ]
+        },
+        {
+          "id": "popliteal-surface",
+          "name": "Diện kheo",
+          "latinName": "Facies poplitea",
+          "description": "Khoảng tam giác ở đầu dưới mặt sau thân xương, giới hạn bởi hai mép của đường ráp.",
+          "position": [
+            0.0819,
+            0.5051,
+            -0.027
+          ]
+        },
+        {
+          "id": "trochanteric-fossa",
+          "name": "Hố mấu chuyển",
+          "latinName": "Fossa trochanterica",
+          "description": "Hố ở mặt trong mấu chuyển lớn, nơi bám của cơ bịt ngoài.",
+          "position": [
+            0.1244,
+            0.8488,
+            -0.014
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humerus",
+      "type": "bone",
+      "region": "Chi trên",
+      "name": "Xương cánh tay",
+      "latinName": "Humerus",
+      "modelUrl": "assets/models/skeletal-system/upper-limb/humerus.glb",
+      "sizeBytes": 259660,
+      "landmarks": [
+        {
+          "id": "anatomical-neck",
+          "name": "Cổ giải phẫu",
+          "latinName": "Collum anatomicum",
+          "description": "Chỗ thắt ở mép sụn khớp của chỏm.",
+          "position": [
+            -0.17,
+            1.3755,
+            -0.0452
+          ]
+        },
+        {
+          "id": "capitulum",
+          "name": "Chỏm con",
+          "latinName": "Capitulum humeri",
+          "description": "Phần ngoài của lồi cầu, nhìn phía trước giống hình cầu, tiếp khớp với chỏm xương quay.",
+          "position": [
+            -0.2377,
+            1.1039,
+            -0.0274
+          ]
+        },
+        {
+          "id": "condyle-of-humerus",
+          "name": "Lồi cầu",
+          "latinName": "Condylus humeri",
+          "description": "Đầu dưới xương cánh tay, gồm chỏm con và ròng rọc.",
+          "position": [
+            -0.2278,
+            1.104,
+            -0.027
+          ]
+        },
+        {
+          "id": "coronoid-fossa",
+          "name": "Hố vẹt",
+          "latinName": "Fossa coronoidea",
+          "description": "Hố ở mặt trước, trên ròng rọc. Khi khuỷu gấp, mỏm vẹt xương trụ áp vào đây.",
+          "position": [
+            -0.215,
+            1.1175,
+            -0.0349
+          ]
+        },
+        {
+          "id": "greater-tubercle",
+          "name": "Củ lớn",
+          "latinName": "Tuberculum majus",
+          "description": "Củ ở phía ngoài chỏm và cổ giải phẫu.",
+          "position": [
+            -0.188,
+            1.393,
+            -0.0127
+          ]
+        },
+        {
+          "id": "head-of-humerus",
+          "name": "Chỏm",
+          "latinName": "Caput humeri",
+          "description": "Đầu trên xương cánh tay, hình 1/3 khối cầu, tiếp khớp với ổ chảo xương vai.",
+          "position": [
+            -0.1503,
+            1.3949,
+            -0.0334
+          ]
+        },
+        {
+          "id": "humerus-lateral-border",
+          "name": "Bờ ngoài",
+          "latinName": "Margo lateralis",
+          "description": "Bờ ngoài thân xương cánh tay, rõ ở phía dưới, là chỗ bám của vách gian cơ ngoài.",
+          "position": [
+            -0.2317,
+            1.1474,
+            -0.0466
+          ]
+        },
+        {
+          "id": "humerus-medial-border",
+          "name": "Bờ trong",
+          "latinName": "Margo medialis",
+          "description": "Bờ trong thân xương cánh tay, rõ ở phía dưới, là chỗ bám của vách gian cơ trong.",
+          "position": [
+            -0.2001,
+            1.1549,
+            -0.042
+          ]
+        },
+        {
+          "id": "intertubercular-sulcus",
+          "name": "Rãnh gian củ",
+          "latinName": "Sulcus intertubercularis",
+          "description": "Rãnh giữa củ lớn và củ bé, chạy xuống mặt trước trong thân xương.",
+          "position": [
+            -0.1775,
+            1.382,
+            -0.0049
+          ]
+        },
+        {
+          "id": "lateral-epicondyle",
+          "name": "Mỏm trên lồi cầu ngoài",
+          "latinName": "Epicondylus lateralis",
+          "description": "Mỏm ở phía trên ngoài chỏm con, sờ thấy ngay dưới da.",
+          "position": [
+            -0.2488,
+            1.1128,
+            -0.0433
+          ]
+        },
+        {
+          "id": "lesser-tubercle",
+          "name": "Củ bé",
+          "latinName": "Tuberculum minus",
+          "description": "Củ ở phía trước trong, cạnh củ lớn.",
+          "position": [
+            -0.168,
+            1.384,
+            -0.0029
+          ]
+        },
+        {
+          "id": "medial-epicondyle",
+          "name": "Mỏm trên lồi cầu trong",
+          "latinName": "Epicondylus medialis",
+          "description": "Mỏm ở phía trên trong ròng rọc, sờ thấy ngay dưới da.",
+          "position": [
+            -0.1835,
+            1.107,
+            -0.0355
+          ]
+        },
+        {
+          "id": "olecranon-fossa",
+          "name": "Hố mỏm khuỷu",
+          "latinName": "Fossa olecrani",
+          "description": "Hố ở mặt sau, trên ròng rọc. Khi khuỷu duỗi, mỏm khuỷu xương trụ nằm trong hố.",
+          "position": [
+            -0.215,
+            1.1185,
+            -0.0393
+          ]
+        },
+        {
+          "id": "surgical-neck",
+          "name": "Cổ phẫu thuật",
+          "latinName": "Collum chirurgicum",
+          "description": "Chỗ hẹp nối đầu trên với thân xương, thường gãy ở đây.",
+          "position": [
+            -0.184,
+            1.34,
+            -0.0161
+          ]
+        },
+        {
+          "id": "trochlea",
+          "name": "Ròng rọc",
+          "latinName": "Trochlea humeri",
+          "description": "Phần trong của lồi cầu, hình ròng rọc, tiếp khớp với khuyết ròng rọc xương trụ.",
+          "position": [
+            -0.2178,
+            1.0954,
+            -0.0315
+          ]
+        },
+        {
+          "id": "ulnar-sulcus",
+          "name": "Rãnh thần kinh trụ",
+          "latinName": "Sulcus ulnaris",
+          "description": "Rãnh giữa mỏm trên lồi cầu trong và mỏm khuỷu xương trụ, có dây thần kinh trụ đi qua.",
+          "position": [
+            -0.2,
+            1.101,
+            -0.0411
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scapula",
+      "type": "bone",
+      "region": "Chi trên",
+      "name": "Xương vai",
+      "latinName": "Scapula",
+      "modelUrl": "assets/models/skeletal-system/upper-limb/scapula.glb",
+      "sizeBytes": 377620,
+      "landmarks": [
+        {
+          "id": "acromial-articular-surface",
+          "name": "Diện khớp mỏm cùng vai",
+          "latinName": "Facies articularis acromii",
+          "description": "Diện khớp ở mỏm cùng vai để tiếp khớp với diện khớp mỏm cùng của xương đòn.",
+          "position": [
+            -0.1512,
+            1.4145,
+            -0.0379
+          ]
+        },
+        {
+          "id": "acromion",
+          "name": "Mỏm cùng vai",
+          "latinName": "Acromion",
+          "description": "Phần ngoài dẹt của gai vai, nằm rất nông, sờ thấy ngay dưới da.",
+          "position": [
+            -0.163,
+            1.4154,
+            -0.044
+          ]
+        },
+        {
+          "id": "coracoid-process",
+          "name": "Mỏm quạ",
+          "latinName": "Processus coracoideus",
+          "description": "Mỏm ở phía ngoài bờ trên, chếch lên trên rồi gập góc ra trước và ra ngoài.",
+          "position": [
+            -0.1355,
+            1.3911,
+            0.0013
+          ]
+        },
+        {
+          "id": "glenoid-cavity",
+          "name": "Ổ chảo",
+          "latinName": "Cavitas glenoidalis",
+          "description": "Hõm khớp hình trái soan ở góc ngoài, hơi lõm, tiếp khớp với chỏm xương cánh tay.",
+          "position": [
+            -0.1452,
+            1.3759,
+            -0.0367
+          ]
+        },
+        {
+          "id": "inferior-angle",
+          "name": "Góc dưới",
+          "latinName": "Angulus inferior",
+          "description": "Góc dưới xương vai, hơi tròn.",
+          "position": [
+            -0.0935,
+            1.2543,
+            -0.1011
+          ]
+        },
+        {
+          "id": "infraglenoid-tubercle",
+          "name": "Củ dưới ổ chảo",
+          "latinName": "Tuberculum infraglenoidale",
+          "description": "Củ nhỏ ở phía dưới ổ chảo.",
+          "position": [
+            -0.1416,
+            1.3562,
+            -0.041
+          ]
+        },
+        {
+          "id": "infraspinous-fossa",
+          "name": "Hố dưới gai",
+          "latinName": "Fossa infraspinata",
+          "description": "Phần mặt lưng xương vai ở dưới gai vai.",
+          "position": [
+            -0.093,
+            1.324,
+            -0.0956
+          ]
+        },
+        {
+          "id": "lateral-angle",
+          "name": "Góc ngoài",
+          "latinName": "Angulus lateralis",
+          "description": "Góc ngoài xương vai, mang ổ chảo.",
+          "position": [
+            -0.1546,
+            1.367,
+            -0.0486
+          ]
+        },
+        {
+          "id": "neck-of-scapula",
+          "name": "Cổ xương vai",
+          "latinName": "Collum scapulae",
+          "description": "Chỗ thắt nối ổ chảo với thân xương vai.",
+          "position": [
+            -0.151,
+            1.372,
+            -0.0504
+          ]
+        },
+        {
+          "id": "scapula-lateral-border",
+          "name": "Bờ ngoài",
+          "latinName": "Margo lateralis",
+          "description": "Bờ ngoài xương vai, phía dưới mỏng, phía trên dày tạo thành một cột trụ nâng đỡ mặt khớp ở góc ngoài.",
+          "position": [
+            -0.1246,
+            1.316,
+            -0.0716
+          ]
+        },
+        {
+          "id": "scapula-medial-border",
+          "name": "Bờ trong",
+          "latinName": "Margo medialis",
+          "description": "Bờ trong xương vai, mỏng và sắc.",
+          "position": [
+            -0.064,
+            1.346,
+            -0.0996
+          ]
+        },
+        {
+          "id": "scapula-superior-border",
+          "name": "Bờ trên",
+          "latinName": "Margo superior",
+          "description": "Bờ trên xương vai, phần trong mỏng, phần ngoài dày, hai phần cách nhau bởi khuyết vai.",
+          "position": [
+            -0.097,
+            1.395,
+            -0.0596
+          ]
+        },
+        {
+          "id": "spine-of-scapula",
+          "name": "Gai vai",
+          "latinName": "Spina scapulae",
+          "description": "Gờ xương ở mặt lưng xương vai, chạy chếch lên trên và ra ngoài, chia mặt lưng thành hố trên gai và hố dưới gai.",
+          "position": [
+            -0.107,
+            1.3784,
+            -0.095
+          ]
+        },
+        {
+          "id": "subscapular-fossa",
+          "name": "Hố dưới vai",
+          "latinName": "Fossa subscapularis",
+          "description": "Mặt sườn của xương vai lõm, gọi là hố dưới vai. Trong hố có nhiều gờ chếch hình nan quạt cho cơ dưới vai bám.",
+          "position": [
+            -0.097,
+            1.332,
+            -0.0882
+          ]
+        },
+        {
+          "id": "superior-angle",
+          "name": "Góc trên",
+          "latinName": "Angulus superior",
+          "description": "Góc trên xương vai, hơi vuông.",
+          "position": [
+            -0.0828,
+            1.4099,
+            -0.077
+          ]
+        },
+        {
+          "id": "supraglenoid-tubercle",
+          "name": "Củ trên ổ chảo",
+          "latinName": "Tuberculum supraglenoidale",
+          "description": "Củ nhỏ ở phía trên ổ chảo.",
+          "position": [
+            -0.1455,
+            1.3948,
+            -0.036
+          ]
+        },
+        {
+          "id": "suprascapular-notch",
+          "name": "Khuyết vai",
+          "latinName": "Incisura scapulae",
+          "description": "Khuyết ở bờ trên xương vai, còn gọi là khuyết quạ. Phía ngoài khuyết có mỏm quạ.",
+          "position": [
+            -0.117,
+            1.3873,
+            -0.047
+          ]
+        },
+        {
+          "id": "supraspinous-fossa",
+          "name": "Hố trên gai",
+          "latinName": "Fossa supraspinata",
+          "description": "Phần mặt lưng xương vai ở trên gai vai.",
+          "position": [
+            -0.083,
+            1.393,
+            -0.0787
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clavicle",
+      "type": "bone",
+      "region": "Chi trên",
+      "name": "Xương đòn",
+      "latinName": "Clavicula",
+      "modelUrl": "assets/models/skeletal-system/upper-limb/clavicle.glb",
+      "sizeBytes": 238168,
+      "landmarks": [
+        {
+          "id": "acromial-articular-surface-of-clavicle",
+          "name": "Diện khớp mỏm cùng",
+          "latinName": "Facies articularis acromialis",
+          "description": "Diện khớp ở đầu cùng vai, khớp nối với mỏm cùng vai của xương vai.",
+          "position": [
+            -0.1513,
+            1.4158,
+            -0.0354
+          ]
+        },
+        {
+          "id": "acromial-end",
+          "name": "Đầu cùng vai",
+          "latinName": "Extremitas acromialis",
+          "description": "Đầu ngoài của xương đòn, dẹt và rộng, khớp nối với mỏm cùng vai của xương vai.",
+          "position": [
+            -0.1385,
+            1.4242,
+            -0.0384
+          ]
+        },
+        {
+          "id": "clavicle-anterior-border",
+          "name": "Bờ trước",
+          "latinName": "Margo anterior",
+          "description": "Bờ trước xương đòn: phía ngoài lõm, mỏng và gồ ghề, phía trong lồi và dày.",
+          "position": [
+            -0.0516,
+            1.403,
+            0.0412
+          ]
+        },
+        {
+          "id": "clavicle-inferior-surface",
+          "name": "Mặt dưới",
+          "latinName": "Facies inferior",
+          "description": "Mặt dưới thân xương đòn rất gồ ghề, có chỗ bám của các dây chằng và một rãnh dọc cho cơ dưới đòn bám.",
+          "position": [
+            -0.0827,
+            1.4115,
+            "$-0"
+          ]
+        },
+        {
+          "id": "clavicle-posterior-border",
+          "name": "Bờ sau",
+          "latinName": "Margo posterior",
+          "description": "Bờ sau xương đòn: phía ngoài lồi, gồ ghề, phía trong lõm.",
+          "position": [
+            -0.0581,
+            1.4068,
+            0.025
+          ]
+        },
+        {
+          "id": "clavicle-superior-surface",
+          "name": "Mặt trên",
+          "latinName": "Facies superior",
+          "description": "Mặt trên thân xương đòn: phía ngoài gồ ghề, phía trong trơn nhẵn, sờ rất rõ ngay dưới da.",
+          "position": [
+            -0.0905,
+            1.42,
+            -0.0048
+          ]
+        },
+        {
+          "id": "sternal-articular-surface",
+          "name": "Diện khớp ức",
+          "latinName": "Facies articularis sternalis",
+          "description": "Diện khớp ở đầu ức, khớp nối với xương ức.",
+          "position": [
+            -0.0158,
+            1.4019,
+            0.0395
+          ]
+        },
+        {
+          "id": "sternal-end",
+          "name": "Đầu ức",
+          "latinName": "Extremitas sternalis",
+          "description": "Đầu trong của xương đòn, dày và to, khớp nối với xương ức.",
+          "position": [
+            -0.0281,
+            1.4158,
+            0.0384
+          ]
+        }
+      ]
+    }
+  ],
+  "movements": [
+    {
+      "id": "hip-abduction",
+      "type": "movement",
+      "region": "Chi dưới",
+      "name": "Dang đùi",
+      "modelUrl": "assets/models/movements/hip/hip-abduction.glb",
+      "sizeBytes": 2660104,
+      "description": "",
+      "muscles": [
+        "Cơ mông vừa Gluteus Medius",
+        "Cơ mông bé Gluteus Minimus",
+        "Cơ căng mạc rộng Tensor Fasciae Latae",
+        "Cơ hình lê Piriformis",
+        "Cơ bịt trong Obturator Internus",
+        "Cơ sinh đôi Gemellus"
+      ]
+    },
+    {
+      "id": "foot-dorsiflexion",
+      "type": "movement",
+      "region": "Chi dưới",
+      "name": "Gập lưng bàn chân",
+      "modelUrl": "assets/models/movements/foot/foot-dorsiflexion.glb",
+      "sizeBytes": 161112,
+      "description": "",
+      "muscles": [
+        "Cơ chày trước Tibialis Anterior",
+        "Cơ duỗi dài các ngón Extensor Digitorum Longus",
+        "Cơ duỗi dài ngón cái Extensor Hallucis Longus",
+        "Cơ mác ba Peroneus Tertius"
+      ]
+    },
+    {
+      "id": "elbow-extension",
+      "type": "movement",
+      "region": "Chi trên",
+      "name": "Duỗi cẳng tay",
+      "modelUrl": "assets/models/movements/elbow/elbow-extension.glb",
+      "sizeBytes": 2220424,
+      "description": "",
+      "muscles": [
+        "Cơ tam đầu cánh tay Triceps Brachii",
+        "Cơ khuỷu Anconeus"
+      ]
+    },
+    {
+      "id": "elbow-flexion",
+      "type": "movement",
+      "region": "Chi trên",
+      "name": "Gập cẳng tay",
+      "modelUrl": "assets/models/movements/elbow/elbow-flexion.glb",
+      "sizeBytes": 2249588,
+      "description": "",
+      "muscles": [
+        "Cơ nhị đầu cánh tay Biceps Brachii",
+        "Cơ cánh tay Brachialis",
+        "Cơ cánh tay - quay Brachioradialis",
+        "Cơ sấp tròn Pronator Teres"
+      ]
+    },
+    {
+      "id": "elbow-supination",
+      "type": "movement",
+      "region": "Chi trên",
+      "name": "Ngửa cẳng tay",
+      "modelUrl": "assets/models/movements/elbow/elbow-supination.glb",
+      "sizeBytes": 2206760,
+      "description": "",
+      "muscles": [
+        "Cơ nhị đầu cánh tay Biceps Brachii",
+        "Cơ ngửa Supinator",
+        "Cơ cánh tay - quay Brachioradialis"
+      ]
+    },
+    {
+      "id": "elbow-pronation",
+      "type": "movement",
+      "region": "Chi trên",
+      "name": "Sấp cẳng tay",
+      "modelUrl": "assets/models/movements/elbow/elbow-pronation.glb",
+      "sizeBytes": 2107212,
+      "description": "",
+      "muscles": [
+        "Cơ sấp tròn Pronator Teres",
+        "Cơ sấp vuông Pronator Quadratus",
+        "Cơ gấp cổ tay quay Flexor Carpi Radialis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2644 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "region": "elbow",
+      "prompt": "Cơ nào sau đây là cơ chủ vận duy nhất CHỈ thực hiện cử động gấp cẳng tay tại khớp khuỷu (cơ một khớp)?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ nhị đầu cánh tay",
+          "explanation": "Cơ nhị đầu cánh tay là cơ hai khớp, ngoài chức năng gấp cẳng tay còn tham gia ngửa cẳng tay và vận động khớp vai."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ cánh tay",
+          "explanation": "Cơ cánh tay nằm dưới cơ nhị đầu, bám nguyên ủy vào nửa dưới mặt trước xương cánh tay và bám tận vào mỏm vẹt, lồi củ xương trụ; đây là cơ một khớp và chức năng duy nhất của cơ là gấp cẳng tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ cánh tay quay",
+          "explanation": "Cơ cánh tay quay bám nguyên ủy ở mỏm trên lồi cầu ngoài xương cánh tay và bám tận ở mỏm trâm xương quay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ sấp tròn",
+          "explanation": "Cơ sấp tròn ngoài cử động gấp cẳng tay còn đóng vai trò chủ vận trong cử động sấp cẳng tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "elbow",
+      "prompt": "Hai cơ chủ vận đảm nhiệm cử động sấp cẳng tay là cơ sấp tròn và cơ sấp vuông nhận sự chi phối vận động từ dây thần kinh nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây thần kinh quay",
+          "explanation": "Dây thần kinh quay chi phối cho cơ ngửa và cơ cánh tay quay."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây thần kinh trụ",
+          "explanation": "Dây thần kinh trụ chi phối cơ gấp cổ tay trụ và nửa trong cơ gấp sâu các ngón."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây thần kinh giữa",
+          "explanation": "Dây thần kinh giữa (median nerve) phụ trách chi phối vận động cho cả hai cơ sấp chủ vận của cẳng tay là cơ sấp tròn và cơ sấp vuông."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây thần kinh cơ - da",
+          "explanation": "Dây thần kinh cơ - da chi phối cho các cơ vùng trước cánh tay gồm cơ nhị đầu và cơ cánh tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "elbow",
+      "prompt": "Về mặt giải phẫu, khớp khuỷu là một khớp phức tạp bao gồm 3 khớp nhỏ nào cùng chung một bao khớp và ổ khớp?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Khớp cánh tay - trụ, khớp cánh tay - quay, khớp quay - trụ xa",
+          "explanation": "Khớp quay - trụ xa nằm ở đầu dưới cẳng tay sát vùng cổ tay, không nằm trong phức hợp khớp khuỷu."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Khớp cánh tay - trụ, khớp cánh tay - quay, khớp quay - trụ gần",
+          "explanation": "Khớp khuỷu bao gồm ba khớp: khớp cánh tay - trụ (khớp ròng rọc), khớp cánh tay - quay (khớp chỏm cầu) và khớp quay - trụ gần (khớp trụ). Cả ba khớp này đều nằm chung trong một bao khớp và một ổ khớp."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Khớp cánh tay - trụ, khớp quay - trụ gần, khớp quay - trụ xa",
+          "explanation": "Khớp quay - trụ xa nằm ở đầu dưới cẳng tay sát vùng cổ tay, không nằm trong phức hợp khớp khuỷu."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Khớp cánh tay - quay, khớp quay - trụ gần, khớp quay - cổ tay",
+          "explanation": "Khớp quay - cổ tay thuộc liên kết vùng cổ tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "elbow",
+      "prompt": "Phức hợp khớp khuỷu được cấu tạo bởi 3 khớp nhỏ nằm chung trong một bao khớp. Trong đó, khớp giữa ròng rọc xương cánh tay và khuyết ròng rọc xương trụ thuộc loại khớp gì?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Khớp chỏm cầu",
+          "explanation": "Khớp cánh tay - quay mới là khớp chỏm cầu trong phức hợp khớp khuỷu."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Khớp ròng rọc (khớp bản lề)",
+          "explanation": "Khớp cánh tay - trụ là khớp ròng rọc (bản lề) có 1 trục quay nằm ngang, đảm nhiệm cử động gấp - duỗi cẳng tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Khớp trụ",
+          "explanation": "Khớp quay - trụ gần là khớp trụ có 1 trục dọc, đảm nhiệm cử động sấp - ngửa."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Khớp yên",
+          "explanation": "Khớp khuỷu không có khớp yên (khớp yên điển hình là khớp cổ tay - đốt bàn ngón cái)."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "elbow",
+      "prompt": "Cơ cánh tay quay (brachioradialis) có bám tận vào mỏm trâm xương quay nhận sự chi phối vận động từ dây thần kinh nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây thần kinh giữa",
+          "explanation": "Dây thần kinh giữa chi phối các cơ sấp và cơ gấp cẳng tay phía trong."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây thần kinh trụ",
+          "explanation": "Dây thần kinh trụ chi phối cơ gấp cổ tay trụ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây thần kinh quay",
+          "explanation": "Cơ cánh tay quay nằm ở vùng cẳng tay ngoài do dây thần kinh quay chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây thần kinh cơ - da",
+          "explanation": "Dây thần kinh cơ - da chi phối nhóm cơ cánh tay trước."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "elbow",
+      "prompt": "Dây chằng vòng xương quay (radial annular ligament) có vị trí bám và vai trò sinh cơ học nào tại khớp khuỷu?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Ôm lấy chỏm xương quay, hai đầu bám vào xương trụ, giúp chỏm xương quay xoay quanh trục dọc trong cử động sấp - ngửa.",
+          "explanation": "Dây chằng vòng xương quay ôm lấy chỏm xương quay phía trước, ngoài, sau và bám hai đầu vào xương trụ, giúp chỏm xương quay xoay tròn quanh trục dọc."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Bám từ mỏm trên lồi cầu trong đến mỏm khuỷu, chống lại lực vẹo ngoài.",
+          "explanation": "Đây là mô tả dây chằng bên trụ củng cố mặt trong khớp khuỷu."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Bám từ mỏm trên lồi cầu ngoài đến mỏm vẹt, giữ cố định mỏm khuỷu.",
+          "explanation": "Dây chằng vòng không bám vào mỏm trên lồi cầu hay mỏm vẹt."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Nối liền giữa hai đầu mỏm trâm xương trụ và mỏm trâm xương quay.",
+          "explanation": "Màng gian cốt mới là cấu trúc nối thân hai xương cẳng tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "elbow",
+      "prompt": "Các cơ chủ vận làm cử động ngửa cẳng tay khi cẳng tay đang ở tư thế sấp bao gồm các cơ nào và nhận sự chi phối từ dây thần kinh nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ nhị đầu cánh tay (thần kinh cơ - da) và Cơ ngửa (thần kinh quay).",
+          "explanation": "Cử động ngửa cẳng tay do cơ nhị đầu cánh tay (dây thần kinh cơ - da chi phối) và cơ ngửa (dây thần kinh quay chi phối) làm lực chủ vận chính."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ sấp tròn và Cơ sấp vuông (thần kinh giữa).",
+          "explanation": "Cơ sấp tròn và cơ sấp vuông thực hiện cử động sấp cẳng tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ cánh tay quay và Cơ khuỷu (thần kinh trụ).",
+          "explanation": "Cơ cánh tay quay gấp khuỷu; cơ khuỷu duỗi khuỷu do dây thần kinh quay chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ gấp cổ tay quay và Cơ duỗi cổ tay trụ (thần kinh quay).",
+          "explanation": "Đây là các cơ tác động lên khớp cổ tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "elbow",
+      "prompt": "Cơ cánh tay (brachialis) bám nguyên ủy ở nửa dưới mặt trước xương cánh tay và bám tận vào đâu?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Lồi củ xương quay",
+          "explanation": "Lồi củ xương quay là bám tận của cơ nhị đầu."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Mỏm trâm xương quay",
+          "explanation": "Mỏm trâm quay là bám tận của cơ cánh tay quay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Mỏm vẹt và lồi củ xương trụ",
+          "explanation": "Cơ cánh tay chạy xuống bám tận vào mỏm vẹt và lồi củ xương trụ; là cơ một khớp có chức năng duy nhất là gấp cẳng tay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Mỏm khuỷu xương trụ",
+          "explanation": "Mỏm khuỷu là bám tận của cơ tam đầu."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "elbow",
+      "prompt": "Rãnh nhị đầu ngoài (rãnh gian cơ ngoài vùng khuỷu/cánh tay) có thành phần thần kinh quan trọng nào đi qua?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây thần kinh giữa",
+          "explanation": "Dây thần kinh giữa đi trong rãnh nhị đầu trong cùng động tác cánh tay."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây thần kinh quay",
+          "explanation": "Dây thần kinh quay sau khi chui qua vách gian cơ ngoài đi xuống rãnh nhị đầu ngoài (giữa cơ cánh tay và cơ cánh tay quay) trước khi chia nhánh sâu và nông."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây thần kinh trụ",
+          "explanation": "Dây thần kinh trụ đi ở mặt sau mỏm trên lồi cầu trong."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây thần kinh nách",
+          "explanation": "Dây thần kinh nách đi ở vùng vai ra sau."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "elbow",
+      "prompt": "Rãnh thần kinh trụ nằm ở vị trí giải phẫu nào vùng khuỷu/cánh tay và chứa dây thần kinh trụ đi sát dưới da?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Mặt sau mỏm trên lồi cầu ngoài xương cánh tay",
+          "explanation": "Mỏm trên lồi cầu ngoài là nơi bám của các cơ duỗi cẳng tay."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Mặt sau mỏm trên lồi cầu trong xương cánh tay",
+          "explanation": "Dây thần kinh trụ đi từ cẳng tay xuống chui qua rãnh thần kinh trụ ở mặt sau mỏm trên lồi cầu trong xương cánh tay; tại đây thần kinh nằm rất nông ngay dưới da."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Rãnh gian mấu xương cánh tay",
+          "explanation": "Rãnh gian mấu chứa gân nhị đầu."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Hố khuỷu xương cánh tay",
+          "explanation": "Hố khuỷu chứa mỏm khuỷu khi duỗi cẳng tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "foot",
+      "prompt": "Trong phân tích dáng đi chuẩn, giai đoạn chống (stance phase) và giai đoạn đu (swing phase) lần lượt chiếm tỷ lệ bao nhiêu trong một chu kỳ dáng đi?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "50% giai đoạn chống và 50% giai đoạn đu",
+          "explanation": "Tỷ lệ 50/50 không phản ánh đúng nhịp sinh cơ học dáng đi bình thường."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "60% giai đoạn chống và 40% giai đoạn đu",
+          "explanation": "Trong một chu kỳ đi bình thường, thời gian chân tiếp xúc mặt đất (giai đoạn chống) chiếm khoảng 60%, còn thời gian chân nhấc khỏi mặt đất di chuyển về trước (giai đoạn đu) chiếm khoảng 40%."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "40% giai đoạn chống và 60% giai đoạn đu",
+          "explanation": "Tỷ lệ 40/60 bị ngược so với thực tế."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "70% giai đoạn chống và 30% giai đoạn đu",
+          "explanation": "Tỷ lệ giai đoạn chống tăng lên 70% thường chỉ gặp ở người già đi rất chậm hoặc bệnh nhân bị mất thăng bằng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "foot",
+      "prompt": "Yếu tố sinh cơ học cốt lõi nào sau đây được sử dụng để phân biệt giữa động tác đi (walking) và động tác chạy (running)?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Tốc độ di chuyển của cơ thể",
+          "explanation": "Tốc độ có thể chồng lấp nhau (đi bộ rất nhanh có thể nhanh hơn chạy chậm)2427."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Đi có giai đoạn chống kép (double support), còn chạy không có giai đoạn chống kép",
+          "explanation": "Tiêu chuẩn vàng để phân biệt là dáng đi luôn có thì chống kép (hai chân cùng chạm đất đồng thời)27, trong khi chạy hoàn toàn không có thì chống kép mà thay vào đó là giai đoạn bay tự do (cả hai chân cùng nhấc khỏi mặt đất)27."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Độ rộng bước chân khi chạy lớn hơn khi đi",
+          "explanation": "Đây là các biến số thay đổi tùy thuộc vào thói quen và vận tốc, không phải yếu tố định danh cơ học."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Chạy chỉ sử dụng mũi bàn chân để tiếp đất",
+          "explanation": "Đây là các biến số thay đổi tùy thuộc vào thói quen và vận tốc, không phải yếu tố định danh cơ học."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "foot",
+      "prompt": "Nhóm cơ nào bị tổn thương hoặc suy yếu dẫn đến tình trạng \"Bàn chân rủ\" (drop foot) làm gót chân chạm đất bất thường và mũi chân dễ bị vấp trong thì đu?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nhóm cơ bắp chân (cơ bắp chân và cơ dép)",
+          "explanation": "Nhóm cơ bắp chân đảm nhiệm cử động gập lòng bàn chân."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nhóm cơ trước xương chày (cơ chày trước, cơ duỗi dài các ngón)",
+          "explanation": "Nhóm cơ trước xương chày (chủ yếu là cơ chày trước) đảm nhiệm cử động gập lưng bàn chân để nâng mũi bàn chân cách đất trong thì đu. Khi bị tổn thương (như tổn thương dây thần kinh mác sâu/mác chung), mũi bàn chân rủ xuống gây ra dấu hiệu bàn chân rủ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Nhóm cơ mác bên (cơ mác dài và cơ mác ngắn)",
+          "explanation": "Nhóm cơ mác bên đóng vai trò chính trong cử động nghiêng ngoài bàn chân."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Nhóm cơ tam đầu đùi (hamstrings)",
+          "explanation": "Cơ tam đầu đùi có chức năng gấp gối và duỗi đùi."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "foot",
+      "prompt": "Dây thần kinh chày (tibial nerve) đi xuống cẳng chân sau, đi qua vị trí mốc giải phẫu nào ở cổ chân trước khi chia thành các nhánh thần kinh gan chân?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Đi phía trước mắt cá ngoài",
+          "explanation": "Nhánh dây thần kinh mác nông đi ở phía mu chân và mắt cá ngoài."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Đi trong rãnh phía sau dưới mắt cá trong",
+          "explanation": "Dây thần kinh chày đi cùng các gân cơ chày sau, gân gấp dài các ngón và mạch máu chày sau chui qua rãnh mắt cá trong (dưới dây chằng giữ gân gấp) để vào lòng bàn chân."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Đi ngay phía trước khớp quay - cổ tay",
+          "explanation": "Khớp quay - cổ tay thuộc chi trên."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Đi vòng qua cổ xương mác",
+          "explanation": "Vòng qua cổ xương mác là đường đi của dây thần kinh mác chung."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "foot",
+      "prompt": "Gân gót (gân Achilles) – gân lớn nhất và mạnh nhất cơ thể – được hợp thành từ gân bám tận của các đầu cơ nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Hai đầu cơ bắp chân (gastrocnemius) và cơ dép (soleus).",
+          "explanation": "Cơ tam đầu cẳng chân gồm cơ bắp chân nông (2 đầu) và cơ dép sâu (1 đầu) hợp lại thành gân gót (gân Achilles) bám vào xương gót."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ chày trước và cơ chày sau.",
+          "explanation": "Các gân cơ này không tham gia cấu tạo nên gân gót."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ mác dài, cơ mác ngắn và cơ mác ba.",
+          "explanation": "Các gân cơ này không tham gia cấu tạo nên gân gót."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ gấp dài ngón cái và cơ gấp dài các ngón.",
+          "explanation": "Các gân cơ này không tham gia cấu tạo nên gân gót."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "foot",
+      "prompt": "Vùng cổ chân (Tarsus) ở người được cấu tạo bởi tổng cộng bao nhiêu xương?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "7 xương",
+          "explanation": "Vùng cổ chân có 7 xương ngắn hình thể không đều: xương sên, xương gót, xương ghe, xương hộp và 3 xương chêm (chêm trong, chêm giữa, chêm ngoài)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "5 xương",
+          "explanation": "Bàn chân có 5 xương đốt bàn."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "8 xương",
+          "explanation": "Cổ tay có 8 xương."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "14 xương",
+          "explanation": "Mỗi bàn chân có 14 xương đốt ngón."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "foot",
+      "prompt": "Xương nào có kích thước lớn nhất và nằm ở phần sau dưới của cổ chân, gánh chịu tải trọng lớn khi gót chạm đất?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương gót (Calcaneus)",
+          "explanation": "Xương gót là xương lớn nhất và chắc nhất bàn chân, chịu khoảng 50% trọng lượng cơ thể khi đứng yên và chịu lực va chạm đầu tiên khi đi lại."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương sên",
+          "explanation": "Có kích thước nhỏ hơn và nằm ở vị trí phía trên/phía trước."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương hộp",
+          "explanation": "Có kích thước nhỏ hơn và nằm ở vị trí phía trên/phía trước."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương ghe",
+          "explanation": "Có kích thước nhỏ hơn và nằm ở vị trí phía trên/phía trước."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "foot",
+      "prompt": "Xương nào của cổ chân nằm ở phía trên xương gót và tiếp khớp trực tiếp với hai xương cẳng chân để tạo nên khớp cổ chân chính?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương sên (Talus)",
+          "explanation": "Xương sên nằm ở đỉnh vòm cổ chân, ròng rọc xương sên tiếp khớp với gọng kìm chày - mác để tạo nên khớp sên - cẳng chân."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương hộp",
+          "explanation": "Nằm ở phía trước không tiếp khớp trực tiếp với cẳng chân."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương ghe",
+          "explanation": "Nằm ở phía trước không tiếp khớp trực tiếp với cẳng chân."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương chêm trong",
+          "explanation": "Nằm ở phía trước không tiếp khớp trực tiếp với cẳng chân."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "foot",
+      "prompt": "Xương ghe (Navicular) nằm ở vị trí nào của bàn chân?",
+      "correctOptionId": "D",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nằm ở đầu ngón chân cái",
+          "explanation": "Vị trí không đúng."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nằm sát xương bánh chè",
+          "explanation": "Vị trí không đúng."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Ở bờ ngoài bàn chân, phía trước xương gót",
+          "explanation": "Nằm ở bờ ngoài là vị trí của xương hộp."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Ở bờ trong bàn chân, nằm phía trước xương sên và phía sau 3 xương chêm",
+          "explanation": "Xương ghe hình chiếc thuyền nằm ở bờ trong cổ chân, tiếp khớp phía sau với chỏm xương sên và phía trước với 3 xương chêm."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "foot",
+      "prompt": "Xương hộp (Cuboid) nằm ở bờ ngoài bàn chân tiếp khớp phía sau với xương gót và phía trước với hai xương đốt bàn chân nào?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương đốt bàn chân thứ I và thứ II",
+          "explanation": "Các xương đốt bàn phía trong tiếp khớp với 3 xương chêm."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương đốt bàn chân thứ IV và thứ V",
+          "explanation": "Xương hộp nằm ở phía ngoài, tạo nên bờ ngoài cổ chân, tiếp khớp phía sau với xương gót và phía trước với nền hai xương đốt bàn IV - V."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương đốt bàn chân thứ III",
+          "explanation": "Các xương đốt bàn phía trong tiếp khớp với 3 xương chêm."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Đốt xa ngón chân cái",
+          "explanation": "Các xương đốt bàn phía trong tiếp khớp với 3 xương chêm."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "hand",
+      "prompt": "Dấu hiệu lâm sàng đặc trưng \"Bàn tay rũ\" (wrist drop) xuất hiện do tổn thương dây thần kinh nào khi bị gãy thân xương cánh tay?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây thần kinh giữa",
+          "explanation": "Tổn thương dây thần kinh giữa gây teo mô cái và xuất hiện biến dạng \"Bàn tay khỉ\"."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây thần kinh trụ",
+          "explanation": "Tổn thương dây thần kinh trụ dẫn đến liệt các cơ gian cốt và cơ giun trong, tạo nên dấu hiệu \"Vuốt trụ\"."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây thần kinh quay",
+          "explanation": "Dây thần kinh quay đi trong rãnh thần kinh quay ở mặt sau thân xương cánh tay nên rất dễ bị tổn thương khi gãy xương cánh tay. Khi bị tổn thương, toàn bộ nhóm cơ duỗi cổ tay và duỗi các ngón tay bị liệt, dẫn đến dấu hiệu \"Bàn tay rũ\"."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây thần kinh cơ - da",
+          "explanation": "Dây thần kinh cơ - da chi phối vận động cho nhóm cơ vùng trước cánh tay (cơ nhị đầu, cơ cánh tay, cơ quạ - cánh tay)."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "hand",
+      "prompt": "Khớp quay - cổ tay (radiocarpal joint) được cấu tạo bởi sự tiếp khớp giữa diện khớp đầu dưới xương quay với các xương cổ tay nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương thuyền, xương bán nguyệt, xương tháp",
+          "explanation": "Khớp quay - cổ tay được cấu tạo về phía cẳng tay bởi xương quay, về phía bàn tay bởi các xương hàng trên cổ tay gồm xương thuyền, xương bán nguyệt và xương tháp."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương thuyền, xương thang, xương thê",
+          "explanation": "Xương thang và xương thê thuộc hàng dưới của các xương cổ tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương thuyền, xương cả, xương móc",
+          "explanation": "Xương cả và xương móc thuộc hàng dưới của các xương cổ tay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương bán nguyệt, xương tháp, xương đậu",
+          "explanation": "Xương đậu là một xương vừng nằm ở phía trước xương tháp và không tham gia vào diện khớp quay - cổ tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "hand",
+      "prompt": "Động tác dang các ngón tay (tách ngón 2, 4, 5 ra xa trục ngón giữa) được thực hiện chính bởi nhóm cơ nào ở bàn tay?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Các cơ gian cốt gan tay",
+          "explanation": "Các cơ gian cốt gan tay có chức năng chính là làm khép các ngón tay về phía ngón giữa."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Các cơ gian cốt mu tay",
+          "explanation": "Bốn cơ gian cốt mu tay bám vào mặt bên các xương đốt bàn tay và bám tận ở nền đốt gần; có chức năng làm dang ngón trỏ và ngón nhẫn ra xa ngón giữa, đồng thời làm nghiêng ngón giữa."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Các cơ giun",
+          "explanation": "Các cơ giun có chức năng chính là gấp đốt gần và duỗi đốt giữa, đốt xa các ngón."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Các cơ gấp ngón nông",
+          "explanation": "Các cơ gấp ngón nông đảm nhiệm cử động gấp đốt giữa các ngón tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "hand",
+      "prompt": "Biến dạng \"Bàn tay khỉ\" (monkey hand) do tổn thương dây thần kinh giữa ở cổ tay đặc trưng bởi tình trạng teo nhóm cơ nào và mất cử động nào của ngón cái?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Teo mô út, mất khả năng dang ngón cái",
+          "explanation": "Teo nhóm cơ mô út do tổn thương dây thần kinh trụ chi phối."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Teo mô cái, mất khả năng đối chiếu ngón cái",
+          "explanation": "Dây thần kinh giữa chi phối phần lớn các cơ mô cái (cơ dang ngắn, cơ ngắn gấp, cơ đối chiếu ngón cái); khi bị tổn thương ở cổ tay, mô cái teo nặng, ngón cái bị kéo khép nằm phẳng cùng mặt phẳng với các ngón khác và mất khả năng đối chiếu ngón cái, tạo nên biến dạng \"Bàn tay khỉ\"."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Teo các cơ gian cốt, mất khả năng khép ngón cái",
+          "explanation": "Teo các cơ gian cốt và mất khả năng khép ngón cái do tổn thương dây thần kinh trụ."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Teo mô cái, mất khả năng duỗi đốt xa ngón cái",
+          "explanation": "Duỗi đốt xa ngón cái do cơ duỗi dài ngón cái (dây thần kinh quay chi phối) thực hiện."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "hand",
+      "prompt": "Hàng dưới (hàng xa) của các xương cổ tay bao gồm 4 xương nào tính từ ngón cái (phía quay) sang ngón út (phía trụ)?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương Thuyền, xương Bán nguyệt, xương Tháp, xương Đậu",
+          "explanation": "Đây là 4 xương thuộc hàng trên (hàng gần) cổ tay."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương Thang, xương Thê, xương Cả, xương Móc",
+          "explanation": "Hàng dưới cổ tay gồm 4 xương tính từ ngoài vào trong: Thang (Trapezium), Thê (Trapezoid), Cả (Capitate), Móc (Hamate)."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương Thuyền, xương Thang, xương Cả, xương Móc",
+          "explanation": "Tên các xương bị xáo trộn giữa hai hàng."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương Thang, xương Thê, xương Tháp, xương Đậu",
+          "explanation": "Tên các xương bị xáo trộn giữa hai hàng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "hand",
+      "prompt": "Động tác khép các ngón tay (kéo các ngón 2, 4, 5 áp sát về phía ngón giữa) do nhóm cơ nội tại nào của bàn tay đảm nhiệm và do dây thần kinh nào chi phối?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ gian cốt mu tay – Dây thần kinh giữa",
+          "explanation": "Cơ gian cốt mu tay làm dang ngón tay và do thần kinh trụ chi phối."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ gian cốt gan tay – Dây thần kinh trụ",
+          "explanation": "Ba cơ gian cốt gan tay có chức năng khép các ngón tay về phía ngón giữa và do dây thần kinh trụ chi phối."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Các cơ giun – Dây thần kinh quay",
+          "explanation": "Các cơ giun làm gấp đốt gần, duỗi đốt giữa - xa."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ gian cốt mu tay – Dây thần kinh trụ",
+          "explanation": "Cơ gian cốt mu tay đảm nhiệm động tác dang ngón tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "hand",
+      "prompt": "Xương cổ tay nào đóng vai trò như một xương vừng giúp gia tăng cánh tay đòn và mômen quay cho gân cơ gấp cổ tay trụ?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương Đậu.",
+          "explanation": "Cơ gấp cổ tay trụ bám tận vào xương đậu; xương đậu nâng gân cơ ra xa trục quay khớp cổ tay, làm tăng cánh tay đòn và mômen quay cho cơ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương Thuyền.",
+          "explanation": "Các xương cổ tay này không phải là điểm bám tận trực tiếp tạo đòn bẩy nhô cao cho cơ gấp cổ tay trụ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương Bán nguyệt.",
+          "explanation": "Các xương cổ tay này không phải là điểm bám tận trực tiếp tạo đòn bẩy nhô cao cho cơ gấp cổ tay trụ."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương Móc.",
+          "explanation": "Các xương cổ tay này không phải là điểm bám tận trực tiếp tạo đòn bẩy nhô cao cho cơ gấp cổ tay trụ."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "hand",
+      "prompt": "Theo nguyên tắc hình bình hành lực, cử động khép bàn tay (nghiêng trụ) được tạo thành nhờ sự co đồng thời của cặp cơ đối kháng nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ gấp cổ tay trụ và Cơ duỗi cổ tay trụ.",
+          "explanation": "Nghiêng trụ xảy ra khi cơ gấp cổ tay trụ và cơ duỗi cổ tay trụ co đồng thời; thành phần gấp và duỗi triệt tiêu lẫn nhau, hợp lực kéo bàn tay nghiêng về phía trụ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ gấp cổ tay quay và Cơ duỗi cổ tay quay dài.",
+          "explanation": "Cơ gấp cổ tay quay phối hợp với cơ duỗi cổ tay quay tạo nên cử động dang bàn tay (nghiêng quay)."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ gan tay dài và Cơ sấp tròn.",
+          "explanation": "Các cặp cơ này không tạo hợp lực nghiêng trụ điển hình."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ gấp nông các ngón và Cơ duỗi các ngón.",
+          "explanation": "Các cặp cơ này không tạo hợp lực nghiêng trụ điển hình."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "hand",
+      "prompt": "Sự khác biệt cốt lõi về vị trí bám tận và thần kinh chi phối giữa Cơ gấp nông các ngón tay và Cơ gấp sâu các ngón tay là gì?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ gấp nông bám vào đốt giữa (thần kinh giữa chi phối); Cơ gấp sâu chui qua chẽ gân nông bám vào đốt xa (ngón 2-3 do thần kinh giữa, ngón 4-5 do thần kinh trụ chi phối).",
+          "explanation": "Gân cơ gấp nông tách 2 chẽ bám vào đốt giữa (dây giữa chi phối)62. Gân cơ gấp sâu chui qua chẽ gân nông bám vào nền đốt xa; ngón 2, 3 do dây giữa, ngón 4, 5 do dây trụ chi phối."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ gấp nông bám vào đốt xa; Cơ gấp sâu bám vào đốt gần.",
+          "explanation": "Mô tả sai vị trí bám tận hoặc dây thần kinh chi phối."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ gấp nông do thần kinh quay chi phối; Cơ gấp sâu do thần kinh trụ chi phối hoàn toàn.",
+          "explanation": "Mô tả sai vị trí bám tận hoặc dây thần kinh chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cả hai cơ đều bám tận vào nền xương đốt bàn tay và do thần kinh giữa chi phối.",
+          "explanation": "Mô tả sai vị trí bám tận hoặc dây thần kinh chi phối."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "hand",
+      "prompt": "Hàng gần (hàng trên) của các xương cổ tay bao gồm 4 xương xếp theo thứ tự lần lượt từ phía ngoài (phía ngón cái) vào phía trong (phía ngón út) là gì?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương thuyền, xương bán nguyệt, xương tháp, xương đậu",
+          "explanation": "Hàng gần xương cổ tay gồm 4 xương từ ngoài vào trong: xương thuyền (scaphoid), xương bán nguyệt (lunate), xương tháp (triquetrum) và xương đậu (pisiform)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương thuyền, xương thang, xương tháp, xương móc",
+          "explanation": "Xương thang và xương móc thuộc hàng xa."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương đậu, xương tháp, xương bán nguyệt, xương thuyền",
+          "explanation": "Thứ tự bị ngược từ trong ra ngoài."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương thang, xương thê, xương cả, xương móc",
+          "explanation": "Đây là 4 xương thuộc hàng xa (hàng dưới) cổ tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "head",
+      "prompt": "Khối xương sọ (Cranium) ở người được phân chia thành hai bộ phận chính nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương trán và Xương chẩm",
+          "explanation": "Phân chia không đúng về mặt giải phẫu học khối sọ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Vòm sọ và Cột sống",
+          "explanation": "Phân chia không đúng về mặt giải phẫu học khối sọ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Sọ não (Cerebral cranium) và Sọ mặt (Facial cranium)",
+          "explanation": "Khối xương sọ gồm sọ nào ở phía trên/sau (bao bọc bộ não) và sọ mặt ở phía trước/dưới (tạo nên khung mặt và các hốc giác quan)."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Sọ trước và Sọ sau",
+          "explanation": "Phân chia không đúng về mặt giải phẫu học khối sọ."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "head",
+      "prompt": "Trong toàn bộ các xương cấu tạo nên khối sọ mặt, xương nào là xương đơn di động duy nhất?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Xương trán",
+          "explanation": "Là các xương cố định dính liền qua các đường khớp sọ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương hàm dưới (Mandible)",
+          "explanation": "Xương hàm dưới là xương đơn lớn, tiếp khớp với xương thái dương qua khớp thái dương - hàm dưới, là xương duy nhất ở mặt có thể di động để cử động há/khép miệng và nhai."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương gò má",
+          "explanation": "Là các xương cố định dính liền qua các đường khớp sọ."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương hàm trên",
+          "explanation": "Là các xương cố định dính liền qua các đường khớp sọ."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "head",
+      "prompt": "Vòm sọ (Phần trên sọ não) được cấu tạo chính bởi các xương nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Hai xương đỉnh, một phần xương trán, xương chẩm và hai xương thái dương",
+          "explanation": "Vòm sọ dạng vòm cong bảo vệ não, hợp thành từ xương trán (ở trước), hai xương đỉnh (ở trên), xương chẩm (ở sau) và hai xương thái dương (ở hai bên)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Xương hàm trên và xương gò má",
+          "explanation": "Cấu tạo nên sọ mặt hoặc nền sọ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xương lá mía và xương lệ",
+          "explanation": "Cấu tạo nên sọ mặt hoặc nền sọ."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xương sàng và xương bướm",
+          "explanation": "Cấu tạo nên sọ mặt hoặc nền sọ."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "head",
+      "prompt": "Đường khớp vành (Coronal suture) ở vòm sọ nằm giữa các xương nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Giữa xương thái dương và xương đỉnh",
+          "explanation": "Là đường khớp vẩy (Squamous suture)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Giữa hai xương đỉnh và xương chẩm",
+          "explanation": "Là đường khớp chẩm / khớp Lamđa (Lambdoid suture)."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Giữa xương trán và hai xương đỉnh",
+          "explanation": "Khớp vành chạy ngang qua mặt trước vòm sọ, liên kết bờ sau xương trán với bờ trước hai xương đỉnh."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Giữa hai xương đỉnh với nhau",
+          "explanation": "Là đường khớp dọc (Sagittal suture)."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "head",
+      "prompt": "Dây thần kinh sọ nào chịu trách nhiệm chi phối vận động duy nhất cho tất cả các cơ bám da mặt (Cơ nét mặt)?",
+      "correctOptionId": "D",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây thần kinh hạ thiệt (Dây XII)",
+          "explanation": "Dây XII vận động cơ lưỡi."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây thần kinh phế vị (Dây X)",
+          "explanation": "Chi phối nội tạng."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây thần kinh tam thoa (Dây V)",
+          "explanation": "Dây V chi phối cảm giác mặt và vận động cơ nhai."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây thần kinh mặt (Dây thần kinh sọ VII - Facial nerve)",
+          "explanation": "Dây thần kinh VII chui ra khỏi sọ qua lỗ trâm chũm, đi vào tuyến màng tai rồi phân nhánh vận động cho toàn bộ các cơ nét mặt."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "head",
+      "prompt": "Dấu hiệu lâm sàng điển hình nhất khi bệnh nhân bị liệt dây thần kinh mặt (Dây VII) một bên là gì?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Mất cảm giác đau toàn bộ vùng mặt",
+          "explanation": "Thuộc chức năng của các dây thần kinh sọ khác."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Mất cử động ngước đầu",
+          "explanation": "Thuộc chức năng của các dây thần kinh sọ khác."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Mặt bị lệch sang BÊN LÀNH, mất các nếp nhăn tự nhiên ở bên bị liệt và không mím chặt môi được",
+          "explanation": "Do các cơ nét mặt bên liệt bị mất trương lực, lực co của các cơ bên lành sẽ kéo lệch nhân trung, nếp mũi môi và góc miệng về phía BÊN LÀNH."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Liệt các cơ vận động nhãn cầu",
+          "explanation": "Thuộc chức năng của các dây thần kinh sọ khác."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "head",
+      "prompt": "Thóp trước (Bregma) ở trẻ sơ sinh có hình thể và vị trí giải phẫu như thế nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Hình van, nằm ở gốc mũi",
+          "explanation": "Mô tả sai vị trí thóp sọ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Hình tròn, nằm ở vùng thái dương",
+          "explanation": "Mô tả sai vị trí thóp sọ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Hình tứ giác, nằm ở điểm giao giữa xương trán và hai xương đỉnh",
+          "explanation": "Thóp trước là màng liên kết hình tứ giác nằm ở ngã tư giữa đường khớp vành và đường khớp dọc, kết nối xương trán và hai xương đỉnh."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Hình tam giác, nằm giữa xương đỉnh và xương chẩm",
+          "explanation": "Là thóp sau (Lambda) có hình tam giác."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "head",
+      "prompt": "Bụng trán của cơ trên sọ (Frontal belly of epicranius) khi co sẽ tác động lên da vùng trán như thế nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Kéo mép sang hai bên",
+          "explanation": "Do các cơ quanh mắt và miệng đảm nhiệm."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nhắm chặt mắt",
+          "explanation": "Do các cơ quanh mắt và miệng đảm nhiệm."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Kéo da cung mày lên, tạo nên các nếp nhăn NGANG ở trán (biểu lộ sự kinh ngạc hay sợ hãi)",
+          "explanation": "Bụng trán bám vào da vùng mày, khi co kéo nâng lông mày lên trên làm xuất hiện các nếp nhăn chạy ngang trên da trán."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Tạo nếp nhăn đứng giữa hai lông mày",
+          "explanation": "Do cơ mày (Corrugator supercilii) đảm nhiệm."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "head",
+      "prompt": "Phần mi (Palpebral part) của cơ vòng mắt (Orbicularis oculi) có chức năng sinh lý chính là gì?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Co khép nhẹ hai mi mắt (Cử động nhắm mắt nhẹ nhàng khi ngủ hoặc chớp mắt)",
+          "explanation": "Phần mi nằm ngay trong bề dày hai mi mắt, khi co nhẹ nhàng áp sát hai bờ mi vào nhau giúp chớp mắt và nhắm mắt thụ động."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Kéo lông mày xuống",
+          "explanation": "Không phải chức năng của phần mi cơ vòng mắt."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Xoay nhãn cầu",
+          "explanation": "Không phải chức năng của phần mi cơ vòng mắt."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Mở to mắt",
+          "explanation": "Không phải chức năng của phần mi cơ vòng mắt."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "head",
+      "prompt": "Cơ vòng miệng (Orbicularis oris) là một tấm cơ phát triển tốt chạy vòng quanh lỗ miệng. Chức năng chính của cơ này là gì?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Thè lưỡi",
+          "explanation": "Thuộc về các cơ hạ hàm dưới, cơ lưỡi hoặc cơ nâng góc miệng."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Kéo nhe răng nanh",
+          "explanation": "Thuộc về các cơ hạ hàm dưới, cơ lưỡi hoặc cơ nâng góc miệng."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Khép kín môi, mím miệng (khi mút, nhai, thổi hoặc nói)",
+          "explanation": "Các sợi cơ vòng miệng chạy khép kín quanh vành môi, khi co làm môi mím chặt, ép sát vào răng hoặc nhô ra trước khi huýt sáo, thổi."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Há rộng mồm",
+          "explanation": "Thuộc về các cơ hạ hàm dưới, cơ lưỡi hoặc cơ nâng góc miệng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "hip",
+      "prompt": "Dây chằng nào dày chắc nhất nằm ở mặt trước bao khớp hông (khớp chậu - đùi), đóng vai trò chính trong việc hạn chế sự duỗi quá mức của khớp đùi?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây chằng chậu - đùi (Iliofemoral ligament)",
+          "explanation": "Dây chằng chậu - đùi (dây chằng Bigelow) là dây chằng mạnh nhất củng cố phía trước bao khớp hông, giúp ngăn chặn đùi bị duỗi quá mức."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây chằng ngồi - đùi",
+          "explanation": "Dây chằng ngồi - đùi củng cố phía sau bao khớp."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây chằng mu - đùi",
+          "explanation": "Dây chằng mu - đùi củng cố phía dưới trong bao khớp."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây chằng chỏm xương đùi",
+          "explanation": "Dây chằng chỏm xương đùi nằm bên trong ổ khớp, chủ yếu mang mạch máu nuôi chỏm và làm gối đệm chấn động."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "hip",
+      "prompt": "Cơ thắt lưng - chậu (iliopsoas) – cơ chủ vận gấp đùi mạnh nhất – bám tận vào vị trí giải phẫu nào trên xương đùi?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Mấu chuyển lớn xương đùi",
+          "explanation": "Mấu chuyển lớn là nơi bám tận của cơ mông vừa, cơ mông bé, cơ hình lê."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Mấu chuyển bé xương đùi",
+          "explanation": "Cơ thắt lưng - chậu (gồm cơ thắt lưng lớn và cơ chậu) hội tụ chạy xuống bám tận vào mấu chuyển bé xương đùi."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Đường gian mấu chuyển",
+          "explanation": "Đường gian mấu nằm ở mặt trước cổ xương đùi."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Lồi cầu trong xương đùi",
+          "explanation": "Lồi cầu trong nằm ở đầu dưới xương đùi."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "hip",
+      "prompt": "Tổn thương dây thần kinh mông trên (superior gluteal nerve) dẫn đến liệt cơ mông vừa và cơ mông bé, gây ra dấu hiệu lâm sàng biến dạng dáng đi đặc trưng nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dấu hiệu Trendelenburg (khung chậu bên chân đu bị rơi xuống khi đứng một chân)",
+          "explanation": "Cơ mông vừa và cơ mông bé do dây thần kinh mông trên chi phối. Khi bị liệt, cơ không giữ cân bằng được khung chậu ở chân trụ, khiến khung chậu bên đối diện (bên chân đu) bị nghiêng xệ xuống (dấu hiệu Trendelenburg dương tính)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dấu hiệu bàn chân rũ",
+          "explanation": "Dấu hiệu bàn chân rũ do liệt dây thần kinh mác sâu/mác chung."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dáng đi chấm phẩy (quét vòng)",
+          "explanation": "Dáng đi quét vòng gặp ở bệnh nhân di chứng đột quỵ liệt nửa người."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dấu hiệu biến dạng bàn tay khỉ",
+          "explanation": "Bàn tay khỉ do tổn thương thần kinh giữa ở chi trên."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "hip",
+      "prompt": "Bệnh nhân bị tổn thương dây thần kinh mông dưới (inferior gluteal nerve) sẽ gặp khó khăn nghiêm trọng nhất trong động tác chức năng nào?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dang đùi ra ngoài",
+          "explanation": "Dang đùi do cơ mông vừa và mông bé (thần kinh mông trên chi phối)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Đứng dậy từ tư thế ngồi trên ghế hoặc leo cầu thang",
+          "explanation": "Dây thần kinh mông dưới chi phối độc quyền cho cơ mông lớn – cơ chủ vận duỗi đùi mạnh. Khi liệt cơ mông lớn, bệnh nhân khó duỗi đùi chống lại trọng lực nên không thể tự đứng dậy khỏi ghế nếu không chống tay trợ lực."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Gấp cẳng chân tại khớp gối",
+          "explanation": "Gấp cẳng chân do nhóm cơ tam đầu đùi (thần kinh tọa chi phối)."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Khép đùi vào trong",
+          "explanation": "Khép đùi do nhóm cơ khép (thần kinh bịt chi phối)."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "hip",
+      "prompt": "Cơ thắt lưng - chậu (iliopsoas) ngoài chức năng chính là gấp đùi mạnh nhất còn có ảnh hưởng sinh cơ học nào đến cột sống thắt lưng khi cơ bị co căng?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Làm gia tăng độ ưỡn cột sống thắt lưng (hyperlordosis).",
+          "explanation": "Khi cơ thắt lưng - chậu bị co căng, lực kéo mấu chuyển bé và thân đốt sống thắt lưng làm khung chậu nghiêng trước và làm tăng độ ưỡn thắt lưng."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Làm mất hoàn toàn độ ưỡn và gây gù cột sống thắt lưng.",
+          "explanation": "Độ ưỡn thắt lưng giảm khi cơ này được thả lỏng (như khi ngồi)."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Làm vẹo cột sống ngực sang bên đối diện.",
+          "explanation": "Cơ tác động chính lên độ ưỡn thắt lưng chứ không gây vẹo ngực hay cố định khớp cùng chậu."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cố định hoàn toàn khớp cùng chậu không cho xoay.",
+          "explanation": "Cơ tác động chính lên độ ưỡn thắt lưng chứ không gây vẹo ngực hay cố định khớp cùng chậu."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "hip",
+      "prompt": "Khi bị tổn thương dây thần kinh mông trên làm liệt cơ mông vừa, khung chậu của bệnh nhân sẽ bị nghiêng rơi về phía nào khi đứng trụ trên chân bên tổn thương?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nghiêng rơi xuống về phía bên chân đu (chân đối diện).",
+          "explanation": "Khi đứng một chân, cơ mông vừa bên trụ co để giữ khung chậu cân bằng. Liệt cơ mông vừa làm khung chậu bên chân đu đối diện bị xệ rơi xuống (dấu hiệu Trendelenburg)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nghiêng nâng cao lên về phía bên chân đu.",
+          "explanation": "Không phản ánh đúng cơ chế sinh cơ học của dấu hiệu Trendelenburg."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Khung chậu hoàn toàn giữ cân bằng không bị xê dịch.",
+          "explanation": "Không phản ánh đúng cơ chế sinh cơ học của dấu hiệu Trendelenburg."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Xoay tròn 360 độ quanh trục đứng dọc.",
+          "explanation": "Không phản ánh đúng cơ chế sinh cơ học của dấu hiệu Trendelenburg."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "hip",
+      "prompt": "Dây thần kinh bịt (obturator nerve) đảm nhiệm chi phối vận động cho nhóm cơ nào ở vùng đùi?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nhóm cơ khép đùi ở vùng đùi trong (cơ khép dài, khép ngắn, khép lớn, cơ thon).",
+          "explanation": "Dây thần kinh bịt chui qua kênh bịt chi phối vận động cho các cơ nhóm khép ở vùng đùi trong."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nhóm cơ tứ đầu đùi ở vùng đùi trước.",
+          "explanation": "Nhóm cơ tứ đầu đùi do dây thần kinh đùi chi phối."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Nhóm cơ tam đầu đùi (hamstrings) ở vùng đùi sau.",
+          "explanation": "Nhóm cơ tam đầu đùi (hamstrings) do dây thần kinh tọa chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Nhóm cơ mông ở vùng mông.",
+          "explanation": "Nhóm cơ mông do dây thần kinh mông trên và mông dưới chi phối."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "hip",
+      "prompt": "Mặc dù đều thuộc loại khớp chỏm cầu có 3 độ tự do, khớp hông có độ linh hoạt kém hơn khớp vai nhưng lại có độ ổn định chắc chắn hơn nhiều do các nguyên nhân sinh cơ học nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Diện khớp ổ cối bao trùm chỏm đùi sâu hơn, hệ thống dây chằng cực kỳ phát triển chắc chắn và có nhiều khối cơ dày khỏe bao quanh.",
+          "explanation": "Khớp hông vững chắc nhờ ổ cối sâu bao trùm chỏm đùi, dây chằng củng cố rất dày chắc (dây chằng chậu - đùi, mu - đùi, ngồi - đùi) và khối cơ mông/đùi rất phát triển."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Khớp hông chỉ có 1 độ tự do vận động nên không thể xoay.",
+          "explanation": "Khớp hông có 3 độ tự do đầy đủ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Bao khớp hông mỏng hơn bao khớp vai và không có dây chằng củng cố.",
+          "explanation": "Bao khớp hông rất dày và dây chằng cực kỳ chắc chắn."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Khớp hông không có sụn viền tăng chiều sâu diện khớp.",
+          "explanation": "Khớp hông có sụn viền ổ cối giúp gia tăng chiều sâu diện khớp."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "hip",
+      "prompt": "Trục của cổ xương đùi hợp với trục dọc của thân xương đùi một góc bình thường khoảng bao nhiêu độ?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Khoảng 125 độ",
+          "explanation": "Trục cổ xương đùi hợp với trục thân xương đùi một góc nghiêng sinh lý khoảng 125 độ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Khoảng 90 độ",
+          "explanation": "Không đúng với góc cổ - thân xương đùi sinh lý."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Khoảng 160 độ",
+          "explanation": "Không đúng với góc cổ - thân xương đùi sinh lý."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Khoảng 180độ  (thẳng hàng hoàn toàn)",
+          "explanation": "Không đúng với góc cổ - thân xương đùi sinh lý."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "hip",
+      "prompt": "Nhóm cơ tam đầu đùi (hamstrings) bao gồm 3 cơ nào, bám nguyên ủy chung tại vị trí nào và do dây thần kinh nào chi phối?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ nhị đầu đùi, cơ bán gân, cơ bán màng; nguyên ủy tại Ụ ngồi; chi phối bởi Thần kinh tọa.",
+          "explanation": "Nhóm hamstrings gồm cơ nhị đầu đùi, cơ bán gân và cơ bán màng; bám nguyên ủy từ ụ ngồi và do dây thần kinh tọa chi phối."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ thẳng đùi, cơ rộng trong, cơ rộng ngoài; nguyên ủy tại Gai chậu; chi phối bởi Thần kinh đùi.",
+          "explanation": "Đây là các cơ thuộc nhóm cơ tứ đầu đùi."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ nhị đầu đùi, cơ thẳng đùi, cơ thon; nguyên ủy tại Mào chậu; chi phối bởi Thần kinh bịt.",
+          "explanation": "Nhầm lẫn các cơ thuộc nhóm đùi trước, nhóm khép hoặc mông."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ mông lớn, cơ mông vừa, cơ mông bé; nguyên ủy tại Xương cùng; chi phối bởi Thần kinh mông.",
+          "explanation": "Nhầm lẫn các cơ thuộc nhóm đùi trước, nhóm khép hoặc mông."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "knee",
+      "prompt": "Trong sinh cơ học vận động, sự co cơ được gọi là co cơ đẳng trường (isometric contraction) khi xảy ra điều kiện nào sau đây?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Chiều dài của cơ không thay đổi trong quá trình co cơ",
+          "explanation": "Co cơ đẳng trường xảy ra khi trương lực cơ gia tăng nhưng chiều dài của cơ không thay đổi và không tạo ra cử động khớp."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Chiều dài sợi cơ ngắn lại và hai điểm bám tiến lại gần nhau",
+          "explanation": "Sợi cơ ngắn lại và hai điểm bám nguyên ủy - bám tận tiến lại gần nhau là đặc điểm của sự co cơ hướng tâm (concentric contraction)13."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Chiều dài sợi cơ dài ra và hai điểm bám tách xa nhau",
+          "explanation": "Sợi cơ dài ra và hai điểm bám tách xa nhau là đặc điểm của sự co cơ ly tâm (excentric contraction)13."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Sợi cơ thay đổi chiều dài để tạo ra cử động quay của khớp",
+          "explanation": "Khi có sự thay đổi chiều dài sợi cơ để tạo ra cử động khớp thì đó là sự co cơ đẳng trương (isotonic contraction)12."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "knee",
+      "prompt": "Khái niệm \"Chuỗi động kín\" (closed kinematic chain) trong sinh cơ học hệ vận động được định nghĩa như thế nào?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Chuyển động chỉ diễn ra ở một khớp duy nhất và phân đoạn xa hoàn toàn tự do",
+          "explanation": "Phân đoạn xa tự do di chuyển trong không gian là đặc điểm của chuỗi động mở (open kinematic chain)7."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Phân đoạn xa của chi thể bị cố định, khi cơ co sẽ gây tác động gián tiếp lên tất cả các phân đoạn liên quan",
+          "explanation": "Trong chuỗi động kín, phân đoạn xa bị cố định (như bàn chân bám chặt trên mặt đất), khi một cơ co sẽ gây tác động gián tiếp lên sự di chuyển trong không gian của tất cả các phân đoạn chi thể."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Chuyển động ở khớp này hoàn toàn độc lập và không ảnh hưởng đến các khớp lân cận",
+          "explanation": "Trong chuỗi động kín, các chuyển động ở các khớp liên quan chặt chẽ và phụ thuộc lẫn nhau."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Các cơ đối kháng hoàn toàn thả lỏng để cơ chủ vận co tối đa",
+          "explanation": "Trong bất kỳ chuyển động nào, cơ đối kháng luôn co ly tâm để điều hòa cử động nhịp nhàng chứ không thả lỏng hoàn toàn."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "knee",
+      "prompt": "Ý nghĩa sinh cơ học chính của xương bánh chè đối với hoạt động của cơ tứ đầu đùi tại khớp gối là gì?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Bảo vệ gân cơ tứ đầu đùi không bị đứt khi gập gối tối đa",
+          "explanation": "Dây chằng bánh chè chịu lực căng lớn khi co cơ chứ không đơn thuần bảo vệ gân."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Làm tăng cánh tay đòn của lực cơ tứ đầu đùi, từ đó làm gia tăng mômen quay duỗi gối",
+          "explanation": "Xương bánh chè là xương vừng lớn nhất cơ thể; nhờ nâng gân cơ ra xa trục quay khớp gối, nó làm tăng chiều dài cánh tay đòn, từ đó làm tăng mômen quay duỗi gối của cơ tứ đầu."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Giảm ma sát giữa xương chày và xương đùi khi vận động",
+          "explanation": "Việc giảm ma sát diện khớp do sụn khớp và bao hoạt dịch đảm nhiệm."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cố định định hướng di chuyển của sụn chêm trong ổ khớp",
+          "explanation": "Sụn chêm có vai trò phân bố đều lực nén và làm thích ứng diện khớp chày - đùi."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "knee",
+      "prompt": "Dây chằng chéo trước (Anterior Cruciate Ligament - ACL) của khớp gối có vị trí bám nguyên ủy và bám tận giải phẫu như thế nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Bám từ mặt trong lồi cầu ngoài xương đùi đến diện gian lồi cầu trước xương chày",
+          "explanation": "Dây chằng chéo trước (ACL) đi từ mặt trong của lồi cầu ngoài xương đùi, chạy hướng xuống dưới, ra trước và vào trong để bám vào diện gian lồi cầu trước xương chày."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Bám từ mặt ngoài lồi cầu trong xương đùi đến diện gian lồi cầu sau xương chày",
+          "explanation": "Đây là hướng đi của dây chằng chéo sau (PCL)."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Bám từ mỏm trên lồi cầu ngoài xương đùi đến chỏm xương mác",
+          "explanation": "Đây là dây chằng bên mác (LCL)."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Bám từ xương bánh chè đến lồi củ xương chày",
+          "explanation": "Đây là dây chằng bánh chè."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "knee",
+      "prompt": "Trong cử động xoay trong và xoay ngoài cẳng chân (khi khớp gối đang ở tư thế gập), sự di chuyển khớp xảy ra chủ yếu giữa các cấu trúc giải phẫu nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Giữa sụn chêm và lồi cầu xương chày.",
+          "explanation": "Khi gối gập, cử động xoay trong/xoay ngoài cẳng chân xảy ra chủ yếu giữa mặt dưới sụn chêm và lồi cầu xương chày."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Giữa lồi cầu xương đùi và sụn chêm.",
+          "explanation": "Cử động gấp - duỗi gối mới xảy ra chủ yếu giữa lồi cầu xương đùi và mặt trên sụn chêm."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Giữa xương bánh chè và lồi cầu xương đùi.",
+          "explanation": "Không phải mặt khớp chính tạo cử động xoay cẳng chân."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Giữa chỏm xương mác và lồi cầu ngoài xương chày.",
+          "explanation": "Không phải mặt khớp chính tạo cử động xoay cẳng chân."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "knee",
+      "prompt": "Dây thần kinh mác sâu (deep fibular nerve) chi phối vận động cho nhóm cơ nào ở cẳng chân và cử động chính của nhóm cơ này là gì?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nhóm cơ cẳng chân trước (cơ chày trước, cơ duỗi dài các ngón, cơ duỗi dài ngón cái, cơ mác ba); cử động chính là Gập lưng bàn chân.",
+          "explanation": "Dây thần kinh mác sâu chi phối khoang cẳng chân trước; nhóm cơ này thực hiện gập lưng bàn chân và duỗi các ngón chân."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nhóm cơ cẳng chân sau (cơ tam đầu cẳng chân, cơ chày sau); cử động chính là Gập lòng bàn chân.",
+          "explanation": "Nhóm cơ cẳng chân sau do dây thần kinh chày chi phối."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Nhóm cơ cẳng chân ngoài (cơ mác dài, cơ mác ngắn); cử động chính là Nghiêng ngoài bàn chân.",
+          "explanation": "Nhóm cơ cẳng chân ngoài do dây thần kinh mác nông chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Nhóm cơ đùi sau (hamstrings); cử động chính là Gấp gối.",
+          "explanation": "Nhóm đùi sau do dây thần kinh tọa chi phối."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "knee",
+      "prompt": "Hai cơ thuộc nhóm cẳng chân ngoài là Cơ mác dài (peroneus longus) và Cơ mác ngắn (peroneus brevis) có chức năng sinh cơ học chính là gì?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nghiêng ngoài bàn chân (eversion) và trợ vận gập lòng bàn chân.",
+          "explanation": "Gân cơ mác dài và mác ngắn lượn sau mắt cá ngoài giúp nghiêng ngoài bàn chân và trợ vận gập lòng."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nghiêng trong bàn chân (inversion) và gập lưng bàn chân.",
+          "explanation": "Nghiêng trong và gập lưng do cơ chày trước và cơ chày sau đảm nhiệm."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Gấp các ngón chân và xoay trong khớp gối.",
+          "explanation": "Không đúng chức năng của nhóm cơ mác ngoài."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Duỗi gối và nâng đùi.",
+          "explanation": "Không đúng chức năng của nhóm cơ mác ngoài."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "knee",
+      "prompt": "Cơ nhị đầu đùi (Biceps femoris) ở mặt sau đùi được cấu tạo bởi hai đầu (đầu dài và đầu ngắn). Nguyên ủy và sự chi phối thần kinh giữa hai đầu này có sự khác biệt giải phẫu như thế nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Đầu dài bám vào Mấu chuyển lớn (thần kinh mông trên); Đầu ngắn bám vào Củ cơ khép (thần kinh bịt)",
+          "explanation": "Mô tả sai nguyên ủy và phân bố thần kinh của hai đầu cơ nhị đầu đùi."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cả hai đầu đều bám vào Ụ ngồi và do dây thần kinh đùi chi phối",
+          "explanation": "Mô tả sai nguyên ủy và phân bố thần kinh của hai đầu cơ nhị đầu đùi."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Đầu dài bám vào Ụ ngồi (do nhánh Chày của thần kinh tọa chi phối); Đầu ngắn bám vào Đường ráp xương đùi (do nhánh Mác chung của thần kinh tọa chi phối)",
+          "explanation": "Đầu dài cơ nhị đầu đùi bám từ ụ ngồi xương chậu và do phần thần kinh chày chi phối; đầu ngắn bám từ đường ráp xương đùi và do phần thần kinh mác chung chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Đầu dài bám vào Gai chậu trước dưới (thần kinh đùi chi phối); Đầu ngắn bám vào Ụ ngồi (thần kinh bịt chi phối)",
+          "explanation": "Mô tả sai nguyên ủy và phân bố thần kinh của hai đầu cơ nhị đầu đùi."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "knee",
+      "prompt": "Gân bám tận của cơ bán màng (Semimembranosus) ở mặt sau trong đầu trên xương chày chia thành 3 chẽ (thường gọi là gân chân ngỗng sâu). Một trong ba chẽ gân này quặt ngược lên trên ra ngoài để tạo thành cấu trúc dây chằng quan trọng nào gia cố cho bao khớp gối phía sau?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây chằng bên chày (MCL)",
+          "explanation": "Không do chẽ gân cơ bán màng tạo thành."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây chằng khoeo cung (Arcuate popliteal ligament)",
+          "explanation": "Không do chẽ gân cơ bán màng tạo thành."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây chằng khoeo chéo (Oblique popliteal ligament)",
+          "explanation": "Chẽ quặt ngược của gân cơ bán màng đi ngược lên trên ra ngoài, hòa vào bao khớp gối phía sau để tạo nên Dây chằng khoeo chéo, giúp ngăn cản cử động duỗi quá mức khớp gối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây chằng chéo trước (ACL)",
+          "explanation": "Không do chẽ gân cơ bán màng tạo thành."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "knee",
+      "prompt": "Bó cơ rộng trong chéo (Vastus Medialis Obliquus - VMO) thuộc phần dưới của cơ rộng trong có các sợi cơ đi chéo khoảng 50-55 độ bám vào bờ trong xương bánh chè. Vai trò sinh cơ học đặc biệt quan trọng của VMO là gì?",
+      "correctOptionId": "D",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Khóa cứng khớp gối ở tư thế gấp",
+          "explanation": "Không phải chức năng sinh cơ học của VMO."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Làm xoay ngoài cẳng chân khi gối gấp",
+          "explanation": "Không phải chức năng sinh cơ học của VMO."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Hỗ trợ cơ thắt lưng chậu gấp hông",
+          "explanation": "Không phải chức năng sinh cơ học của VMO."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Giữ cho xương bánh chè không bị trật lệch ra ngoài ở những độ duỗi gối cuối cùng",
+          "explanation": "Lực kéo của cơ tứ đầu đùi nói chung có xu hướng kéo xương bánh chè lệch ra ngoài. Bó VMO với hướng sợi chéo sang trong kéo định tâm xương bánh chè nằm đúng rãnh lồi cầu đùi, chống lại trật bánh chè ra ngoài."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "shoulder",
+      "prompt": "Khớp vai (khớp ổ chảo - cánh tay) có cấu trúc giải phẫu nào giúp làm tăng chiều sâu của ổ chảo xương vai để tiếp khớp tốt hơn với chỏm xương cánh tay?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Bao hoạt dịch dưới mỏm cùng vai",
+          "explanation": "Bao hoạt dịch dưới mỏm cùng vai nằm phía ngoài bao khớp, có vai trò giảm ma sát khi các cơ vùng vai vận động."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Sụn viền ổ chảo (glenoid labrum)",
+          "explanation": "Ổ chảo xương vai rất nông (chỉ bằng 1/3 đến 1/4 diện khớp của chỏm xương cánh tay); nhờ có sụn viền ổ chảo (glenoid labrum) bám quanh viền ổ chảo nên chiều sâu của ổ khớp được gia tăng."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây chằng quạ - cánh tay",
+          "explanation": "Dây chằng quạ - cánh tay đi từ mỏm quạ đến bao khớp, đóng vai trò tăng cường cho mặt trên bao khớp."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Bao khớp xơ dày chắc",
+          "explanation": "Bao khớp vai thực tế mỏng và kích thước rộng chứ không dày chắc, giúp tạo biên độ vận động lớn cho cánh tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "shoulder",
+      "prompt": "Về mặt sinh cơ học, yếu tố nào sau đây là nguyên nhân chính khiến khớp vai trở thành khớp dễ bị trật (tổn thương) nhất trong cơ thể?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Diện khớp chỏm cầu quá nhỏ so với diện ổ chảo",
+          "explanation": "Chỏm xương cánh tay thực tế có diện khớp lớn gấp 3 - 4 lần diện ổ chảo, khiến chỏm dễ bị trượt ra ngoài khi có lực tác động."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Khớp chỉ có 1 độ tự do vận động nên dễ bị kẹt khớp",
+          "explanation": "Khớp vai là khớp chỏm cầu điển hình có 3 độ tự do với 6 cử động chính (gấp-duỗi, dang-khép, xoay trong-xoay ngoài và quay vòng)."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Bao khớp mỏng, các dây chằng củng cố không đủ và biên độ vận động quá lớn",
+          "explanation": "Khớp vai linh hoạt nhất cơ thể nhưng đồng thời cũng hay bị tổn thương nhất do bao khớp mỏng, các dây chằng không đủ chắc chắn và các động tác có biên độ rất lớn."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Không có các gân cơ đan vào bao khớp để hỗ trợ giữ chỏm xương",
+          "explanation": "Sợi gân của các cơ thuộc nhóm chóp xoay (cơ trên gai, dưới gai, dưới vai, tròn bé) đan trực tiếp vào bao khớp để giúp giữ vững chỏm xương."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "shoulder",
+      "prompt": "Hai cơ nào sau đây đóng vai trò là cơ chủ vận chính trong cử động dang cánh tay tại khớp vai?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ đenta (bó giữa) và cơ trên gai",
+          "explanation": "Động tác dang cánh tay do cơ đenta (đặc biệt bó giữa) và cơ trên gai phối hợp làm lực chủ vận chính."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ đenta (bó trước) và cơ quạ - cánh tay",
+          "explanation": "Cơ đenta (bó trước) và cơ quạ - cánh tay là các cơ chủ vận của cử động gấp cánh tay ra trước."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ ngực to và cơ lưng rộng",
+          "explanation": "Cơ ngực to và cơ lưng rộng là hai cơ chủ vận chính của cử động khép cánh tay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ dưới vai và cơ tròn lớn",
+          "explanation": "Cơ dưới vai và cơ tròn lớn là nhóm cơ chủ vận thực hiện cử động xoay trong cánh tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "shoulder",
+      "prompt": "Nhóm cơ chủ vận đảm nhiệm cử động xoay ngoài cánh tay tại khớp vai bao gồm:",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ dưới vai và cơ tròn to",
+          "explanation": "Cơ dưới vai và cơ tròn to là các cơ chủ vận thực hiện cử động xoay trong cánh tay."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ dưới gai và cơ tròn bé",
+          "explanation": "Cơ dưới gai và cơ tròn bé bám tận vào mấu động to xương cánh tay; khi co kéo mấu động to ra sau, giúp xoay ngoài cánh tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ đenta (bó trước) và cơ ngực to",
+          "explanation": "Bó trước cơ đenta và cơ ngực to tham gia gấp và xoay trong cánh tay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ trên gai và cơ quạ - cánh tay",
+          "explanation": "Cơ trên gai đóng vai trò dang cánh tay; cơ quạ - cánh tay làm gấp, khép và xoay trong cánh tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "shoulder",
+      "prompt": "Dây thần kinh nách (axillary nerve) chi phối vận động cho nhóm cơ nào ở vùng vai?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ trên gai và cơ dưới gai",
+          "explanation": "Cơ trên gai và cơ dưới gai nhận sự chi phối từ dây thần kinh trên vai (suprascapular nerve)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ đenta và cơ tròn bé",
+          "explanation": "Dây thần kinh nách (tách ra từ bó sau đám rối thần kinh cánh tay) đảm nhiệm chi phối vận động cho cơ đenta và cơ tròn bé."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ dưới vai và cơ tròn lớn",
+          "explanation": "Cơ dưới vai và cơ tròn lớn do các dây thần kinh dưới vai (subscapular nerves) chi phối."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ quạ - cánh tay và cơ ngực to",
+          "explanation": "Cơ quạ - cánh tay do dây thần kinh cơ - da chi phối; cơ ngực to do các dây thần kinh ngực trong và ngực ngoài chi phối."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "shoulder",
+      "prompt": "Tư thế \"Tay người bồi\" (waiter's tip hand) với cánh tay khép, xoay trong, khuỷu duỗi và cẳng tay sấp là biểu hiện đặc trưng của tổn thương nào ở đám rối thần kinh cánh tay?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Liệt Erb-Duchenne (tổn thương rễ C5 - C6)",
+          "explanation": "Liệt Erb-Duchenne xảy ra do tổn thương rễ C5 - C6 (hoặc thân trên) của đám rối thần kinh cánh tay, làm liệt các cơ dang vai, xoay ngoài vai và cơ gấp khuỷu, dẫn đến tư thế đặc trưng gọi là \"Tay người bồi\"."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Liệt Klumpke (tổn thương rễ C8 - T1)",
+          "explanation": "Liệt Klumpke xảy ra do tổn thương rễ C8 - T1 (thân dưới), ảnh hưởng chủ yếu đến các cơ nội tại của bàn tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Chèn ép dây thần kinh giữa tại ống cổ tay",
+          "explanation": "Chèn ép thần kinh giữa tại ống cổ tay gây teo mô cái và dấu hiệu bàn tay khỉ."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Chèn ép dây thần kinh trụ tại rãnh mỏm trên lồi cầu trong",
+          "explanation": "Chèn ép thần kinh trụ tại rãnh khuỷu gây tê ngón 4-5 và dấu hiệu bàn tay vuốt trụ."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "shoulder",
+      "prompt": "Gân bám tận của cơ nhị đầu cánh tay đính vào vị trí giải phẫu nào ở cẳng tay?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Mỏm khuỷu xương trụ",
+          "explanation": "Mỏm khuỷu xương trụ là nơi bám tận của cơ tam đầu cánh tay."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Mỏm vẹt xương trụ",
+          "explanation": "Mỏm vẹt xương trụ là nơi bám tận của cơ cánh tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Lồi củ xương quay",
+          "explanation": "Nguyên ủy đầu dài cơ nhị đầu bám vào củ trên khớp, đầu ngắn bám vào mỏm quạ; gân chung của cơ đi xuống cẳng tay và bám tận vào lồi củ xương quay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Lồi củ xương trụ",
+          "explanation": "Lồi củ xương trụ nằm dưới mỏm vẹt, là nơi bám tận của cơ cánh tay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "shoulder",
+      "prompt": "Nhóm cơ chóp xoay (Rotator cuff) đóng vai trò sống còn trong việc giữ vững chỏm xương cánh tay trong ổ chảo khớp vai bao gồm 4 cơ nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ trên gai, cơ dưới gai, cơ dưới vai và cơ tròn bé",
+          "explanation": "Nhóm cơ chóp xoay gồm 4 cơ: cơ trên gai, cơ dưới gai, cơ dưới vai và cơ tròn bé; gân của các cơ này đan trực tiếp vào bao khớp vai giúp cố định chỏm xương cánh tay áp sát vào ổ chảo khi vận động."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ trên gai, cơ dưới gai, cơ dưới vai và cơ tròn to",
+          "explanation": "Cơ tròn to không thuộc nhóm chóp xoay; gân của nó bám vào mào mấu động nhỏ xương cánh tay."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ đenta, cơ trên gai, cơ dưới gai và cơ quạ - cánh tay",
+          "explanation": "Các cơ đenta, ngực to, lưng rộng, quạ - cánh tay là các cơ vận động lớn ở bề nông, không đan vào bao khớp vai để tạo thành chóp xoay."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ ngực to, cơ lưng rộng, cơ tròn to và cơ đenta",
+          "explanation": "Các cơ đenta, ngực to, lưng rộng, quạ - cánh tay là các cơ vận động lớn ở bề nông, không đan vào bao khớp vai để tạo thành chóp xoay."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "shoulder",
+      "prompt": "Khi một người hạ chậm một vật nặng từ trên cao xuống đất, nhóm cơ tay thực hiện cử động theo hình thức co cơ nào?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Co cơ đẳng trường",
+          "explanation": "Co cơ đẳng trường là hình thức co cơ tĩnh, chiều dài cơ không đổi và không sinh ra cử động."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Co cơ hướng tâm",
+          "explanation": "Co cơ hướng tâm xảy ra khi cơ co ngắn lại để nâng vật nặng lên cao (chống lại trọng lực)13."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Co cơ ly tâm",
+          "explanation": "Co cơ ly tâm (excentric contraction) xảy ra khi cơ vẫn co kiểm soát lực nhưng sợi cơ bị kéo dài ra, hai điểm bám nguyên ủy và bám tận tách xa nhau nhằm hãm bớt tốc độ rơi của vật dưới tác động của trọng lực."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Co cơ giãn nghỉ hoàn toàn",
+          "explanation": "Nếu cơ giãn nghỉ hoàn toàn, vật nặng sẽ rơi tự do do lực hút của trái đất chứ không được kiểm soát nhịp nhàng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "shoulder",
+      "prompt": "Dây thần kinh nào chi phối vận động cho cơ thang (trapezius) – cơ đóng vai trò quan trọng trong cử động khép và nâng xương vai?",
+      "correctOptionId": "C",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Dây thần kinh ngực dài",
+          "explanation": "Dây thần kinh ngực dài chi phối vận động cho cơ răng trước."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Dây thần kinh vai lưng",
+          "explanation": "Dây thần kinh vai lưng chi phối cho cơ nâng xương vai và các cơ trám."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Dây thần kinh phụ tủy sống (Dây thần kinh sọ XI)",
+          "explanation": "Cơ thang nhận sự chi phối vận động từ dây thần kinh phụ tủy sống (accessory nerve - XI)4142."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Dây thần kinh trên vai",
+          "explanation": "Dây thần kinh trên vai chi phối cơ trên gai và cơ dưới gai."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 1,
+      "region": "trunk",
+      "prompt": "Nhìn từ góc nghiêng, đường cong sinh lý bình thường của cột sống con người có dạng lồi ra phía trước ở những đoạn nào và lồi ra phía sau ở những đoạn nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cong lồi ra trước ở đoạn Cổ và Thắt lưng; Cong lồi ra sau ở đoạn Ngực và Cùng - cụt.",
+          "explanation": "Cột sống nhìn nghiêng có 4 đoạn cong sinh lý: cong lồi ra trước ở vùng cổ và thắt lưng; cong lồi ra sau ở vùng ngực và cùng - cụt."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cong lồi ra trước ở đoạn Ngực và Cùng - cụt; Cong lồi ra sau ở đoạn Cổ và Thắt lưng.",
+          "explanation": "Mô tả bị ngược hoặc không đúng cấu trúc sinh lý cột sống."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cong lồi ra trước ở tất cả các đoạn từ cổ đến xương cụt.",
+          "explanation": "Mô tả bị ngược hoặc không đúng cấu trúc sinh lý cột sống."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cột sống hoàn toàn thẳng đứng không có đường cong nghiêng sinh lý.",
+          "explanation": "Mô tả bị ngược hoặc không đúng cấu trúc sinh lý cột sống."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "region": "trunk",
+      "prompt": "Đĩa gian đốt sống được cấu tạo gồm 2 phần chính nào, và đoạn cột sống nào có đĩa gian đốt sống dày nhất so với chiều cao thân đốt sống?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nhân keo ở giữa và Vòng xơ xung quanh; đĩa gian đốt sống dày nhất ở đoạn Thắt lưng.",
+          "explanation": "Đĩa gian đốt sống gồm nhân keo ở trung tâm và vòng xơ bọc xung quanh. Ở đoạn thắt lưng, đĩa đệm dày bằng 1/3 chiều cao thân đốt, giúp biên độ vận động thắt lưng linh hoạt nhất."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Màng hoạt dịch ở giữa và Bao xơ xung quanh; dày nhất ở đoạn Cổ.",
+          "explanation": "Mô tả sai cấu tạo đĩa đệm hoặc sai đoạn có đĩa đệm dày nhất."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Sụn viền ở giữa và Dây chằng vàng xung quanh; dày nhất ở đoạn Ngực.",
+          "explanation": "Mô tả sai cấu tạo đĩa đệm hoặc sai đoạn có đĩa đệm dày nhất."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Nhân keo ở giữa và Tủy sống xung quanh; dày nhất ở đoạn Cùng.",
+          "explanation": "Mô tả sai cấu tạo đĩa đệm hoặc sai đoạn có đĩa đệm dày nhất."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "region": "trunk",
+      "prompt": "Khi cơ ức - đòn - chũm bên phải co đơn độc một bên, cử động của đầu và cổ sẽ diễn ra như thế nào?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Nghiêng đầu sang bên phải và quay mặt (xoay đầu) sang bên trái",
+          "explanation": "Cơ ức - đòn - chũm bên phải co làm nghiêng đầu sang cùng bên (bên phải) và xoay mặt hướng sang bên đối diện (bên trái)."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Nghiêng đầu sang bên trái và quay mặt sang bên phải.",
+          "explanation": "Không đúng nguyên lý vận động khi co một bên cơ ức - đòn - chũm."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cúi gập cổ hoàn toàn ra trước mà không xoay.",
+          "explanation": "Không đúng nguyên lý vận động khi co một bên cơ ức - đòn - chũm."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Ngẩng cổ ra sau hoàn toàn mà không nghiêng.",
+          "explanation": "Không đúng nguyên lý vận động khi co một bên cơ ức - đòn - chũm."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "region": "trunk",
+      "prompt": "Khi thực hiện động tác xoay thân mình sang bên phải, hai cơ thành bụng nào đóng vai trò phối hợp chính theo ngẫu lực xoay?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Cơ chéo ngoài bụng bên trái và Cơ chéo trong bụng bên phải.",
+          "explanation": "Khi xoay thân sang phải, cơ chéo ngoài bên trái (chạy từ trên xuống vào trong) và cơ chéo trong bên phải (chạy từ dưới lên vào trong) co đồng thời tạo ngẫu lực xoay lồng ngực sang phải."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Cơ chéo ngoài bụng bên phải và Cơ chéo trong bụng bên trái.",
+          "explanation": "Sự phối hợp này tạo nên cử động xoay thân sang bên trái."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Cơ thẳng bụng hai bên và Cơ vuông thắt lưng.",
+          "explanation": "Cơ thẳng bụng gấp thân; cơ ngang bụng hỗ trợ củng cố đai bụng."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Cơ ngang bụng bên phải và Cơ ngang bụng bên trái.",
+          "explanation": "Cơ thẳng bụng gấp thân; cơ ngang bụng hỗ trợ củng cố đai bụng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "region": "trunk",
+      "prompt": "Cột sống của người trưởng thành được cấu tạo bởi bao nhiêu đốt sống riêng lẻ (không tính các đốt sống dính liền ở đoạn cùng và cụt)?",
+      "correctOptionId": "D",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "28 đốt sống",
+          "explanation": "Số lượng đốt sống di động bị tính sai."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "31 đốt sống",
+          "explanation": "Số lượng đốt sống di động bị tính sai."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "12 đốt sống",
+          "explanation": "Số lượng đốt sống di động bị tính sai."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "24 đốt sống (7 cổ, 12 ngực, 5 thắt lưng)",
+          "explanation": "Đoạn cột sống di động gồm 24 đốt sống riêng lẻ xếp chồng lên nhau: 7 đốt sống cổ (C1 - C7), 12 đốt sống ngực (T1 - T12) và 5 đốt sống thắt lưng (L1 - L5)."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "region": "trunk",
+      "prompt": "Đoạn cột sống cổ (Cervical spine) gồm có bao nhiêu đốt sống?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "7 đốt sống (từ C1 đến C7)",
+          "explanation": "Đoạn cột sống cổ có 7 đốt sống, ký hiệu từ C1 đến C7, hỗ trợ nâng đỡ đầu và tạo sự linh hoạt cao cho cử động cổ."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "5 đốt sống",
+          "explanation": "Là số lượng đốt sống thắt lưng."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "4 đốt sống",
+          "explanation": "Là số lượng đốt sống cụt."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "12 đốt sống",
+          "explanation": "Là số lượng đốt sống ngực."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "region": "trunk",
+      "prompt": "Đoạn cột sống ngực (Thoracic spine) gồm có bao nhiêu đốt sống?",
+      "correctOptionId": "D",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "5 đốt sống",
+          "explanation": "Số lượng đốt sống ngực không chính xác."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "7 đốt sống",
+          "explanation": "Số lượng đốt sống ngực không chính xác."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "10 đốt sống",
+          "explanation": "Số lượng đốt sống ngực không chính xác."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "12 đốt sống (từ T1 đến T12)",
+          "explanation": "Đoạn ngực gồm 12 đốt sống, nối với 12 đôi xương sườn để tạo thành khung lồng ngực bảo vệ tim và phổi."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "region": "trunk",
+      "prompt": "Đoạn cột sống thắt lưng (Lumbar spine) gồm có bao nhiêu đốt sống?",
+      "correctOptionId": "A",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "5 đốt sống (từ L1 đến L5)",
+          "explanation": "Đoạn thắt lưng gồm 5 đốt sống to dầy, nằm giữa lồng ngực và xương cùng."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "12 đốt sống",
+          "explanation": "Mô tả sai số lượng đốt sống thắt lưng."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "7 đốt sống",
+          "explanation": "Mô tả sai số lượng đốt sống thắt lưng."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "3 đốt sống",
+          "explanation": "Mô tả sai số lượng đốt sống thắt lưng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "region": "trunk",
+      "prompt": "Đặc điểm giải phẫu đặc trưng duy nhất giúp nhận biết các đốt sống cổ với các đốt sống vùng khác là gì?",
+      "correctOptionId": "B",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Mặt bên thân đốt sống có hố khớp sườn",
+          "explanation": "Là đặc điểm của đốt sống ngực."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Có lỗ mỏm ngang (Transverse foramen) để động mạch đốt sống đi qua",
+          "explanation": "Chỉ các đốt sống cổ mới có lỗ ở mỏm ngang (lỗ mỏm ngang), tạo thành đường ống cho động mạch đốt sống chạy lên nuôi não. Ngoài ra mỏm gai các đốt cổ C2-C6 thường chẻ đôi."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Mỏm gai hình chữ nhật nằm ngang",
+          "explanation": "Là đặc điểm của đốt sống thắt lưng."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Thân đốt sống có kích thước to nhất",
+          "explanation": "Là đặc điểm của đốt sống thắt lưng."
+        }
+      ],
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "region": "trunk",
+      "prompt": "Đặc điểm giải phẫu đặc trưng giúp xác định một đốt sống thuộc đoạn ngực là gì?",
+      "correctOptionId": "D",
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Không có lỗ đốt sống",
+          "explanation": "Đốt sống nào cũng có lỗ đốt sống."
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Có lỗ mỏm ngang",
+          "explanation": "Thuộc đốt sống cổ."
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Thân đốt sống hình thận to dầy",
+          "explanation": "Thuộc đốt sống thắt lưng."
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Mặt bên thân đốt sống có các diện khớp / hố khớp sườn để tiếp khớp với chỏm xương sườn",
+          "explanation": "Các đốt sống ngực có các hố khớp sườn trên và dưới ở mặt bên thân đốt sống (và hố sườn mỏm ngang) để tiếp khớp với xương sườn."
+        }
+      ],
+      "explanation": ""
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "modelName": "Hệ xương toàn thân",
+  "modelUrl": "assets/models/skeletal-system/main.glb",
+  "totalStructures": 154,
+  "groups": [
+    {
+      "id": "skull",
+      "name": "Sọ",
+      "bones": {
+        "Frontal bone": {
+          "name": "Xương trán",
+          "latinName": "Os frontale"
+        },
+        "Parietal bone": {
+          "name": "Xương đỉnh",
+          "latinName": "Os parietale"
+        },
+        "Occipital bone": {
+          "name": "Xương chẩm",
+          "latinName": "Os occipitale"
+        },
+        "Temporal bone": {
+          "name": "Xương thái dương",
+          "latinName": "Os temporale"
+        },
+        "Sphenoid bone": {
+          "name": "Xương bướm",
+          "latinName": "Os sphenoidale"
+        },
+        "Ethmoid bone": {
+          "name": "Xương sàng",
+          "latinName": "Os ethmoidale"
+        },
+        "Inferior nasal concha bone": {
+          "name": "Xương xoăn mũi dưới",
+          "latinName": "Concha nasalis inferior"
+        },
+        "Lacrimal bone": {
+          "name": "Xương lệ",
+          "latinName": "Os lacrimale"
+        },
+        "Nasal bone": {
+          "name": "Xương mũi",
+          "latinName": "Os nasale"
+        },
+        "Vomer": {
+          "name": "Xương lá mía",
+          "latinName": "Vomer"
+        },
+        "Maxilla": {
+          "name": "Xương hàm trên",
+          "latinName": "Maxilla"
+        },
+        "Palatine bone": {
+          "name": "Xương khẩu cái",
+          "latinName": "Os palatinum"
+        },
+        "Zygomatic bone": {
+          "name": "Xương gò má",
+          "latinName": "Os zygomaticum"
+        },
+        "Mandible": {
+          "name": "Xương hàm dưới",
+          "latinName": "Mandibula"
+        }
+      }
+    },
+    {
+      "id": "ossicles",
+      "name": "Tai giữa",
+      "bones": {
+        "Malleus": {
+          "name": "Xương búa",
+          "latinName": "Malleus"
+        },
+        "Incus": {
+          "name": "Xương đe",
+          "latinName": "Incus"
+        },
+        "Stapes": {
+          "name": "Xương bàn đạp",
+          "latinName": "Stapes"
+        }
+      }
+    },
+    {
+      "id": "teeth",
+      "name": "Răng",
+      "bones": {
+        "Upper medial incisor": {
+          "name": "Răng cửa giữa hàm trên",
+          "latinName": "Dens incisivus medialis superior"
+        },
+        "Upper lateral incisor": {
+          "name": "Răng cửa bên hàm trên",
+          "latinName": "Dens incisivus lateralis superior"
+        },
+        "Upper canine": {
+          "name": "Răng nanh hàm trên",
+          "latinName": "Dens caninus superior"
+        },
+        "Upper first premolar": {
+          "name": "Răng hàm nhỏ thứ nhất hàm trên",
+          "latinName": "Dens premolaris primus superior"
+        },
+        "Upper second premolar": {
+          "name": "Răng hàm nhỏ thứ hai hàm trên",
+          "latinName": "Dens premolaris secundus superior"
+        },
+        "Upper first molar tooth": {
+          "name": "Răng hàm lớn thứ nhất hàm trên",
+          "latinName": "Dens molaris primus superior"
+        },
+        "Upper second molar tooth": {
+          "name": "Răng hàm lớn thứ hai hàm trên",
+          "latinName": "Dens molaris secundus superior"
+        },
+        "Lower medial incisor": {
+          "name": "Răng cửa giữa hàm dưới",
+          "latinName": "Dens incisivus medialis inferior"
+        },
+        "Lower lateral incisor": {
+          "name": "Răng cửa bên hàm dưới",
+          "latinName": "Dens incisivus lateralis inferior"
+        },
+        "Lower canine": {
+          "name": "Răng nanh hàm dưới",
+          "latinName": "Dens caninus inferior"
+        },
+        "Lower first premolar": {
+          "name": "Răng hàm nhỏ thứ nhất hàm dưới",
+          "latinName": "Dens premolaris primus inferior"
+        },
+        "Lower second premolar": {
+          "name": "Răng hàm nhỏ thứ hai hàm dưới",
+          "latinName": "Dens premolaris secundus inferior"
+        },
+        "Lower first molar tooth": {
+          "name": "Răng hàm lớn thứ nhất hàm dưới",
+          "latinName": "Dens molaris primus inferior"
+        },
+        "Lower second molar tooth": {
+          "name": "Răng hàm lớn thứ hai hàm dưới",
+          "latinName": "Dens molaris secundus inferior"
+        }
+      }
+    },
+    {
+      "id": "cartilages",
+      "name": "Sụn mũi",
+      "bones": {
+        "Nasal septal cartilage": {
+          "name": "Sụn vách mũi",
+          "latinName": "Cartilago septi nasi"
+        },
+        "Lateral process of nasal septal cartilage": {
+          "name": "Mỏm bên sụn vách mũi",
+          "latinName": "Processus lateralis cartilaginis septi nasi"
+        },
+        "Major alar cartilage": {
+          "name": "Sụn cánh mũi lớn",
+          "latinName": "Cartilago alaris major"
+        }
+      }
+    },
+    {
+      "id": "larynx",
+      "name": "Xương móng & thanh quản",
+      "bones": {
+        "Hyoid bone": {
+          "name": "Xương móng",
+          "latinName": "Os hyoideum"
+        },
+        "Thyroid cartilage": {
+          "name": "Sụn giáp",
+          "latinName": "Cartilago thyroidea"
+        },
+        "Cricoid cartilage": {
+          "name": "Sụn nhẫn",
+          "latinName": "Cartilago cricoidea"
+        },
+        "Arytenoid cartilage": {
+          "name": "Sụn phễu",
+          "latinName": "Cartilago arytenoidea"
+        },
+        "Corniculate cartilage": {
+          "name": "Sụn sừng",
+          "latinName": "Cartilago corniculata"
+        }
+      }
+    },
+    {
+      "id": "spine",
+      "name": "Cột sống",
+      "bones": {
+        "Atlas (C1)": {
+          "name": "Đốt đội (C1)",
+          "latinName": "Atlas"
+        },
+        "Axis (C2)": {
+          "name": "Đốt trục (C2)",
+          "latinName": "Axis"
+        },
+        "Vertebra C3": {
+          "name": "Đốt sống cổ C3",
+          "latinName": "Vertebra cervicalis III"
+        },
+        "Vertebra C4": {
+          "name": "Đốt sống cổ C4",
+          "latinName": "Vertebra cervicalis IV"
+        },
+        "Vertebra C5": {
+          "name": "Đốt sống cổ C5",
+          "latinName": "Vertebra cervicalis V"
+        },
+        "Vertebra C6": {
+          "name": "Đốt sống cổ C6",
+          "latinName": "Vertebra cervicalis VI"
+        },
+        "Vertebra C7": {
+          "name": "Đốt sống cổ C7",
+          "latinName": "Vertebra cervicalis VII"
+        },
+        "Vertebra T1": {
+          "name": "Đốt sống ngực T1",
+          "latinName": "Vertebra thoracica I"
+        },
+        "Vertebra T2": {
+          "name": "Đốt sống ngực T2",
+          "latinName": "Vertebra thoracica II"
+        },
+        "Vertebra T3": {
+          "name": "Đốt sống ngực T3",
+          "latinName": "Vertebra thoracica III"
+        },
+        "Vertebra T4": {
+          "name": "Đốt sống ngực T4",
+          "latinName": "Vertebra thoracica IV"
+        },
+        "Vertebra T5": {
+          "name": "Đốt sống ngực T5",
+          "latinName": "Vertebra thoracica V"
+        },
+        "Vertebra T6": {
+          "name": "Đốt sống ngực T6",
+          "latinName": "Vertebra thoracica VI"
+        },
+        "Vertebra T7": {
+          "name": "Đốt sống ngực T7",
+          "latinName": "Vertebra thoracica VII"
+        },
+        "Vertebra T8": {
+          "name": "Đốt sống ngực T8",
+          "latinName": "Vertebra thoracica VIII"
+        },
+        "Vertebra T9": {
+          "name": "Đốt sống ngực T9",
+          "latinName": "Vertebra thoracica IX"
+        },
+        "Vertebra T10": {
+          "name": "Đốt sống ngực T10",
+          "latinName": "Vertebra thoracica X"
+        },
+        "Vertebra T11": {
+          "name": "Đốt sống ngực T11",
+          "latinName": "Vertebra thoracica XI"
+        },
+        "Vertebra T12": {
+          "name": "Đốt sống ngực T12",
+          "latinName": "Vertebra thoracica XII"
+        },
+        "Vertebra L1": {
+          "name": "Đốt sống thắt lưng L1",
+          "latinName": "Vertebra lumbalis I"
+        },
+        "Vertebra L2": {
+          "name": "Đốt sống thắt lưng L2",
+          "latinName": "Vertebra lumbalis II"
+        },
+        "Vertebra L3": {
+          "name": "Đốt sống thắt lưng L3",
+          "latinName": "Vertebra lumbalis III"
+        },
+        "Vertebra L4": {
+          "name": "Đốt sống thắt lưng L4",
+          "latinName": "Vertebra lumbalis IV"
+        },
+        "Vertebra L5": {
+          "name": "Đốt sống thắt lưng L5",
+          "latinName": "Vertebra lumbalis V"
+        },
+        "Sacrum": {
+          "name": "Xương cùng",
+          "latinName": "Os sacrum"
+        },
+        "Coccyx": {
+          "name": "Xương cụt",
+          "latinName": "Os coccygis"
+        }
+      }
+    },
+    {
+      "id": "thorax",
+      "name": "Lồng ngực",
+      "bones": {
+        "Manubrium of sternum": {
+          "name": "Cán xương ức",
+          "latinName": "Manubrium sterni"
+        },
+        "Body of sternum": {
+          "name": "Thân xương ức",
+          "latinName": "Corpus sterni"
+        },
+        "Xiphoid process": {
+          "name": "Mỏm mũi kiếm",
+          "latinName": "Processus xiphoideus"
+        },
+        "First rib": {
+          "name": "Xương sườn 1",
+          "latinName": "Costa I"
+        },
+        "Second rib": {
+          "name": "Xương sườn 2",
+          "latinName": "Costa II"
+        },
+        "Third rib": {
+          "name": "Xương sườn 3",
+          "latinName": "Costa III"
+        },
+        "Fourth rib": {
+          "name": "Xương sườn 4",
+          "latinName": "Costa IV"
+        },
+        "Fifth rib": {
+          "name": "Xương sườn 5",
+          "latinName": "Costa V"
+        },
+        "Sixth rib": {
+          "name": "Xương sườn 6",
+          "latinName": "Costa VI"
+        },
+        "Seventh rib": {
+          "name": "Xương sườn 7",
+          "latinName": "Costa VII"
+        },
+        "Eighth rib": {
+          "name": "Xương sườn 8",
+          "latinName": "Costa VIII"
+        },
+        "Ninth rib": {
+          "name": "Xương sườn 9",
+          "latinName": "Costa IX"
+        },
+        "Tenth rib": {
+          "name": "Xương sườn 10",
+          "latinName": "Costa X"
+        },
+        "Eleventh rib": {
+          "name": "Xương sườn 11",
+          "latinName": "Costa XI"
+        },
+        "Twelfth rib": {
+          "name": "Xương sườn 12",
+          "latinName": "Costa XII"
+        },
+        "Costal cartilage of first rib": {
+          "name": "Sụn sườn 1",
+          "latinName": "Cartilago costalis I"
+        },
+        "Costal cartilage of second rib": {
+          "name": "Sụn sườn 2",
+          "latinName": "Cartilago costalis II"
+        },
+        "Costal cartilage of third rib": {
+          "name": "Sụn sườn 3",
+          "latinName": "Cartilago costalis III"
+        },
+        "Costal cartilage of fourth rib": {
+          "name": "Sụn sườn 4",
+          "latinName": "Cartilago costalis IV"
+        },
+        "Costal cartilage of fifth rib": {
+          "name": "Sụn sườn 5",
+          "latinName": "Cartilago costalis V"
+        },
+        "Costal cartilage of sixth rib": {
+          "name": "Sụn sườn 6",
+          "latinName": "Cartilago costalis VI"
+        },
+        "Costal cartilage of seventh rib": {
+          "name": "Sụn sườn 7",
+          "latinName": "Cartilago costalis VII"
+        },
+        "Costal cartilage of eighth rib": {
+          "name": "Sụn sườn 8",
+          "latinName": "Cartilago costalis VIII"
+        },
+        "Costal cartilage of ninth rib": {
+          "name": "Sụn sườn 9",
+          "latinName": "Cartilago costalis IX"
+        },
+        "Costal cartilage of tenth rib": {
+          "name": "Sụn sườn 10",
+          "latinName": "Cartilago costalis X"
+        }
+      }
+    },
+    {
+      "id": "upper-limb",
+      "name": "Chi trên",
+      "bones": {
+        "Clavicle": {
+          "name": "Xương đòn",
+          "latinName": "Clavicula"
+        },
+        "Scapula": {
+          "name": "Xương vai",
+          "latinName": "Scapula"
+        },
+        "Humerus": {
+          "name": "Xương cánh tay",
+          "latinName": "Humerus"
+        },
+        "Radius": {
+          "name": "Xương quay",
+          "latinName": "Radius"
+        },
+        "Ulna": {
+          "name": "Xương trụ",
+          "latinName": "Ulna"
+        }
+      }
+    },
+    {
+      "id": "hand",
+      "name": "Bàn tay",
+      "bones": {
+        "Scaphoid bone": {
+          "name": "Xương thuyền",
+          "latinName": "Os scaphoideum"
+        },
+        "Lunate bone": {
+          "name": "Xương nguyệt",
+          "latinName": "Os lunatum"
+        },
+        "Triquetrum bone": {
+          "name": "Xương tháp",
+          "latinName": "Os triquetrum"
+        },
+        "Pisiform bone": {
+          "name": "Xương đậu",
+          "latinName": "Os pisiforme"
+        },
+        "Trapezium bone": {
+          "name": "Xương thang",
+          "latinName": "Os trapezium"
+        },
+        "Trapezoid bone": {
+          "name": "Xương thê",
+          "latinName": "Os trapezoideum"
+        },
+        "Capitate bone": {
+          "name": "Xương cả",
+          "latinName": "Os capitatum"
+        },
+        "Hamate bone": {
+          "name": "Xương móc",
+          "latinName": "Os hamatum"
+        },
+        "First metacarpal bone": {
+          "name": "Xương đốt bàn tay I",
+          "latinName": "Os metacarpale I"
+        },
+        "Second metacarpal bone": {
+          "name": "Xương đốt bàn tay II",
+          "latinName": "Os metacarpale II"
+        },
+        "Third metacarpal bone": {
+          "name": "Xương đốt bàn tay III",
+          "latinName": "Os metacarpale III"
+        },
+        "Fourth metacarpal bone": {
+          "name": "Xương đốt bàn tay IV",
+          "latinName": "Os metacarpale IV"
+        },
+        "Fifth metacarpal bone": {
+          "name": "Xương đốt bàn tay V",
+          "latinName": "Os metacarpale V"
+        },
+        "Proximal phalanx of first finger of hand": {
+          "name": "Đốt gần ngón tay cái",
+          "latinName": "Phalanx proximalis pollicis"
+        },
+        "Proximal phalanx of second finger of hand": {
+          "name": "Đốt gần ngón tay trỏ",
+          "latinName": "Phalanx proximalis digiti II manus"
+        },
+        "Proximal phalanx of third finger of hand": {
+          "name": "Đốt gần ngón tay giữa",
+          "latinName": "Phalanx proximalis digiti III manus"
+        },
+        "Proximal phalanx of fourth finger of hand": {
+          "name": "Đốt gần ngón tay nhẫn",
+          "latinName": "Phalanx proximalis digiti IV manus"
+        },
+        "Proximal phalanx of fifth finger of hand": {
+          "name": "Đốt gần ngón tay út",
+          "latinName": "Phalanx proximalis digiti V manus"
+        },
+        "Middle phalanx of second finger of hand": {
+          "name": "Đốt giữa ngón tay trỏ",
+          "latinName": "Phalanx media digiti II manus"
+        },
+        "Middle phalanx of third finger of hand": {
+          "name": "Đốt giữa ngón tay giữa",
+          "latinName": "Phalanx media digiti III manus"
+        },
+        "Middle phalanx of fourth finger of hand": {
+          "name": "Đốt giữa ngón tay nhẫn",
+          "latinName": "Phalanx media digiti IV manus"
+        },
+        "Middle phalanx of fifth finger of hand": {
+          "name": "Đốt giữa ngón tay út",
+          "latinName": "Phalanx media digiti V manus"
+        },
+        "Distal phalanx of first finger of hand": {
+          "name": "Đốt xa ngón tay cái",
+          "latinName": "Phalanx distalis pollicis"
+        },
+        "Distal phalanx of second finger of hand": {
+          "name": "Đốt xa ngón tay trỏ",
+          "latinName": "Phalanx distalis digiti II manus"
+        },
+        "Distal phalanx of third finger of hand": {
+          "name": "Đốt xa ngón tay giữa",
+          "latinName": "Phalanx distalis digiti III manus"
+        },
+        "Distal phalanx of fourth finger of hand": {
+          "name": "Đốt xa ngón tay nhẫn",
+          "latinName": "Phalanx distalis digiti IV manus"
+        },
+        "Distal phalanx of fifth finger of hand": {
+          "name": "Đốt xa ngón tay út",
+          "latinName": "Phalanx distalis digiti V manus"
+        }
+      }
+    },
+    {
+      "id": "lower-limb",
+      "name": "Chi dưới",
+      "bones": {
+        "Hip bone": {
+          "name": "Xương chậu",
+          "latinName": "Os coxae"
+        },
+        "Femur": {
+          "name": "Xương đùi",
+          "latinName": "Femur"
+        },
+        "Patella": {
+          "name": "Xương bánh chè",
+          "latinName": "Patella"
+        },
+        "Tibia": {
+          "name": "Xương chày",
+          "latinName": "Tibia"
+        },
+        "Fibula": {
+          "name": "Xương mác",
+          "latinName": "Fibula"
+        }
+      }
+    },
+    {
+      "id": "foot",
+      "name": "Bàn chân",
+      "bones": {
+        "Talus": {
+          "name": "Xương sên",
+          "latinName": "Talus"
+        },
+        "Calcaneus": {
+          "name": "Xương gót",
+          "latinName": "Calcaneus"
+        },
+        "Navicular bone": {
+          "name": "Xương ghe",
+          "latinName": "Os naviculare"
+        },
+        "Cuboid bone": {
+          "name": "Xương hộp",
+          "latinName": "Os cuboideum"
+        },
+        "Medial cuneiform bone": {
+          "name": "Xương chêm trong",
+          "latinName": "Os cuneiforme mediale"
+        },
+        "Intermediate cuneiform bone": {
+          "name": "Xương chêm giữa",
+          "latinName": "Os cuneiforme intermedium"
+        },
+        "Lateral cuneiform bone": {
+          "name": "Xương chêm ngoài",
+          "latinName": "Os cuneiforme laterale"
+        },
+        "First metatarsal bone": {
+          "name": "Xương đốt bàn chân I",
+          "latinName": "Os metatarsale I"
+        },
+        "Second metatarsal bone": {
+          "name": "Xương đốt bàn chân II",
+          "latinName": "Os metatarsale II"
+        },
+        "Third metatarsal bone": {
+          "name": "Xương đốt bàn chân III",
+          "latinName": "Os metatarsale III"
+        },
+        "Fourth metatarsal bone": {
+          "name": "Xương đốt bàn chân IV",
+          "latinName": "Os metatarsale IV"
+        },
+        "Fifth metatarsal bone": {
+          "name": "Xương đốt bàn chân V",
+          "latinName": "Os metatarsale V"
+        },
+        "Proximal phalanx of first finger of foot": {
+          "name": "Đốt gần ngón chân cái",
+          "latinName": "Phalanx proximalis hallucis"
+        },
+        "Proximal phalanx of second finger of foot": {
+          "name": "Đốt gần ngón chân II",
+          "latinName": "Phalanx proximalis digiti II pedis"
+        },
+        "Proximal phalanx of third finger of foot": {
+          "name": "Đốt gần ngón chân III",
+          "latinName": "Phalanx proximalis digiti III pedis"
+        },
+        "Proximal phalanx of fourth finger of foot": {
+          "name": "Đốt gần ngón chân IV",
+          "latinName": "Phalanx proximalis digiti IV pedis"
+        },
+        "Proximal phalanx of fifth finger of foot": {
+          "name": "Đốt gần ngón chân út",
+          "latinName": "Phalanx proximalis digiti V pedis"
+        },
+        "Middle phalanx of second finger of foot": {
+          "name": "Đốt giữa ngón chân II",
+          "latinName": "Phalanx media digiti II pedis"
+        },
+        "Middle phalanx of third finger of foot": {
+          "name": "Đốt giữa ngón chân III",
+          "latinName": "Phalanx media digiti III pedis"
+        },
+        "Middle phalanx of fourth finger of foot": {
+          "name": "Đốt giữa ngón chân IV",
+          "latinName": "Phalanx media digiti IV pedis"
+        },
+        "Middle phalanx of fifth finger of foot": {
+          "name": "Đốt giữa ngón chân út",
+          "latinName": "Phalanx media digiti V pedis"
+        },
+        "Distal phalanx of first finger of foot": {
+          "name": "Đốt xa ngón chân cái",
+          "latinName": "Phalanx distalis hallucis"
+        },
+        "Distal phalanx of second finger of foot": {
+          "name": "Đốt xa ngón chân II",
+          "latinName": "Phalanx distalis digiti II pedis"
+        },
+        "Distal phalanx of third finger of foot": {
+          "name": "Đốt xa ngón chân III",
+          "latinName": "Phalanx distalis digiti III pedis"
+        },
+        "Distal phalanx of fourth finger of foot": {
+          "name": "Đốt xa ngón chân IV",
+          "latinName": "Phalanx distalis digiti IV pedis"
+        },
+        "Distal phalanx of fifth finger of foot": {
+          "name": "Đốt xa ngón chân út",
+          "latinName": "Phalanx distalis digiti V pedis"
+        },
+        "Sesamoid bones of foot": {
+          "name": "Xương vừng bàn chân",
+          "latinName": "Ossa sesamoidea pedis"
+        }
+      }
+    }
+  ]
+}

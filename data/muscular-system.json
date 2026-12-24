@@ -1,0 +1,1427 @@
+{
+  "modelName": "Hệ cơ toàn thân",
+  "modelUrl": "assets/models/muscular-system/main.glb",
+  "totalStructures": 328,
+  "groups": [
+    {
+      "id": "head",
+      "name": "Đầu mặt",
+      "bones": {
+        "Frontalis muscle": {
+          "name": "Cơ trán",
+          "latinName": "Venter frontalis musculi occipitofrontalis"
+        },
+        "Occipitalis muscle": {
+          "name": "Cơ chẩm",
+          "latinName": "Venter occipitalis musculi occipitofrontalis"
+        },
+        "Epicranial aponeurosis": {
+          "name": "Cân trên sọ",
+          "latinName": "Galea aponeurotica"
+        },
+        "Temporoparietalis muscle": {
+          "name": "Cơ thái dương đỉnh",
+          "latinName": "Musculus temporoparietalis"
+        },
+        "Procerus muscle": {
+          "name": "Cơ mảnh khảnh",
+          "latinName": "Musculus procerus"
+        },
+        "Corrugator supercilii": {
+          "name": "Cơ cau mày",
+          "latinName": "Musculus corrugator supercilii"
+        },
+        "Orbital part of orbicularis oculi": {
+          "name": "Phần ổ mắt cơ vòng mắt",
+          "latinName": "Pars orbitalis musculi orbicularis oculi"
+        },
+        "Palpebral part of orbicularis oculi": {
+          "name": "Phần mi cơ vòng mắt",
+          "latinName": "Pars palpebralis musculi orbicularis oculi"
+        },
+        "Nasalis muscle": {
+          "name": "Cơ mũi",
+          "latinName": "Musculus nasalis"
+        },
+        "Depressor septi nasi": {
+          "name": "Cơ hạ vách mũi",
+          "latinName": "Musculus depressor septi nasi"
+        },
+        "Levator nasolabialis": {
+          "name": "Cơ nâng môi trên cánh mũi",
+          "latinName": "Musculus levator labii superioris alaeque nasi"
+        },
+        "Levator labii superioris": {
+          "name": "Cơ nâng môi trên",
+          "latinName": "Musculus levator labii superioris"
+        },
+        "Levator anguli oris": {
+          "name": "Cơ nâng góc miệng",
+          "latinName": "Musculus levator anguli oris"
+        },
+        "Zygomaticus major muscle": {
+          "name": "Cơ gò má lớn",
+          "latinName": "Musculus zygomaticus major"
+        },
+        "Zygomaticus minor muscle": {
+          "name": "Cơ gò má bé",
+          "latinName": "Musculus zygomaticus minor"
+        },
+        "Risorius muscle": {
+          "name": "Cơ cười",
+          "latinName": "Musculus risorius"
+        },
+        "Orbicularis oris muscle": {
+          "name": "Cơ vòng miệng",
+          "latinName": "Musculus orbicularis oris"
+        },
+        "Depressor anguli oris": {
+          "name": "Cơ hạ góc miệng",
+          "latinName": "Musculus depressor anguli oris"
+        },
+        "Depressor labii inferioris": {
+          "name": "Cơ hạ môi dưới",
+          "latinName": "Musculus depressor labii inferioris"
+        },
+        "Mentalis muscle": {
+          "name": "Cơ cằm",
+          "latinName": "Musculus mentalis"
+        },
+        "Bucinator": {
+          "name": "Cơ mút",
+          "latinName": "Musculus buccinator"
+        },
+        "Temporalis muscle": {
+          "name": "Cơ thái dương",
+          "latinName": "Musculus temporalis"
+        },
+        "Superficial part of masseter": {
+          "name": "Phần nông cơ cắn",
+          "latinName": "Pars superficialis musculi masseteris"
+        },
+        "Deep part of masseter": {
+          "name": "Phần sâu cơ cắn",
+          "latinName": "Pars profunda musculi masseteris"
+        },
+        "Superior head of lateral pterygoid muscle": {
+          "name": "Bó trên cơ chân bướm ngoài",
+          "latinName": "Caput superius musculi pterygoidei lateralis"
+        },
+        "Inferior head of lateral pterygoid muscle": {
+          "name": "Bó dưới cơ chân bướm ngoài",
+          "latinName": "Caput inferius musculi pterygoidei lateralis"
+        },
+        "Medial pterygoid muscle": {
+          "name": "Cơ chân bướm trong",
+          "latinName": "Musculus pterygoideus medialis"
+        }
+      }
+    },
+    {
+      "id": "eye",
+      "name": "Mắt",
+      "bones": {
+        "Superior rectus muscle": {
+          "name": "Cơ thẳng trên",
+          "latinName": "Musculus rectus superior"
+        },
+        "Inferior rectus muscle": {
+          "name": "Cơ thẳng dưới",
+          "latinName": "Musculus rectus inferior"
+        },
+        "Medial rectus muscle": {
+          "name": "Cơ thẳng trong",
+          "latinName": "Musculus rectus medialis"
+        },
+        "Lateral rectus muscle": {
+          "name": "Cơ thẳng ngoài",
+          "latinName": "Musculus rectus lateralis"
+        },
+        "Superior oblique muscle": {
+          "name": "Cơ chéo trên",
+          "latinName": "Musculus obliquus superior"
+        },
+        "Inferior oblique muscle": {
+          "name": "Cơ chéo dưới",
+          "latinName": "Musculus obliquus inferior"
+        },
+        "Trochlea of superior oblique muscle": {
+          "name": "Ròng rọc cơ chéo trên",
+          "latinName": "Trochlea musculi obliqui superioris"
+        },
+        "Common tendinous ring": {
+          "name": "Vòng gân chung",
+          "latinName": "Anulus tendineus communis"
+        },
+        "Levator palpebrae superioris": {
+          "name": "Cơ nâng mi trên",
+          "latinName": "Musculus levator palpebrae superioris"
+        },
+        "Superior tarsus": {
+          "name": "Sụn mi trên",
+          "latinName": "Tarsus superior"
+        },
+        "Inferior tarsus": {
+          "name": "Sụn mi dưới",
+          "latinName": "Tarsus inferior"
+        }
+      }
+    },
+    {
+      "id": "tongue-pharynx-larynx",
+      "name": "Lưỡi – hầu – thanh quản",
+      "bones": {
+        "Genioglossus muscle": {
+          "name": "Cơ cằm lưỡi",
+          "latinName": "Musculus genioglossus"
+        },
+        "Hyoglossus muscle": {
+          "name": "Cơ móng lưỡi",
+          "latinName": "Musculus hyoglossus"
+        },
+        "Superior pharyngeal constrictor": {
+          "name": "Cơ khít hầu trên",
+          "latinName": "Musculus constrictor pharyngis superior"
+        },
+        "Middle pharyngeal constrictor": {
+          "name": "Cơ khít hầu giữa",
+          "latinName": "Musculus constrictor pharyngis medius"
+        },
+        "Inferior pharyngeal constrictor": {
+          "name": "Cơ khít hầu dưới",
+          "latinName": "Musculus constrictor pharyngis inferior"
+        },
+        "Palatopharyngeus muscle": {
+          "name": "Cơ khẩu cái hầu",
+          "latinName": "Musculus palatopharyngeus"
+        },
+        "Stylopharyngeus muscle": {
+          "name": "Cơ trâm hầu",
+          "latinName": "Musculus stylopharyngeus"
+        },
+        "Straight part of cricothyroid muscle": {
+          "name": "Phần thẳng cơ nhẫn giáp",
+          "latinName": "Pars recta musculi cricothyroidei"
+        },
+        "Oblique part of cricothyroid muscle": {
+          "name": "Phần chéo cơ nhẫn giáp",
+          "latinName": "Pars obliqua musculi cricothyroidei"
+        },
+        "Posterior crico-arytenoid muscle": {
+          "name": "Cơ nhẫn phễu sau",
+          "latinName": "Musculus cricoarytenoideus posterior"
+        },
+        "Lateral crico-arytenoid muscle": {
+          "name": "Cơ nhẫn phễu bên",
+          "latinName": "Musculus cricoarytenoideus lateralis"
+        },
+        "Transverse arytenoid muscle": {
+          "name": "Cơ phễu ngang",
+          "latinName": "Musculus arytenoideus transversus"
+        },
+        "Ary-epiglottic part of oblique arytenoid muscle": {
+          "name": "Phần phễu nắp thanh môn cơ phễu chéo",
+          "latinName": "Pars aryepiglottica musculi arytenoidei obliqui"
+        },
+        "External part of thyro-arytenoid muscle": {
+          "name": "Phần ngoài cơ giáp phễu",
+          "latinName": "Pars externa musculi thyroarytenoidei"
+        },
+        "Thyro-epiglottic part of thyro-arytenoid muscle": {
+          "name": "Phần giáp nắp thanh môn cơ giáp phễu",
+          "latinName": "Pars thyroepiglottica musculi thyroarytenoidei"
+        }
+      }
+    },
+    {
+      "id": "neck",
+      "name": "Cổ",
+      "bones": {
+        "Platysma": {
+          "name": "Cơ bám da cổ",
+          "latinName": "Platysma"
+        },
+        "Sternocleidomastoid muscle": {
+          "name": "Cơ ức đòn chũm",
+          "latinName": "Musculus sternocleidomastoideus"
+        },
+        "Anterior belly of digastric muscle": {
+          "name": "Bụng trước cơ hai bụng",
+          "latinName": "Venter anterior musculi digastrici"
+        },
+        "Posterior belly of digastric muscle": {
+          "name": "Bụng sau cơ hai bụng",
+          "latinName": "Venter posterior musculi digastrici"
+        },
+        "Intermediate tendon of digastric muscle": {
+          "name": "Gân trung gian cơ hai bụng",
+          "latinName": "Tendo intermedius musculi digastrici"
+        },
+        "Stylohyoid muscle": {
+          "name": "Cơ trâm móng",
+          "latinName": "Musculus stylohyoideus"
+        },
+        "Mylohyoid muscle": {
+          "name": "Cơ hàm móng",
+          "latinName": "Musculus mylohyoideus"
+        },
+        "Geniohyoid muscle": {
+          "name": "Cơ cằm móng",
+          "latinName": "Musculus geniohyoideus"
+        },
+        "Sternohyoid muscle": {
+          "name": "Cơ ức móng",
+          "latinName": "Musculus sternohyoideus"
+        },
+        "Sternothyroid muscle": {
+          "name": "Cơ ức giáp",
+          "latinName": "Musculus sternothyroideus"
+        },
+        "Thyrohyoid muscle": {
+          "name": "Cơ giáp móng",
+          "latinName": "Musculus thyrohyoideus"
+        },
+        "Omohyoid muscle": {
+          "name": "Cơ vai móng",
+          "latinName": "Musculus omohyoideus"
+        },
+        "Scalenus anterior muscle": {
+          "name": "Cơ bậc thang trước",
+          "latinName": "Musculus scalenus anterior"
+        },
+        "Scalenus medius muscle": {
+          "name": "Cơ bậc thang giữa",
+          "latinName": "Musculus scalenus medius"
+        },
+        "Scalenus posterior muscle": {
+          "name": "Cơ bậc thang sau",
+          "latinName": "Musculus scalenus posterior"
+        },
+        "Longus capitis muscle": {
+          "name": "Cơ dài đầu",
+          "latinName": "Musculus longus capitis"
+        },
+        "Longus colli muscle": {
+          "name": "Cơ dài cổ",
+          "latinName": "Musculus longus colli"
+        },
+        "Rectus anterior capitis muscle": {
+          "name": "Cơ thẳng đầu trước",
+          "latinName": "Musculus rectus capitis anterior"
+        },
+        "Rectus lateralis capitis muscle": {
+          "name": "Cơ thẳng đầu ngoài",
+          "latinName": "Musculus rectus capitis lateralis"
+        },
+        "Rectus posterior major capitis muscle": {
+          "name": "Cơ thẳng đầu sau lớn",
+          "latinName": "Musculus rectus capitis posterior major"
+        },
+        "Rectus posterior minor capitis muscle": {
+          "name": "Cơ thẳng đầu sau bé",
+          "latinName": "Musculus rectus capitis posterior minor"
+        },
+        "Obliquus superior capitis muscle": {
+          "name": "Cơ chéo đầu trên",
+          "latinName": "Musculus obliquus capitis superior"
+        },
+        "Obliquus inferior capitis muscle": {
+          "name": "Cơ chéo đầu dưới",
+          "latinName": "Musculus obliquus capitis inferior"
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Lưng",
+      "bones": {
+        "Splenius capitis muscle": {
+          "name": "Cơ gối đầu",
+          "latinName": "Musculus splenius capitis"
+        },
+        "Splenius colli muscle": {
+          "name": "Cơ gối cổ",
+          "latinName": "Musculus splenius cervicis"
+        },
+        "Serratus posterior superior muscle": {
+          "name": "Cơ răng sau trên",
+          "latinName": "Musculus serratus posterior superior"
+        },
+        "Serratus posterior inferior muscle": {
+          "name": "Cơ răng sau dưới",
+          "latinName": "Musculus serratus posterior inferior"
+        },
+        "Iliocostalis colli muscle": {
+          "name": "Cơ chậu sườn cổ",
+          "latinName": "Musculus iliocostalis cervicis"
+        },
+        "Iliocostalis thoracis muscle": {
+          "name": "Cơ chậu sườn ngực",
+          "latinName": "Musculus iliocostalis thoracis"
+        },
+        "Iliocostalis lumborum muscle": {
+          "name": "Cơ chậu sườn thắt lưng",
+          "latinName": "Musculus iliocostalis lumborum"
+        },
+        "Longissimus capitis muscle": {
+          "name": "Cơ dài nhất đầu",
+          "latinName": "Musculus longissimus capitis"
+        },
+        "Longissimus colli muscle": {
+          "name": "Cơ dài nhất cổ",
+          "latinName": "Musculus longissimus cervicis"
+        },
+        "Longissimus thoracis muscle": {
+          "name": "Cơ dài nhất ngực",
+          "latinName": "Musculus longissimus thoracis"
+        },
+        "Spinalis capitis muscle": {
+          "name": "Cơ gai đầu",
+          "latinName": "Musculus spinalis capitis"
+        },
+        "Spinalis colli muscle": {
+          "name": "Cơ gai cổ",
+          "latinName": "Musculus spinalis cervicis"
+        },
+        "Spinalis thoracis muscle": {
+          "name": "Cơ gai ngực",
+          "latinName": "Musculus spinalis thoracis"
+        },
+        "Semispinalis colli muscle": {
+          "name": "Cơ bán gai cổ",
+          "latinName": "Musculus semispinalis cervicis"
+        },
+        "Semispinalis thoracis muscle": {
+          "name": "Cơ bán gai ngực",
+          "latinName": "Musculus semispinalis thoracis"
+        },
+        "Multifidus colli muscle": {
+          "name": "Cơ nhiều chân cổ",
+          "latinName": "Musculus multifidus cervicis"
+        },
+        "Multifidus thoracis muscle": {
+          "name": "Cơ nhiều chân ngực",
+          "latinName": "Musculus multifidus thoracis"
+        },
+        "Multifidus lumborum muscle": {
+          "name": "Cơ nhiều chân thắt lưng",
+          "latinName": "Musculus multifidus lumborum"
+        },
+        "Rotatores": {
+          "name": "Các cơ xoay",
+          "latinName": "Musculi rotatores"
+        },
+        "Interspinales colli muscles": {
+          "name": "Các cơ gian gai cổ",
+          "latinName": "Musculi interspinales cervicis"
+        },
+        "Interspinales thoracis muscles": {
+          "name": "Các cơ gian gai ngực",
+          "latinName": "Musculi interspinales thoracis"
+        },
+        "Interspinales lumborum muscles": {
+          "name": "Các cơ gian gai thắt lưng",
+          "latinName": "Musculi interspinales lumborum"
+        },
+        "Dorsal parts of lateral intertransversarii lumborum muscles": {
+          "name": "Phần lưng các cơ gian ngang thắt lưng ngoài",
+          "latinName": "Partes dorsales musculorum intertransversariorum lateralium lumborum"
+        },
+        "Ventral parts of lateral intertransversarii lumborum muscles": {
+          "name": "Phần bụng các cơ gian ngang thắt lưng ngoài",
+          "latinName": "Partes ventrales musculorum intertransversariorum lateralium lumborum"
+        },
+        "Levatores breves costarum": {
+          "name": "Các cơ nâng sườn ngắn",
+          "latinName": "Musculi levatores costarum breves"
+        },
+        "Levatores longi costarum": {
+          "name": "Các cơ nâng sườn dài",
+          "latinName": "Musculi levatores costarum longi"
+        }
+      }
+    },
+    {
+      "id": "thorax-abdomen",
+      "name": "Ngực – bụng",
+      "bones": {
+        "Diaphragm": {
+          "name": "Cơ hoành",
+          "latinName": "Diaphragma"
+        },
+        "External intercostal muscles": {
+          "name": "Các cơ gian sườn ngoài",
+          "latinName": "Musculi intercostales externi"
+        },
+        "Internal intercostal muscles": {
+          "name": "Các cơ gian sườn trong",
+          "latinName": "Musculi intercostales interni"
+        },
+        "Innermost intercostal muscles": {
+          "name": "Các cơ gian sườn trong cùng",
+          "latinName": "Musculi intercostales intimi"
+        },
+        "Transversus thoracis muscle": {
+          "name": "Cơ ngang ngực",
+          "latinName": "Musculus transversus thoracis"
+        },
+        "Rectus abdominis muscle": {
+          "name": "Cơ thẳng bụng",
+          "latinName": "Musculus rectus abdominis"
+        },
+        "Pyramidalis muscle": {
+          "name": "Cơ tháp",
+          "latinName": "Musculus pyramidalis"
+        },
+        "External abdominal oblique muscle": {
+          "name": "Cơ chéo bụng ngoài",
+          "latinName": "Musculus obliquus externus abdominis"
+        },
+        "Internal abdominal oblique muscle": {
+          "name": "Cơ chéo bụng trong",
+          "latinName": "Musculus obliquus internus abdominis"
+        },
+        "Transversus abdominis muscle": {
+          "name": "Cơ ngang bụng",
+          "latinName": "Musculus transversus abdominis"
+        },
+        "Quadratus lumborum muscle": {
+          "name": "Cơ vuông thắt lưng",
+          "latinName": "Musculus quadratus lumborum"
+        },
+        "Linea alba": {
+          "name": "Đường trắng",
+          "latinName": "Linea alba"
+        },
+        "Inguinal ligament": {
+          "name": "Dây chằng bẹn",
+          "latinName": "Ligamentum inguinale"
+        }
+      }
+    },
+    {
+      "id": "pelvic-floor",
+      "name": "Đáy chậu – sàn chậu",
+      "bones": {
+        "Pubococcygeus muscle": {
+          "name": "Cơ mu cụt",
+          "latinName": "Musculus pubococcygeus"
+        },
+        "Pubo-analis muscle": {
+          "name": "Cơ mu hậu môn",
+          "latinName": "Musculus puboanalis"
+        },
+        "Iliococcygeus muscle": {
+          "name": "Cơ chậu cụt",
+          "latinName": "Musculus iliococcygeus"
+        },
+        "Coccygeus muscle": {
+          "name": "Cơ ngồi cụt",
+          "latinName": "Musculus coccygeus"
+        },
+        "Tendinous arch of levator ani": {
+          "name": "Cung gân cơ nâng hậu môn",
+          "latinName": "Arcus tendineus musculi levatoris ani"
+        },
+        "External anal sphincter": {
+          "name": "Cơ thắt ngoài hậu môn",
+          "latinName": "Musculus sphincter ani externus"
+        }
+      }
+    },
+    {
+      "id": "shoulder",
+      "name": "Vai",
+      "bones": {
+        "Descending part of trapezius muscle": {
+          "name": "Phần xuống cơ thang",
+          "latinName": "Pars descendens musculi trapezii"
+        },
+        "Transverse part of trapezius muscle": {
+          "name": "Phần ngang cơ thang",
+          "latinName": "Pars transversa musculi trapezii"
+        },
+        "Ascending part of trapezius muscle": {
+          "name": "Phần lên cơ thang",
+          "latinName": "Pars ascendens musculi trapezii"
+        },
+        "Latissimus dorsi muscle": {
+          "name": "Cơ lưng rộng",
+          "latinName": "Musculus latissimus dorsi"
+        },
+        "Levator scapulae": {
+          "name": "Cơ nâng vai",
+          "latinName": "Musculus levator scapulae"
+        },
+        "Rhomboid major muscle": {
+          "name": "Cơ trám lớn",
+          "latinName": "Musculus rhomboideus major"
+        },
+        "Rhomboid minor muscle": {
+          "name": "Cơ trám bé",
+          "latinName": "Musculus rhomboideus minor"
+        },
+        "Clavicular head of pectoralis major muscle": {
+          "name": "Phần đòn cơ ngực lớn",
+          "latinName": "Pars clavicularis musculi pectoralis majoris"
+        },
+        "Sternocostal head of pectoralis major muscle": {
+          "name": "Phần ức sườn cơ ngực lớn",
+          "latinName": "Pars sternocostalis musculi pectoralis majoris"
+        },
+        "(Abdominal part of pectoralis major muscle)": {
+          "name": "Phần bụng cơ ngực lớn",
+          "latinName": "Pars abdominalis musculi pectoralis majoris"
+        },
+        "Pectoralis minor muscle": {
+          "name": "Cơ ngực bé",
+          "latinName": "Musculus pectoralis minor"
+        },
+        "Subclavius muscle": {
+          "name": "Cơ dưới đòn",
+          "latinName": "Musculus subclavius"
+        },
+        "Serratus anterior muscle": {
+          "name": "Cơ răng trước",
+          "latinName": "Musculus serratus anterior"
+        },
+        "Clavicular part of deltoid muscle": {
+          "name": "Phần đòn cơ delta",
+          "latinName": "Pars clavicularis musculi deltoidei"
+        },
+        "Acromial part of deltoid muscle": {
+          "name": "Phần cùng vai cơ delta",
+          "latinName": "Pars acromialis musculi deltoidei"
+        },
+        "Scapular spinal part of deltoid muscle": {
+          "name": "Phần gai vai cơ delta",
+          "latinName": "Pars spinalis musculi deltoidei"
+        },
+        "Supraspinatus muscle": {
+          "name": "Cơ trên gai",
+          "latinName": "Musculus supraspinatus"
+        },
+        "Infraspinatus muscle": {
+          "name": "Cơ dưới gai",
+          "latinName": "Musculus infraspinatus"
+        },
+        "Subscapularis muscle": {
+          "name": "Cơ dưới vai",
+          "latinName": "Musculus subscapularis"
+        },
+        "Teres major muscle": {
+          "name": "Cơ tròn lớn",
+          "latinName": "Musculus teres major"
+        },
+        "Teres minor muscle": {
+          "name": "Cơ tròn bé",
+          "latinName": "Musculus teres minor"
+        }
+      }
+    },
+    {
+      "id": "arm",
+      "name": "Cánh tay",
+      "bones": {
+        "Long head of biceps brachii": {
+          "name": "Đầu dài cơ nhị đầu cánh tay",
+          "latinName": "Caput longum musculi bicipitis brachii"
+        },
+        "Short head of biceps brachii": {
+          "name": "Đầu ngắn cơ nhị đầu cánh tay",
+          "latinName": "Caput breve musculi bicipitis brachii"
+        },
+        "Brachialis muscle": {
+          "name": "Cơ cánh tay",
+          "latinName": "Musculus brachialis"
+        },
+        "Coracobrachialis muscle": {
+          "name": "Cơ quạ cánh tay",
+          "latinName": "Musculus coracobrachialis"
+        },
+        "Long head of triceps brachii": {
+          "name": "Đầu dài cơ tam đầu cánh tay",
+          "latinName": "Caput longum musculi tricipitis brachii"
+        },
+        "Lateral head of triceps brachii": {
+          "name": "Đầu ngoài cơ tam đầu cánh tay",
+          "latinName": "Caput laterale musculi tricipitis brachii"
+        },
+        "Medial head of triceps brachii": {
+          "name": "Đầu trong cơ tam đầu cánh tay",
+          "latinName": "Caput mediale musculi tricipitis brachii"
+        },
+        "Anconeus muscle": {
+          "name": "Cơ khuỷu",
+          "latinName": "Musculus anconeus"
+        }
+      }
+    },
+    {
+      "id": "forearm",
+      "name": "Cẳng tay",
+      "bones": {
+        "Superficial head of pronator teres": {
+          "name": "Đầu nông (đầu cánh tay) cơ sấp tròn",
+          "latinName": "Caput humerale musculi pronatoris teretis"
+        },
+        "Deep head of pronator teres": {
+          "name": "Đầu sâu (đầu trụ) cơ sấp tròn",
+          "latinName": "Caput ulnare musculi pronatoris teretis"
+        },
+        "Flexor carpi radialis": {
+          "name": "Cơ gấp cổ tay quay",
+          "latinName": "Musculus flexor carpi radialis"
+        },
+        "Palmaris longus muscle": {
+          "name": "Cơ gan tay dài",
+          "latinName": "Musculus palmaris longus"
+        },
+        "Humeral head of flexor carpi ulnaris": {
+          "name": "Đầu cánh tay cơ gấp cổ tay trụ",
+          "latinName": "Caput humerale musculi flexoris carpi ulnaris"
+        },
+        "Ulnar head of flexor carpi ulnaris": {
+          "name": "Đầu trụ cơ gấp cổ tay trụ",
+          "latinName": "Caput ulnare musculi flexoris carpi ulnaris"
+        },
+        "Humero-ulnar head of flexor digitorum superficialis": {
+          "name": "Đầu cánh tay trụ cơ gấp các ngón nông",
+          "latinName": "Caput humeroulnare musculi flexoris digitorum superficialis"
+        },
+        "Radial head of flexor digitorum superficialis": {
+          "name": "Đầu quay cơ gấp các ngón nông",
+          "latinName": "Caput radiale musculi flexoris digitorum superficialis"
+        },
+        "Flexor digitorum profundus": {
+          "name": "Cơ gấp các ngón sâu",
+          "latinName": "Musculus flexor digitorum profundus"
+        },
+        "Flexor pollicis longus": {
+          "name": "Cơ gấp ngón cái dài",
+          "latinName": "Musculus flexor pollicis longus"
+        },
+        "Pronator quadratus": {
+          "name": "Cơ sấp vuông",
+          "latinName": "Musculus pronator quadratus"
+        },
+        "Brachioradialis muscle": {
+          "name": "Cơ cánh tay quay",
+          "latinName": "Musculus brachioradialis"
+        },
+        "Extensor carpi radialis longus": {
+          "name": "Cơ duỗi cổ tay quay dài",
+          "latinName": "Musculus extensor carpi radialis longus"
+        },
+        "Extensor carpi radialis brevis": {
+          "name": "Cơ duỗi cổ tay quay ngắn",
+          "latinName": "Musculus extensor carpi radialis brevis"
+        },
+        "Extensor digitorum": {
+          "name": "Cơ duỗi các ngón tay",
+          "latinName": "Musculus extensor digitorum"
+        },
+        "Extensor digiti minimi": {
+          "name": "Cơ duỗi ngón út",
+          "latinName": "Musculus extensor digiti minimi"
+        },
+        "Humeral head of extensor carpi ulnaris": {
+          "name": "Đầu cánh tay cơ duỗi cổ tay trụ",
+          "latinName": "Caput humerale musculi extensoris carpi ulnaris"
+        },
+        "Ulnar head of extensor carpi ulnaris": {
+          "name": "Đầu trụ cơ duỗi cổ tay trụ",
+          "latinName": "Caput ulnare musculi extensoris carpi ulnaris"
+        },
+        "Supinator": {
+          "name": "Cơ ngửa",
+          "latinName": "Musculus supinator"
+        },
+        "Abductor pollicis longus": {
+          "name": "Cơ dạng ngón cái dài",
+          "latinName": "Musculus abductor pollicis longus"
+        },
+        "Extensor pollicis brevis": {
+          "name": "Cơ duỗi ngón cái ngắn",
+          "latinName": "Musculus extensor pollicis brevis"
+        },
+        "Extensor pollicis longus": {
+          "name": "Cơ duỗi ngón cái dài",
+          "latinName": "Musculus extensor pollicis longus"
+        },
+        "Extensor indicis": {
+          "name": "Cơ duỗi ngón trỏ",
+          "latinName": "Musculus extensor indicis"
+        }
+      }
+    },
+    {
+      "id": "hand",
+      "name": "Bàn tay",
+      "bones": {
+        "Abductor pollicis brevis": {
+          "name": "Cơ dạng ngón cái ngắn",
+          "latinName": "Musculus abductor pollicis brevis"
+        },
+        "Superficial head of flexor pollicis brevis": {
+          "name": "Đầu nông cơ gấp ngón cái ngắn",
+          "latinName": "Caput superficiale musculi flexoris pollicis brevis"
+        },
+        "Deep head of flexor pollicis brevis": {
+          "name": "Đầu sâu cơ gấp ngón cái ngắn",
+          "latinName": "Caput profundum musculi flexoris pollicis brevis"
+        },
+        "Opponens pollicis muscle": {
+          "name": "Cơ đối ngón cái",
+          "latinName": "Musculus opponens pollicis"
+        },
+        "Oblique head of adductor pollicis": {
+          "name": "Đầu chéo cơ khép ngón cái",
+          "latinName": "Caput obliquum musculi adductoris pollicis"
+        },
+        "Transverse head of adductor pollicis": {
+          "name": "Đầu ngang cơ khép ngón cái",
+          "latinName": "Caput transversum musculi adductoris pollicis"
+        },
+        "Abductor digiti minimi of hand": {
+          "name": "Cơ dạng ngón út (bàn tay)",
+          "latinName": "Musculus abductor digiti minimi manus"
+        },
+        "Flexor digiti minimi of hand": {
+          "name": "Cơ gấp ngón út ngắn (bàn tay)",
+          "latinName": "Musculus flexor digiti minimi brevis manus"
+        },
+        "Opponens digiti minimi muscle of hand": {
+          "name": "Cơ đối ngón út (bàn tay)",
+          "latinName": "Musculus opponens digiti minimi"
+        },
+        "Lumbrical muscles of hand": {
+          "name": "Các cơ giun (bàn tay)",
+          "latinName": "Musculi lumbricales manus"
+        },
+        "Dorsal interossei muscles of hand": {
+          "name": "Các cơ gian cốt mu tay",
+          "latinName": "Musculi interossei dorsales manus"
+        },
+        "Palmar interossei muscles": {
+          "name": "Các cơ gian cốt gan tay",
+          "latinName": "Musculi interossei palmares"
+        }
+      }
+    },
+    {
+      "id": "hip",
+      "name": "Hông – mông",
+      "bones": {
+        "Psoas major": {
+          "name": "Cơ thắt lưng lớn",
+          "latinName": "Musculus psoas major"
+        },
+        "Iliacus muscle": {
+          "name": "Cơ chậu",
+          "latinName": "Musculus iliacus"
+        },
+        "Iliopectineal arch": {
+          "name": "Cung chậu lược",
+          "latinName": "Arcus iliopectineus"
+        },
+        "Gluteus maximus muscle": {
+          "name": "Cơ mông lớn",
+          "latinName": "Musculus gluteus maximus"
+        },
+        "Gluteus medius muscle": {
+          "name": "Cơ mông nhỡ",
+          "latinName": "Musculus gluteus medius"
+        },
+        "Gluteus minimus muscle": {
+          "name": "Cơ mông bé",
+          "latinName": "Musculus gluteus minimus"
+        },
+        "Tensor fasciae latae": {
+          "name": "Cơ căng mạc đùi",
+          "latinName": "Musculus tensor fasciae latae"
+        },
+        "Piriformis muscle": {
+          "name": "Cơ hình lê",
+          "latinName": "Musculus piriformis"
+        },
+        "Obturator internus": {
+          "name": "Cơ bịt trong",
+          "latinName": "Musculus obturatorius internus"
+        },
+        "Obturator externus": {
+          "name": "Cơ bịt ngoài",
+          "latinName": "Musculus obturatorius externus"
+        },
+        "Superior gemellus muscle": {
+          "name": "Cơ sinh đôi trên",
+          "latinName": "Musculus gemellus superior"
+        },
+        "Inferior gemellus muscle": {
+          "name": "Cơ sinh đôi dưới",
+          "latinName": "Musculus gemellus inferior"
+        },
+        "Quadratus femoris muscle": {
+          "name": "Cơ vuông đùi",
+          "latinName": "Musculus quadratus femoris"
+        }
+      }
+    },
+    {
+      "id": "thigh",
+      "name": "Đùi",
+      "bones": {
+        "Sartorius muscle": {
+          "name": "Cơ may",
+          "latinName": "Musculus sartorius"
+        },
+        "Rectus femoris muscle": {
+          "name": "Cơ thẳng đùi",
+          "latinName": "Musculus rectus femoris"
+        },
+        "Vastus lateralis muscle": {
+          "name": "Cơ rộng ngoài",
+          "latinName": "Musculus vastus lateralis"
+        },
+        "Vastus medialis muscle": {
+          "name": "Cơ rộng trong",
+          "latinName": "Musculus vastus medialis"
+        },
+        "Vastus intermedius muscle": {
+          "name": "Cơ rộng giữa",
+          "latinName": "Musculus vastus intermedius"
+        },
+        "Pectineus muscle": {
+          "name": "Cơ lược",
+          "latinName": "Musculus pectineus"
+        },
+        "Adductor longus": {
+          "name": "Cơ khép dài",
+          "latinName": "Musculus adductor longus"
+        },
+        "Adductor brevis": {
+          "name": "Cơ khép ngắn",
+          "latinName": "Musculus adductor brevis"
+        },
+        "Adductor magnus": {
+          "name": "Cơ khép lớn",
+          "latinName": "Musculus adductor magnus"
+        },
+        "(Adductor minimus)": {
+          "name": "Cơ khép bé",
+          "latinName": "Musculus adductor minimus"
+        },
+        "Gracilis muscle": {
+          "name": "Cơ thon",
+          "latinName": "Musculus gracilis"
+        },
+        "Long head of biceps femoris": {
+          "name": "Đầu dài cơ nhị đầu đùi",
+          "latinName": "Caput longum musculi bicipitis femoris"
+        },
+        "Short head of biceps femoris": {
+          "name": "Đầu ngắn cơ nhị đầu đùi",
+          "latinName": "Caput breve musculi bicipitis femoris"
+        },
+        "Semitendinosus muscle": {
+          "name": "Cơ bán gân",
+          "latinName": "Musculus semitendinosus"
+        },
+        "Semimembranosus muscle": {
+          "name": "Cơ bán màng",
+          "latinName": "Musculus semimembranosus"
+        }
+      }
+    },
+    {
+      "id": "leg",
+      "name": "Cẳng chân",
+      "bones": {
+        "Tibialis anterior muscle": {
+          "name": "Cơ chày trước",
+          "latinName": "Musculus tibialis anterior"
+        },
+        "Extensor digitorum longus": {
+          "name": "Cơ duỗi các ngón chân dài",
+          "latinName": "Musculus extensor digitorum longus"
+        },
+        "Tendon of extensor digitorum longus": {
+          "name": "Gân cơ duỗi các ngón chân dài",
+          "latinName": "Tendines musculi extensoris digitorum longi"
+        },
+        "Extensor hallucis longus": {
+          "name": "Cơ duỗi ngón cái dài",
+          "latinName": "Musculus extensor hallucis longus"
+        },
+        "Fibularis tertius muscle": {
+          "name": "Cơ mác ba",
+          "latinName": "Musculus fibularis tertius"
+        },
+        "Fibularis longus muscle": {
+          "name": "Cơ mác dài",
+          "latinName": "Musculus fibularis longus"
+        },
+        "Fibularis brevis muscle": {
+          "name": "Cơ mác ngắn",
+          "latinName": "Musculus fibularis brevis"
+        },
+        "Medial head of gastrocnemius": {
+          "name": "Đầu trong cơ bụng chân",
+          "latinName": "Caput mediale musculi gastrocnemii"
+        },
+        "Lateral head of gastrocnemius": {
+          "name": "Đầu ngoài cơ bụng chân",
+          "latinName": "Caput laterale musculi gastrocnemii"
+        },
+        "Soleus muscle": {
+          "name": "Cơ dép",
+          "latinName": "Musculus soleus"
+        },
+        "Plantaris muscle": {
+          "name": "Cơ gan chân",
+          "latinName": "Musculus plantaris"
+        },
+        "Calcaneal tendon": {
+          "name": "Gân gót",
+          "latinName": "Tendo calcaneus"
+        },
+        "Popliteus muscle": {
+          "name": "Cơ khoeo",
+          "latinName": "Musculus popliteus"
+        },
+        "Tibialis posterior muscle": {
+          "name": "Cơ chày sau",
+          "latinName": "Musculus tibialis posterior"
+        },
+        "Flexor digitorum longus": {
+          "name": "Cơ gấp các ngón chân dài",
+          "latinName": "Musculus flexor digitorum longus"
+        },
+        "Flexor hallucis longus": {
+          "name": "Cơ gấp ngón cái dài",
+          "latinName": "Musculus flexor hallucis longus"
+        }
+      }
+    },
+    {
+      "id": "foot",
+      "name": "Bàn chân",
+      "bones": {
+        "Extensor digitorum brevis": {
+          "name": "Cơ duỗi các ngón chân ngắn",
+          "latinName": "Musculus extensor digitorum brevis"
+        },
+        "Extensor hallucis brevis": {
+          "name": "Cơ duỗi ngón cái ngắn",
+          "latinName": "Musculus extensor hallucis brevis"
+        },
+        "Abductor hallucis": {
+          "name": "Cơ dạng ngón cái",
+          "latinName": "Musculus abductor hallucis"
+        },
+        "Medial head of flexor hallucis brevis": {
+          "name": "Đầu trong cơ gấp ngón cái ngắn",
+          "latinName": "Caput mediale musculi flexoris hallucis brevis"
+        },
+        "Lateral head of flexor hallucis brevis": {
+          "name": "Đầu ngoài cơ gấp ngón cái ngắn",
+          "latinName": "Caput laterale musculi flexoris hallucis brevis"
+        },
+        "Oblique head of adductor hallucis": {
+          "name": "Đầu chéo cơ khép ngón cái",
+          "latinName": "Caput obliquum musculi adductoris hallucis"
+        },
+        "Transverse head of adductor hallucis": {
+          "name": "Đầu ngang cơ khép ngón cái",
+          "latinName": "Caput transversum musculi adductoris hallucis"
+        },
+        "Flexor digitorum brevis": {
+          "name": "Cơ gấp các ngón chân ngắn",
+          "latinName": "Musculus flexor digitorum brevis"
+        },
+        "Quadratus plantae muscle": {
+          "name": "Cơ vuông gan chân",
+          "latinName": "Musculus quadratus plantae"
+        },
+        "Lumbrical muscles of foot": {
+          "name": "Các cơ giun (bàn chân)",
+          "latinName": "Musculi lumbricales pedis"
+        },
+        "Abductor digiti minimi of foot": {
+          "name": "Cơ dạng ngón út (bàn chân)",
+          "latinName": "Musculus abductor digiti minimi pedis"
+        },
+        "Flexor digiti minimi of foot": {
+          "name": "Cơ gấp ngón út ngắn (bàn chân)",
+          "latinName": "Musculus flexor digiti minimi brevis pedis"
+        },
+        "(Opponens digiti minimi muscle of foot)": {
+          "name": "Cơ đối ngón út (bàn chân)",
+          "latinName": "Musculus opponens digiti minimi pedis"
+        },
+        "Dorsal interossei muscles of foot": {
+          "name": "Các cơ gian cốt mu chân",
+          "latinName": "Musculi interossei dorsales pedis"
+        },
+        "Plantar interossei muscles": {
+          "name": "Các cơ gian cốt gan chân",
+          "latinName": "Musculi interossei plantares"
+        }
+      }
+    },
+    {
+      "id": "bursae",
+      "name": "Túi hoạt dịch",
+      "bones": {
+        "Subacromial bursa": {
+          "name": "Túi hoạt dịch dưới mỏm cùng vai",
+          "latinName": "Bursa subacromialis"
+        },
+        "Subcutaneous acromial bursa": {
+          "name": "Túi hoạt dịch dưới da mỏm cùng vai",
+          "latinName": "Bursa subcutanea acromialis"
+        },
+        "Subdeltoid bursa": {
+          "name": "Túi hoạt dịch dưới cơ delta",
+          "latinName": "Bursa subdeltoidea"
+        },
+        "Coracobrachial bursa": {
+          "name": "Túi hoạt dịch cơ quạ cánh tay",
+          "latinName": "Bursa musculi coracobrachialis"
+        },
+        "Subtendinous bursa of trapezius muscle": {
+          "name": "Túi hoạt dịch dưới gân cơ thang",
+          "latinName": "Bursa subtendinea musculi trapezii"
+        },
+        "Subtendinous bursa of infraspinatus muscle": {
+          "name": "Túi hoạt dịch dưới gân cơ dưới gai",
+          "latinName": "Bursa subtendinea musculi infraspinati"
+        },
+        "Subtendinous bursa of teres major muscle": {
+          "name": "Túi hoạt dịch dưới gân cơ tròn lớn",
+          "latinName": "Bursa subtendinea musculi teretis majoris"
+        },
+        "Subtendinous bursa of triceps brachii muscle": {
+          "name": "Túi hoạt dịch dưới gân cơ tam đầu cánh tay",
+          "latinName": "Bursa subtendinea musculi tricipitis brachii"
+        },
+        "Bicipitoradial bursa": {
+          "name": "Túi hoạt dịch nhị đầu quay",
+          "latinName": "Bursa bicipitoradialis"
+        },
+        "(Iliopectineal bursa)": {
+          "name": "Túi hoạt dịch chậu lược",
+          "latinName": "Bursa iliopectinea"
+        },
+        "Subtendinous bursa of iliacus muscle": {
+          "name": "Túi hoạt dịch dưới gân cơ chậu",
+          "latinName": "Bursa subtendinea iliaca"
+        },
+        "Intermuscular gluteal bursae": {
+          "name": "Các túi hoạt dịch gian cơ mông",
+          "latinName": "Bursae intermusculares musculorum gluteorum"
+        },
+        "Trochanteric bursa of gluteus maximus muscle": {
+          "name": "Túi hoạt dịch mấu chuyển cơ mông lớn",
+          "latinName": "Bursa trochanterica musculi glutei maximi"
+        },
+        "Trochanteric bursa of gluteus medius muscle": {
+          "name": "Túi hoạt dịch mấu chuyển cơ mông nhỡ",
+          "latinName": "Bursa trochanterica musculi glutei medii"
+        },
+        "Trochanteric bursa of gluteus minimus muscle": {
+          "name": "Túi hoạt dịch mấu chuyển cơ mông bé",
+          "latinName": "Bursa trochanterica musculi glutei minimi"
+        },
+        "Subcutaneous trochanteric bursa": {
+          "name": "Túi hoạt dịch dưới da mấu chuyển",
+          "latinName": "Bursa subcutanea trochanterica"
+        },
+        "Sciatic bursa of gluteus maximus muscle": {
+          "name": "Túi hoạt dịch ngồi cơ mông lớn",
+          "latinName": "Bursa ischiadica musculi glutei maximi"
+        },
+        "Sciatic bursa of obturator internus": {
+          "name": "Túi hoạt dịch ngồi cơ bịt trong",
+          "latinName": "Bursa ischiadica musculi obturatorii interni"
+        },
+        "Subtendinous bursa of obturator internus": {
+          "name": "Túi hoạt dịch dưới gân cơ bịt trong",
+          "latinName": "Bursa subtendinea musculi obturatorii interni"
+        },
+        "Bursa of piriformis muscle": {
+          "name": "Túi hoạt dịch cơ hình lê",
+          "latinName": "Bursa musculi piriformis"
+        },
+        "Superior bursa of biceps femoris muscle": {
+          "name": "Túi hoạt dịch trên cơ nhị đầu đùi",
+          "latinName": "Bursa musculi bicipitis femoris superior"
+        },
+        "Inferior subtendinous bursa of biceps femoris muscle": {
+          "name": "Túi hoạt dịch dưới gân dưới cơ nhị đầu đùi",
+          "latinName": "Bursa subtendinea musculi bicipitis femoris inferior"
+        },
+        "Semimembranosus bursa": {
+          "name": "Túi hoạt dịch cơ bán màng",
+          "latinName": "Bursa musculi semimembranosi"
+        },
+        "Subtendinous bursa of sartorius muscle": {
+          "name": "Túi hoạt dịch dưới gân cơ may",
+          "latinName": "Bursa subtendinea musculi sartorii"
+        },
+        "Anserine bursa": {
+          "name": "Túi hoạt dịch chân ngỗng",
+          "latinName": "Bursa anserina"
+        },
+        "Suprapatellar bursa": {
+          "name": "Túi hoạt dịch trên bánh chè",
+          "latinName": "Bursa suprapatellaris"
+        },
+        "Subcutaneous prepatellar bursa": {
+          "name": "Túi hoạt dịch dưới da trước bánh chè",
+          "latinName": "Bursa subcutanea prepatellaris"
+        },
+        "Subfacial prepatellar bursa": {
+          "name": "Túi hoạt dịch dưới mạc trước bánh chè",
+          "latinName": "Bursa subfascialis prepatellaris"
+        },
+        "Subtendinous prepatellar bursa": {
+          "name": "Túi hoạt dịch dưới gân trước bánh chè",
+          "latinName": "Bursa subtendinea prepatellaris"
+        },
+        "Subcutaneous infrapatellar bursa": {
+          "name": "Túi hoạt dịch dưới da dưới bánh chè",
+          "latinName": "Bursa infrapatellaris subcutanea"
+        },
+        "Deep infrapatellar bursa": {
+          "name": "Túi hoạt dịch sâu dưới bánh chè",
+          "latinName": "Bursa infrapatellaris profunda"
+        },
+        "Subcutaneous bursa of tuberosity of tibia": {
+          "name": "Túi hoạt dịch dưới da lồi củ chày",
+          "latinName": "Bursa subcutanea tuberositatis tibiae"
+        },
+        "Medial subtendinous bursa of gastrocnemius muscle": {
+          "name": "Túi hoạt dịch dưới gân trong cơ bụng chân",
+          "latinName": "Bursa subtendinea musculi gastrocnemii medialis"
+        },
+        "Lateral subtendinous bursa of gastrocnemius muscle": {
+          "name": "Túi hoạt dịch dưới gân ngoài cơ bụng chân",
+          "latinName": "Bursa subtendinea musculi gastrocnemii lateralis"
+        },
+        "Subtendinous bursa of tibialis anterior": {
+          "name": "Túi hoạt dịch dưới gân cơ chày trước",
+          "latinName": "Bursa subtendinea musculi tibialis anterioris"
+        },
+        "Subcutaneous bursa of medial malleolus": {
+          "name": "Túi hoạt dịch dưới da mắt cá trong",
+          "latinName": "Bursa subcutanea malleoli medialis"
+        },
+        "Subcutaneous bursa of lateral malleolus": {
+          "name": "Túi hoạt dịch dưới da mắt cá ngoài",
+          "latinName": "Bursa subcutanea malleoli lateralis"
+        },
+        "Subcutaneous calcaneal bursa": {
+          "name": "Túi hoạt dịch dưới da gót",
+          "latinName": "Bursa subcutanea calcanea"
+        },
+        "Subtendinous calcaneal bursa": {
+          "name": "Túi hoạt dịch gân gót",
+          "latinName": "Bursa tendinis calcanei"
+        }
+      }
+    },
+    {
+      "id": "fasciae",
+      "name": "Mạc, mạc giữ gân và bao gân",
+      "bones": {
+        "Superficial layer of temporal fascia": {
+          "name": "Lá nông mạc thái dương",
+          "latinName": "Lamina superficialis fasciae temporalis"
+        },
+        "Masseteric fascia": {
+          "name": "Mạc cơ cắn",
+          "latinName": "Fascia masseterica"
+        },
+        "Clavipectoral fascia": {
+          "name": "Mạc đòn ngực",
+          "latinName": "Fascia clavipectoralis"
+        },
+        "Diaphragmatic fascia": {
+          "name": "Mạc hoành",
+          "latinName": "Fascia diaphragmatica"
+        },
+        "Transversalis fascia": {
+          "name": "Mạc ngang",
+          "latinName": "Fascia transversalis"
+        },
+        "Anterior layer of thoracolumbar fascia": {
+          "name": "Lá trước mạc ngực thắt lưng",
+          "latinName": "Lamina anterior fasciae thoracolumbalis"
+        },
+        "Middle layer of thoracolumbar fascia": {
+          "name": "Lá giữa mạc ngực thắt lưng",
+          "latinName": "Lamina media fasciae thoracolumbalis"
+        },
+        "Posterior layer of thoracolumbar fascia": {
+          "name": "Lá sau mạc ngực thắt lưng",
+          "latinName": "Lamina posterior fasciae thoracolumbalis"
+        },
+        "Iliopsoas fascia": {
+          "name": "Mạc chậu thắt lưng",
+          "latinName": "Fascia iliopsoas"
+        },
+        "Piriformis fascia": {
+          "name": "Mạc cơ hình lê",
+          "latinName": "Fascia musculi piriformis"
+        },
+        "Medial intermuscular septum of arm": {
+          "name": "Vách gian cơ trong cánh tay",
+          "latinName": "Septum intermusculare brachii mediale"
+        },
+        "Lateral intermuscular septum of arm": {
+          "name": "Vách gian cơ ngoài cánh tay",
+          "latinName": "Septum intermusculare brachii laterale"
+        },
+        "Flexor retinaculum of wrist": {
+          "name": "Mạc giữ gân gấp cổ tay",
+          "latinName": "Retinaculum musculorum flexorum manus"
+        },
+        "Extensor retinaculum of wrist": {
+          "name": "Mạc giữ gân duỗi cổ tay",
+          "latinName": "Retinaculum musculorum extensorum manus"
+        },
+        "Common flexor tendon sheath": {
+          "name": "Bao gân gấp chung",
+          "latinName": "Vagina communis tendinum musculorum flexorum"
+        },
+        "Tendon sheath - abd. pollicis longus - ext. pollicis brevis": {
+          "name": "Bao gân cơ dạng ngón cái dài và cơ duỗi ngón cái ngắn",
+          "latinName": "Vagina tendinum musculorum abductoris longi et extensoris pollicis brevis"
+        },
+        "Tendon sheath of extensors carpi radialis": {
+          "name": "Bao gân các cơ duỗi cổ tay quay",
+          "latinName": "Vagina tendinum musculorum extensorum carpi radialium"
+        },
+        "Tendon sheath of extensor digitorum and extensor indicis": {
+          "name": "Bao gân cơ duỗi các ngón tay và cơ duỗi ngón trỏ",
+          "latinName": "Vagina tendinum musculorum extensoris digitorum et extensoris indicis"
+        },
+        "Synovial sheaths of digits of hand": {
+          "name": "Bao hoạt dịch các ngón tay",
+          "latinName": "Vaginae synoviales digitorum manus"
+        },
+        "Cruciform part of fibrous sheath of digit of hand": {
+          "name": "Phần chữ thập bao xơ ngón tay",
+          "latinName": "Pars cruciformis vaginae fibrosae digitorum manus"
+        },
+        "Superficial transverse metacarpal ligament": {
+          "name": "Dây chằng ngang gan tay nông",
+          "latinName": "Ligamentum metacarpale transversum superficiale"
+        },
+        "Iliotibial tract": {
+          "name": "Dải chậu chày",
+          "latinName": "Tractus iliotibialis"
+        },
+        "Medial femoral intermuscular septum": {
+          "name": "Vách gian cơ trong đùi",
+          "latinName": "Septum intermusculare femoris mediale"
+        },
+        "Lateral femoral intermuscular septum": {
+          "name": "Vách gian cơ ngoài đùi",
+          "latinName": "Septum intermusculare femoris laterale"
+        },
+        "Medial patellar retinaculum": {
+          "name": "Mạc giữ bánh chè trong",
+          "latinName": "Retinaculum patellae mediale"
+        },
+        "Lateral patellar retinaculum": {
+          "name": "Mạc giữ bánh chè ngoài",
+          "latinName": "Retinaculum patellae laterale"
+        },
+        "Popliteal fascia": {
+          "name": "Mạc khoeo",
+          "latinName": "Fascia poplitea"
+        },
+        "Anterior intermuscular septum of leg": {
+          "name": "Vách gian cơ trước cẳng chân",
+          "latinName": "Septum intermusculare cruris anterius"
+        },
+        "Posterior intermuscular septum of leg": {
+          "name": "Vách gian cơ sau cẳng chân",
+          "latinName": "Septum intermusculare cruris posterius"
+        },
+        "Transverse intermuscular septum of leg": {
+          "name": "Vách gian cơ ngang cẳng chân",
+          "latinName": "Septum intermusculare cruris transversum"
+        },
+        "Superior extensor retinaculum of ankle": {
+          "name": "Mạc giữ gân duỗi trên",
+          "latinName": "Retinaculum musculorum extensorum superius"
+        },
+        "Inferior extensor retinaculum of ankle": {
+          "name": "Mạc giữ gân duỗi dưới",
+          "latinName": "Retinaculum musculorum extensorum inferius"
+        },
+        "Flexor retinaculum of ankle": {
+          "name": "Mạc giữ gân gấp cổ chân",
+          "latinName": "Retinaculum musculorum flexorum pedis"
+        },
+        "Superior fibular retinaculum": {
+          "name": "Mạc giữ gân mác trên",
+          "latinName": "Retinaculum musculorum fibularium superius"
+        },
+        "Inferior fibular retinaculum": {
+          "name": "Mạc giữ gân mác dưới",
+          "latinName": "Retinaculum musculorum fibularium inferius"
+        },
+        "Tendon sheath of tibialis anterior": {
+          "name": "Bao gân cơ chày trước",
+          "latinName": "Vagina tendinis musculi tibialis anterioris"
+        },
+        "Tendon sheath of tibialis posterior muscle": {
+          "name": "Bao gân cơ chày sau",
+          "latinName": "Vagina tendinis musculi tibialis posterioris"
+        },
+        "Tendon sheath of extensor digitorum longus": {
+          "name": "Bao gân cơ duỗi các ngón chân dài",
+          "latinName": "Vagina tendinum musculi extensoris digitorum longi pedis"
+        },
+        "Tendon sheath of flexor digitorum longus": {
+          "name": "Bao gân cơ gấp các ngón chân dài",
+          "latinName": "Vagina tendinum musculi flexoris digitorum longi pedis"
+        },
+        "Tendon sheath of flexor hallucis longus": {
+          "name": "Bao gân cơ gấp ngón cái dài",
+          "latinName": "Vagina tendinis musculi flexoris hallucis longi"
+        },
+        "Common tendon sheath of fibularis muscles": {
+          "name": "Bao gân chung các cơ mác",
+          "latinName": "Vagina communis tendinum musculorum fibularium"
+        },
+        "Plantar tendon sheath of fibularis longus muscle": {
+          "name": "Bao gân gan chân cơ mác dài",
+          "latinName": "Vagina plantaris tendinis musculi fibularis longi"
+        },
+        "Plantar aponeurosis": {
+          "name": "Cân gan chân",
+          "latinName": "Aponeurosis plantaris"
+        },
+        "Superficial transverse metatarsal ligament": {
+          "name": "Dây chằng ngang đốt bàn chân nông",
+          "latinName": "Ligamentum metatarsale transversum superficiale"
+        }
+      }
+    },
+    {
+      "id": "skeleton",
+      "name": "Nền xương",
+      "bones": {
+        "He Xuong": {
+          "name": "Hệ xương",
+          "latinName": "Systema skeletale"
+        }
+      }
+    }
+  ]
+}

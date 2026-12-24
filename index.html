@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vật Lý Trị Liệu 3D — Giải phẫu chức năng &amp; Phục hồi chức năng</title>
+  <meta name="description" content="Nền tảng học giải phẫu chức năng 3D, điểm mốc xương, chuyển động hoạt hoạ và luyện trắc nghiệm dành cho Vật lý trị liệu và Phục hồi chức năng." />
+  <meta name="theme-color" content="#e0e5ec" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Thanh tiêu đề KOH nổi mềm -->
+    <header class="koh-header">
+      <div class="koh-brand" id="brandHome" role="button" tabindex="0" aria-label="Về không gian 3D">
+        <div class="koh-brand-mark" aria-hidden="true">
+          <span class="material-symbols-outlined">accessibility_new</span>
+        </div>
+        <div class="koh-brand-text">
+          <div class="koh-brand-title">Vật Lý Trị Liệu 3D</div>
+          <div class="koh-brand-sub">Giải phẫu chức năng &amp; Phục hồi chức năng</div>
+        </div>
+      </div>
+
+      <!-- Khay điều hướng dạng viên nổi KOH -->
+      <nav class="koh-nav" aria-label="Điều hướng chính">
+        <button class="koh-nav-btn active" data-view="studio">
+          <span class="material-symbols-outlined">view_in_ar</span>
+          <span>Phòng 3D</span>
+        </button>
+        <button class="koh-nav-btn" data-view="library">
+          <span class="material-symbols-outlined">grid_view</span>
+          <span>Thư viện</span>
+        </button>
+        <button class="koh-nav-btn" data-view="quiz">
+          <span class="material-symbols-outlined">quiz</span>
+          <span>Trắc nghiệm</span>
+        </button>
+        <button class="koh-nav-btn" data-view="reference">
+          <span class="material-symbols-outlined">menu_book</span>
+          <span>Bảng tra</span>
+        </button>
+      </nav>
+
+      <!-- Cụm công cụ bên phải -->
+      <div class="koh-header-actions">
+        <div class="koh-status-pill" title="Toàn bộ 27 mô hình và dữ liệu chạy cục bộ">
+          <span class="koh-live-dot"></span>
+          <span class="mono-num" id="headerCountPill">27 mô hình · 80 câu hỏi</span>
+        </div>
+        <button class="koh-icon-btn" id="themeToggle" aria-label="Đổi giao diện sáng tối" title="Đổi giao diện sáng / tối">
+          <span class="material-symbols-outlined" id="themeIcon">dark_mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===================================================== -->
+    <!-- KHUNG 1: PHÒNG THỰC HÀNH GIẢI PHẪU 3D (KOH STUDIO)    -->
+    <!-- ===================================================== -->
+    <main class="view-section active" id="view-studio">
+      <div class="studio-grid">
+        <!-- CỘT TRÁI: Bộ chọn chế độ + Danh sách cấu trúc -->
+        <aside class="koh-panel left-rail" id="leftDrawer" aria-label="Danh mục giải phẫu">
+          <div class="drawer-mobile-handle">
+            <span class="handle-bar"></span>
+            <span class="drawer-title-mobile">Danh sách cấu trúc</span>
+            <button class="koh-mini-btn" id="closeLeftDrawer" aria-label="Đóng danh sách">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+
+          <!-- Bộ chuyển 5 chế độ 3D -->
+          <div class="segmented-tray" role="tablist" aria-label="Chế độ xem 3D">
+            <button class="seg-btn active" data-mode="muscular-whole" role="tab">Hệ Cơ</button>
+            <button class="seg-btn" data-mode="skeletal-whole" role="tab">Hệ Xương</button>
+            <button class="seg-btn" data-mode="muscle-detail" role="tab">Cơ Lẻ</button>
+            <button class="seg-btn" data-mode="bone-landmarks" role="tab">Điểm Mốc</button>
+            <button class="seg-btn" data-mode="movements" role="tab">Vận Động</button>
+          </div>
+
+          <!-- Ô tìm kiếm có chuẩn hoá tiếng Việt (Đ/đ -> d) -->
+          <div class="search-well">
+            <span class="material-symbols-outlined">search</span>
+            <input type="search" id="studioSearch" placeholder="Tìm cơ, xương, điểm mốc..." autocomplete="off" />
+            <button class="clear-search-btn hidden" id="clearStudioSearch" aria-label="Xoá từ khoá">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+
+          <!-- Thanh thống kê nhanh & nút thao tác hàng loạt -->
+          <div class="rail-toolbar">
+            <span class="rail-meta" id="railMeta">Đang tải danh sách...</span>
+            <div class="rail-toolbar-btns" id="wholeBodyActions">
+              <button class="koh-chip-btn" id="btnShowAll" title="Hiện toàn bộ cấu trúc">Hiện hết</button>
+              <button class="koh-chip-btn" id="btnHideAll" title="Ẩn các nhóm phụ">Thu gọn</button>
+            </div>
+          </div>
+
+          <!-- Danh sách cuộn -->
+          <div class="rail-scroll" id="railList"></div>
+        </aside>
+
+        <!-- CỘT GIỮA: Sân khấu 3D lõm mềm (Recessed Stage) -->
+        <section class="koh-stage-wrap" aria-label="Khung tương tác mô hình 3D">
+          <div class="stage-topbar">
+            <div class="stage-title-group">
+              <span class="koh-badge" id="stageCategoryBadge">HỆ CƠ TOÀN THÂN</span>
+              <h1 class="stage-model-title" id="stageModelTitle">Hệ cơ toàn thân</h1>
+              <span class="stage-model-latin" id="stageModelLatin">328 cấu trúc · 18 nhóm cơ</span>
+            </div>
+            <div class="stage-mobile-toggles">
+              <button class="koh-mini-btn" id="openLeftDrawer" title="Mở danh sách">
+                <span class="material-symbols-outlined">format_list_bulleted</span>
+                <span class="btn-lbl">Danh sách</span>
+              </button>
+              <button class="koh-mini-btn" id="openRightDrawer" title="Mở thông tin">
+                <span class="material-symbols-outlined">info</span>
+                <span class="btn-lbl">Thông tin</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Vùng vẽ 3D lõm mềm -->
+          <div class="koh-stage" id="viewportHost">
+            <canvas id="canvas3d"></canvas>
+
+            <!-- Lớp phủ ghim điểm mốc 3D -->
+            <div class="landmarks-layer" id="landmarksLayer"></div>
+
+            <!-- Nhãn nổi khi di chuột lên cấu trúc 3D -->
+            <div class="hover-tooltip hidden" id="hoverTooltip">
+              <div class="tt-vi" id="ttVi"></div>
+              <div class="tt-la" id="ttLa"></div>
+            </div>
+
+            <!-- Trạng thái đang tải mô hình -->
+            <div class="stage-loader" id="stageLoader">
+              <div class="loader-ring"></div>
+              <div class="loader-text" id="loaderText">Đang tải mô hình giải phẫu 3D...</div>
+            </div>
+
+            <!-- Thanh điều khiển nổi dưới khung 3D -->
+            <div class="stage-controls">
+              <div class="ctrl-group">
+                <button class="koh-ctrl-btn" id="btnResetView" title="Đặt lại góc nhìn ban đầu">
+                  <span class="material-symbols-outlined">restart_alt</span>
+                  <span class="ctrl-lbl">Đặt lại</span>
+                </button>
+                <button class="koh-ctrl-btn" id="btnXray" title="Bật/tắt chế độ trong suốt để quan sát lớp sâu">
+                  <span class="material-symbols-outlined">layers</span>
+                  <span class="ctrl-lbl">Lớp sâu</span>
+                </button>
+                <button class="koh-ctrl-btn hidden" id="btnTogglePins" title="Ẩn hoặc hiện ghim điểm mốc xương">
+                  <span class="material-symbols-outlined">location_on</span>
+                  <span class="ctrl-lbl" id="btnTogglePinsLbl">Ẩn mốc</span>
+                </button>
+                <button class="koh-ctrl-btn hidden" id="btnPlayPause" title="Phát hoặc tạm dừng hoạt hoạ chuyển động">
+                  <span class="material-symbols-outlined" id="playPauseIcon">pause</span>
+                  <span class="ctrl-lbl" id="playPauseLbl">Tạm dừng</span>
+                </button>
+                <select class="koh-speed-select hidden" id="animSpeedSelect" aria-label="Tốc độ chuyển động">
+                  <option value="0.25">0.25x</option>
+                  <option value="0.5">0.5x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.5">1.5x</option>
+                  <option value="2">2.0x</option>
+                </select>
+              </div>
+
+              <div class="ctrl-zoom">
+                <span class="material-symbols-outlined">zoom_in</span>
+                <input type="range" id="zoomSlider" min="45" max="200" value="100" aria-label="Thu phóng góc nhìn" />
+                <span class="mono-num zoom-val" id="zoomValue">100%</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CỘT PHẢI: Bảng thông tin giải phẫu chuyên sâu -->
+        <aside class="koh-panel right-inspector" id="rightDrawer" aria-label="Thông tin chi tiết cấu trúc">
+          <div class="drawer-mobile-handle">
+            <span class="handle-bar"></span>
+            <span class="drawer-title-mobile">Thông tin giải phẫu</span>
+            <button class="koh-mini-btn" id="closeRightDrawer" aria-label="Đóng thông tin">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+          <div class="inspector-scroll" id="inspectorContent">
+            <!-- Nội dung sinh động bởi app.js -->
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ===================================================== -->
+    <!-- KHUNG 2: THƯ VIỆN 27 MÔ HÌNH 3D                       -->
+    <!-- ===================================================== -->
+    <main class="view-section" id="view-library">
+      <div class="page-card">
+        <div class="page-head">
+          <div>
+            <span class="koh-badge">KHO TÀI NGUYÊN CỤC BỘ</span>
+            <h2>Thư viện mô hình giải phẫu 3D</h2>
+            <p class="muted-text">27 mô hình 3D tối ưu cho sinh viên và kỹ thuật viên Vật lý trị liệu — bấm chọn để mở trực tiếp trong phòng 3D.</p>
+          </div>
+          <div class="search-well compact-search">
+            <span class="material-symbols-outlined">search</span>
+            <input type="search" id="libSearch" placeholder="Tìm nhanh mô hình..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="filter-pills" id="libFilters">
+          <button class="pill-btn active" data-filter="all">Tất cả (27)</button>
+          <button class="pill-btn" data-filter="whole">Toàn thân (2)</button>
+          <button class="pill-btn" data-filter="muscle">Hệ cơ chi tiết (13)</button>
+          <button class="pill-btn" data-filter="bone">Xương &amp; Điểm mốc (6)</button>
+          <button class="pill-btn" data-filter="movement">Chuyển động hoạt hoạ (6)</button>
+        </div>
+
+        <div class="library-grid" id="libraryGrid"></div>
+      </div>
+    </main>
+
+    <!-- ===================================================== -->
+    <!-- KHUNG 3: TRẮC NGHIỆM GIẢI PHẪU CHỨC NĂNG              -->
+    <!-- ===================================================== -->
+    <main class="view-section" id="view-quiz">
+      <div class="page-card quiz-layout">
+        <div class="page-head">
+          <div>
+            <span class="koh-badge">LUYỆN TẬP KHÔNG CẦN ĐĂNG NHẬP</span>
+            <h2>Trắc nghiệm Giải phẫu Chức năng</h2>
+            <p class="muted-text">80 câu hỏi lâm sàng chia đều 8 vùng cơ thể, kèm giải thích chi tiết từng đáp án.</p>
+          </div>
+          <div class="quiz-score-box">
+            <div class="kpi-label">ĐIỂM PHIÊN HIỆN TẠI</div>
+            <div class="mono-num quiz-score-val" id="quizScoreDisplay">0 / 0</div>
+          </div>
+        </div>
+
+        <!-- Bộ chọn vùng trắc nghiệm -->
+        <div class="filter-pills" id="quizRegionPills"></div>
+
+        <!-- Khung câu hỏi chính -->
+        <div class="quiz-stage" id="quizStage"></div>
+      </div>
+    </main>
+
+    <!-- ===================================================== -->
+    <!-- KHUNG 4: BẢNG TRA CỨU NHANH NGUYÊN UỶ - BÁM TẬN       -->
+    <!-- ===================================================== -->
+    <main class="view-section" id="view-reference">
+      <div class="page-card">
+        <div class="page-head">
+          <div>
+            <span class="koh-badge">BẢNG TRA LÂM SÀNG</span>
+            <h2>Bảng tra Nguyên ủy · Bám tận · Chức năng · Thần kinh</h2>
+            <p class="muted-text">Hỗ trợ tìm kiếm tiếng Việt không phân biệt dấu (đã chuẩn hoá Đ/đ thành d) và liên kết mở thẳng mô hình 3D.</p>
+          </div>
+          <div class="search-well compact-search">
+            <span class="material-symbols-outlined">search</span>
+            <input type="search" id="refSearch" placeholder="Tìm tên cơ, dây thần kinh, chức năng..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="ref-table-wrap">
+          <table class="koh-table">
+            <thead>
+              <tr>
+                <th>Cấu trúc cơ</th>
+                <th>Vùng</th>
+                <th>Nguyên ủy</th>
+                <th>Bám tận</th>
+                <th>Chức năng chính</th>
+                <th>Thần kinh chi phối</th>
+                <th>Mô hình</th>
+              </tr>
+            </thead>
+            <tbody id="refTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <!-- Thanh chân trang + Cảnh báo chuyên môn -->
+    <footer class="koh-footer">
+      <div class="footer-disclaimer">
+        <span class="material-symbols-outlined">medical_information</span>
+        <span><strong>Lưu ý chuyên môn:</strong> Mô hình 3D và nội dung trên <code>vatlytrilieu.pages.dev</code> chỉ phục vụ học tập, tra cứu giải phẫu chức năng; không thay thế chẩn đoán hay chỉ định điều trị y khoa.</span>
+      </div>
+      <div class="footer-meta">
+        <span>vatlytrilieu.pages.dev · Phiên bản nghiên cứu nội bộ cộng đồng mã nguồn mở</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lớp nền tối cho ngăn kéo di động -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
