@@ -1405,18 +1405,17 @@ function ganSuKienGiaoDien() {
   document.getElementById('closeRightDrawer').addEventListener('click', dongTatCaNganKeo);
   drawerBackdrop.addEventListener('click', dongTatCaNganKeo);
 
-  // Tự ẩn thanh cuộn cột trái và cột phải khi không trượt
+  // Giữ nguyên cơ chế cuộn, hiện thanh cuộn khi đang cuộn và tự ẩn sau đúng 1 giây
   document.querySelectorAll('.rail-scroll, .inspector-scroll').forEach((el) => {
     let henGioAn = null;
-    el.addEventListener(
-      'scroll',
-      () => {
-        el.classList.add('is-scrolling');
-        clearTimeout(henGioAn);
-        henGioAn = setTimeout(() => el.classList.remove('is-scrolling'), 700);
-      },
-      { passive: true }
-    );
+    const hienThanhCuon = () => {
+      el.classList.add('is-scrolling');
+      clearTimeout(henGioAn);
+      henGioAn = setTimeout(() => el.classList.remove('is-scrolling'), 1000);
+    };
+    el.addEventListener('scroll', hienThanhCuon, { passive: true });
+    el.addEventListener('wheel', hienThanhCuon, { passive: true });
+    el.addEventListener('touchmove', hienThanhCuon, { passive: true });
   });
 
   // Thư viện & Bảng tra

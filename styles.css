@@ -402,7 +402,7 @@ button, input, select {
   box-shadow: var(--inset);
 }
 
-/* Danh sách cuộn cột trái & cột phải — thanh cuộn tự ẩn khi không trượt */
+/* Danh sách cuộn cột trái & cột phải — giữ nguyên cơ chế cuộn, tự ẩn thanh cuộn sau 1 giây */
 .rail-scroll, .inspector-scroll {
   flex: 1;
   overflow-y: auto;
@@ -410,13 +410,6 @@ button, input, select {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  scrollbar-width: thin;
-  scrollbar-color: transparent transparent;
-}
-
-.rail-scroll.is-scrolling,
-.inspector-scroll.is-scrolling {
-  scrollbar-color: var(--line) transparent;
 }
 
 .rail-scroll::-webkit-scrollbar,
