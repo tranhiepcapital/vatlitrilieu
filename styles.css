@@ -408,11 +408,17 @@ button, input, select {
 /* Danh sách cuộn cột trái & cột phải — giữ nguyên cơ chế cuộn, tự ẩn thanh cuộn sau 1 giây */
 .rail-scroll, .inspector-scroll {
   flex: 1;
+  min-height: 0;
   overflow-y: auto;
-  padding-right: 4px;
+  padding: 6px 8px 10px 6px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
+}
+
+.rail-scroll > *,
+.inspector-scroll > * {
+  flex-shrink: 0;
 }
 
 .rail-scroll::-webkit-scrollbar,
@@ -443,6 +449,7 @@ button, input, select {
   border-radius: 13px;
   box-shadow: var(--raised);
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .struct-group-head {
