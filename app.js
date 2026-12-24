@@ -1,5 +1,5 @@
 /**
- * Ứng dụng Vật Lý Trị Liệu 3D (vatlytrilieu.pages.dev)
+ * Ứng dụng Vật Lý Trị Liệu 3D (vatlitrilieu.pages.dev)
  * Giao diện KOH nổi mềm hai chế độ Sáng / Tối.
  * Tích hợp: Mô hình giải phẫu 3D toàn thân, cơ chi tiết, điểm mốc xương 3D,
  * chuyển động hoạt hoạ, bảng tra nhanh và trắc nghiệm giải phẫu chức năng.
