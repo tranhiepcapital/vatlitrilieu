@@ -402,7 +402,7 @@ button, input, select {
   box-shadow: var(--inset);
 }
 
-/* Danh sách cuộn cột trái */
+/* Danh sách cuộn cột trái & cột phải — thanh cuộn tự ẩn khi không trượt */
 .rail-scroll, .inspector-scroll {
   flex: 1;
   overflow-y: auto;
@@ -410,17 +410,35 @@ button, input, select {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.rail-scroll.is-scrolling,
+.inspector-scroll.is-scrolling {
+  scrollbar-color: var(--line) transparent;
 }
 
 .rail-scroll::-webkit-scrollbar,
 .inspector-scroll::-webkit-scrollbar {
   width: 5px;
+  background: transparent;
+}
+
+.rail-scroll::-webkit-scrollbar-track,
+.inspector-scroll::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 .rail-scroll::-webkit-scrollbar-thumb,
 .inspector-scroll::-webkit-scrollbar-thumb {
-  background: var(--line);
+  background: transparent;
   border-radius: 99px;
+}
+
+.rail-scroll.is-scrolling::-webkit-scrollbar-thumb,
+.inspector-scroll.is-scrolling::-webkit-scrollbar-thumb {
+  background: var(--line);
 }
 
 /* Nhóm cấu trúc thu gọn/mở rộng */

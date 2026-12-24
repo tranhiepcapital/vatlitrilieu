@@ -1405,6 +1405,20 @@ function ganSuKienGiaoDien() {
   document.getElementById('closeRightDrawer').addEventListener('click', dongTatCaNganKeo);
   drawerBackdrop.addEventListener('click', dongTatCaNganKeo);
 
+  // Tự ẩn thanh cuộn cột trái và cột phải khi không trượt
+  document.querySelectorAll('.rail-scroll, .inspector-scroll').forEach((el) => {
+    let henGioAn = null;
+    el.addEventListener(
+      'scroll',
+      () => {
+        el.classList.add('is-scrolling');
+        clearTimeout(henGioAn);
+        henGioAn = setTimeout(() => el.classList.remove('is-scrolling'), 700);
+      },
+      { passive: true }
+    );
+  });
+
   // Thư viện & Bảng tra
   document.getElementById('libSearch').addEventListener('input', veThuVien);
   document.querySelectorAll('#libFilters .pill-btn').forEach((btn) => {
